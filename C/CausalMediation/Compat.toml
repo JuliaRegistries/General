@@ -1,7 +1,6 @@
 [0]
 DataFrames = "1"
 Distributions = "0.25"
-GLM = "1.9.0 - 1"
 Graphs = "1"
 LinearAlgebra = "1"
 Logging = "1"
@@ -15,11 +14,17 @@ julia = "1.12.0 - 1"
 CausalDynamics = "0.4"
 CausalTargeted = "0.3"
 
+["0 - 0.3.0"]
+GLM = "1.9.0 - 1"
+
 ["0.2"]
 CausalTargeted = "0.4"
 
 ["0.2 - 0"]
 CausalDynamics = "0.5"
 
-["0.3 - 0"]
+["0.3.0"]
 CausalTargeted = "0.5"
+
+["0.3.1 - 0"]
+CausalTargeted = "0.5.3 - 0.5"
