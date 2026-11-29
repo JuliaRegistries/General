@@ -1,6 +1,14 @@
 [0]
 FFTW = "7a1cc6ca-52ef-59f5-83cd-3a7055c09341"
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
+
+["0 - 0.1"]
 LoopVectorization = "bdcacae8-1622-11e9-2a5c-532679323890"
 Polyester = "f517fe37-dbe3-4b94-8317-1923a5111588"
-PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
+
+["0.2 - 0"]
+AbstractMultiscaleTransforms = "bb7a9938-a16c-4a85-ac5b-efa2b8f5fd01"
+Compat = "34da2185-b29b-5c13-b0c7-acf172513d20"
+FastBroadcast = "7034ab61-46d4-4ed7-9d0f-46aef9175898"
+MultiscaleFilterBanks = "6efc46e8-ef8d-4233-93b5-7ad1cba20951"
