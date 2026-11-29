@@ -131,13 +131,15 @@ Optimization = "4.4.0 - 4"
 
 ["6.5 - 7"]
 Accessors = "0.1.42 - 0.1"
-DataInterpolations = "9.2.0 - 10"
 IntervalSets = "0.7.11 - 0.7"
-PrecompileTools = "1.2.0 - 1"
 Reexport = "1.2.2 - 1"
-Roots = "2.0.2 - 3"
 SpecialFunctions = "2.4.0 - 2"
 Transducers = "0.4.81 - 0.4"
+
+["6.5 - 7.3"]
+DataInterpolations = "9.2.0 - 10"
+PrecompileTools = "1.2.0 - 1"
+Roots = "2.0.2 - 3"
 
 [7]
 AccessibleModels = "0.1.14 - 0.1"
@@ -146,3 +148,8 @@ FinanceCore = "3"
 ForwardDiff = "1"
 Optimization = "5"
 OptimizationOptimJL = "0.4.6 - 0.4"
+
+["7.4 - 7"]
+DataInterpolations = "10.1.5 - 10"
+PrecompileTools = "1.2.1 - 1"
+Roots = "2.2.7 - 3"
