@@ -1,20 +1,16 @@
 [0]
 CSV = "0.10"
 CovarianceEstimation = "0.2"
-DataFrames = "1.7.0 - 1"
 Distributions = "0.25"
 EzXML = "1.2.0 - 1"
 HDF5 = "0.17"
-IsURL = "0.2"
 NPZ = "0.4"
-NativeFileDialog = "0.2.1 - 0.2"
 PermutationTests = "0.2"
 PosDefManifold = "0.5"
 PosDefManifoldML = "0.5"
 Reexport = "1.2.0 - 1"
 StatsBase = "0.34"
 YAML = "0.4"
-ZipFile = "0.10.1 - 0.10"
 
 ["0 - 0.1.0"]
 Artifacts = "1.11.0 - 1"
@@ -36,6 +32,12 @@ Statistics = "1.11.0 - 1"
 Downloads = "1.6.0 - 1"
 LinearAlgebra = "1.11.0 - 1"
 Test = "1.11.0 - 1"
+
+["0 - 0.2"]
+DataFrames = "1.7.0 - 1"
+IsURL = "0.2"
+NativeFileDialog = "0.2.1 - 0.2"
+ZipFile = "0.10.1 - 0.10"
 
 ["0 - 0.2.2"]
 Revise = "3.8.0 - 3"
@@ -103,6 +105,8 @@ Documenter = "1.16.1 - 1"
 
 ["0.1.7 - 0"]
 ArtifactUtils = "0.2.4 - 0.2"
+
+["0.1.7 - 0.2"]
 JSON = ["0.21.4 - 0.21", "1"]
 PrettyTables = "2.4.0 - 3"
 
@@ -123,12 +127,19 @@ DSP = "0.7 - 0.8"
 
 ["0.2.6 - 0"]
 Artifacts = "1"
-Downloads = "1"
 LinearAlgebra = "1"
 Statistics = "1"
 
+["0.2.6 - 0.2"]
+Downloads = "1"
+
 ["0.2.9 - 0"]
-Bonito = "4.1.11 - 5"
 Coverage = "1.7.0 - 1"
-HTTP = "1.10.19 - 2"
 julia = "1.12.0 - 1"
+
+["0.2.9 - 0.2"]
+Bonito = "4.1.11 - 5"
+HTTP = "1.10.19 - 2"
+
+["0.3 - 0"]
+FIIBCIcorpus = "0.1"
