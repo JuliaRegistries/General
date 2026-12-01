@@ -43,8 +43,15 @@ VisualGeometryToolkitCore = "0.14"
 VisualGeometryToolkitEstimation = "0.13"
 VisualGeometryToolkitFeatures = "0.10"
 VisualGeometryToolkitIO = "0.12"
+
+["0.11.0"]
 VisualRadiometryToolkitCore = "0.2"
 VisualRadiometryToolkitIO = "0.1.2 - 0.1"
+
+["0.11.1 - 0"]
+NLLSsolver = "5.3.4 - 6"
+VisualRadiometryToolkitCore = "0.3"
+VisualRadiometryToolkitIO = "0.1.3 - 0.1"
 
 ["0.2 - 0"]
 CoordinateTransformations = "0.6.4 - 0.6"
@@ -98,8 +105,10 @@ VisualGeometryToolkitEstimation = "0.8"
 VisualGeometryToolkitFeatures = "0.6.1 - 0.6"
 
 ["0.6 - 0"]
-NLLSsolver = "5.3.4 - 5"
 StatsBase = "0.34"
+
+["0.6 - 0.11.0"]
+NLLSsolver = "5.3.4 - 5"
 
 ["0.6 - 0.6.1"]
 VisualGeometryToolkitEstimation = "0.9"
