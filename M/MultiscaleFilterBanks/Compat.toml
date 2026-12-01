@@ -2,6 +2,12 @@
 Compat = "4.10.0 - 4"
 FastBroadcast = "1"
 LinearAlgebra = "1"
-NestedThreading = "0.1"
 Polyester = "0.7.19 - 0.7"
 julia = "1.10.0 - 1"
+
+["0 - 0.1"]
+NestedThreading = "0.1"
+
+["0.2 - 0"]
+GPUArraysCore = "0.1.6 - 0.2"
+NestedThreading = "0.2"

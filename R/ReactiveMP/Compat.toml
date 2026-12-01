@@ -178,6 +178,7 @@ StaticArrays = "1.9.0 - 1"
 Unrolled = "0.1.3 - 0.1"
 
 ["5.5.1 - 6"]
+BayesBase = "1.5.0 - 1"
 DiffResults = "1.1.0 - 1"
 DomainIntegrals = "0.3.2 - 0.5"
 DomainSets = "0.5.2 - 0.7"
@@ -192,7 +193,6 @@ SpecialFunctions = "2.3.0 - 2"
 StatsFuns = "1.3.0 - 1"
 
 ["5.5.1 - 7"]
-BayesBase = "1.5.0 - 1"
 Distributions = "0.24 - 0.25"
 Rocket = "1.8.0 - 1"
 TupleTools = "1.2.0 - 1"
@@ -216,5 +216,12 @@ ExponentialFamily = "2.5.0 - 2"
 [7]
 Compat = "4.10.0 - 4"
 LinearAlgebra = "1.10.0 - 1"
-MessagePassingRulesBase = "1"
 Random = "1.10.0 - 1"
+
+["7.0"]
+BayesBase = "1.5.0 - 1"
+MessagePassingRulesBase = "1"
+
+["7.1 - 7"]
+BayesBase = "1.7.0 - 1"
+MessagePassingRulesBase = "1.2.0 - 1"

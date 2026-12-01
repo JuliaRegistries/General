@@ -114,13 +114,15 @@ DataStructures = "0.18 - 0.19"
 
 ["1.49 - 1"]
 ForwardDiff = "1"
-JSON = ["0.21", "1"]
 LinearAlgebra = "1"
 Printf = "1"
 SparseArrays = "1"
 SpecialFunctions = "1 - 2"
 Test = "1"
 julia = "1.10.0 - 1"
+
+["1.49 - 1.55"]
+JSON = ["0.21", "1"]
 
 ["1.51"]
 OrderedCollections = "1.1.0 - 1"
@@ -130,3 +132,6 @@ PrecompileTools = "1.0.1 - 1"
 
 ["1.52 - 1"]
 OrderedCollections = "1.1.0 - 2"
+
+["1.56 - 1"]
+JSON = "1"

@@ -40,7 +40,19 @@ ProgressMeter = "1.10.0 - 1"
 Reexport = "1.2.0 - 1"
 Setfield = "1.1.0 - 1"
 StaticArrays = "1.9.0 - 1"
+
+["0.5 - 0.6"]
 julia = "1.8.0 - 1"
 
-["0.5.1 - 0"]
+["0.5.1 - 0.6"]
 AcceleratedKernels = "0.4"
+
+["0.7 - 0"]
+AcceleratedKernels = "0.4 - 0.5"
+LinearAlgebra = "1"
+Logging = "1"
+MPI = "0.20"
+Metis = "1.4.0 - 1"
+Printf = "1"
+SparseArrays = "1"
+julia = "1.10.0 - 1"
