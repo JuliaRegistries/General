@@ -11,18 +11,24 @@ MicrosoftMPI_jll = "9237b28f-5490-5468-be7b-bb81f5f5e6cf"
 
 ["22.7-26"]
 MPIPreferences = "3da0fdf6-3ccc-4f1b-acd9-58baa6c99267"
-MPItrampoline_jll = "f1f71cc9-e9ae-5b93-9b94-4fe0e1ad3748"
 OpenMPI_jll = "fe0851c0-eecd-5654-98d4-656369965a5c"
 TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
 
 ["22.7-26.3"]
 LazyArtifacts = "4af54fe1-eca0-43a8-85a7-787d91b784e3"
 
+["22.7-26.7"]
+MPItrampoline_jll = "f1f71cc9-e9ae-5b93-9b94-4fe0e1ad3748"
+
 ["23.4-26"]
 LLVMOpenMP_jll = "1d63c593-3942-5779-bab2-d838dc0a180e"
 
 ["23.5-26"]
 HDF5_jll = "0234f1f7-429e-5d53-9886-15a909be8d59"
+
+["26.12-26"]
+CUDA_Runtime_jll = "76a88914-d11a-5bdc-97e0-2f5a05c973a2"
+LazyArtifacts = "4af54fe1-eca0-43a8-85a7-787d91b784e3"
 
 ["26.3-26"]
 MPIABI_jll = "b5ada748-db0f-5fc0-8972-9331c762740c"
