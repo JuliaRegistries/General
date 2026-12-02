@@ -20,15 +20,23 @@ GPUArraysCore = "0.2"
 KernelAbstractions = "0.9.39-0.9"
 Random = "1.10.9-1"
 Reexport = "1.2.2-1"
-StateSpaceSets = "2.5.3-2"
-StaticArrays = "1.9.15-1"
-julia = "1.8.0-1"
 
 ["0.4-0.5.2"]
 Combinatorics = "1.1.0-1"
 
-["0.5-0"]
+["0.4-0.5.4"]
+StateSpaceSets = "2.5.3-2"
+StaticArrays = "1.9.15-1"
+julia = "1.8.0-1"
+
+["0.5-0.5.4"]
 Statistics = "1.11.1-1"
 
 ["0.5.3-0"]
 Combinatorics = "1"
+
+["0.5.5-0"]
+StateSpaceSets = "2.5.0-2"
+StaticArrays = "1.9.0-1"
+Statistics = "1"
+julia = "1.10.0-1"
