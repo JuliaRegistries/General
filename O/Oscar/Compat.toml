@@ -360,17 +360,27 @@ f4ncgb_jll = "0.300.300 - 0.300"
 CodecZlib = "0.7.8 - 0.7"
 TranscodingStreams = "0.11.3 - 0.11"
 
-["1.8 - 1"]
+["1.8"]
 AlgebraicSolving = "0.10.6 - 0.10"
 GAP = "0.17.2 - 0.17"
 Hecke = "0.39.20 - 0.39"
 Nemo = "0.56.1 - 0.56"
-Polymake = "0.13.12 - 0.13"
 Singular = "0.28.10 - 0.28"
+
+["1.8 - 1"]
+Polymake = "0.13.12 - 0.13"
 f4ncgb_jll = "100.0.100 - 100"
 
 ["1.8.0"]
 AbstractAlgebra = "0.50.1 - 0.50"
 
-["1.8.1 - 1"]
+["1.8.1 - 1.8"]
 AbstractAlgebra = "0.50.2 - 0.50"
+
+["1.9 - 1"]
+AbstractAlgebra = "0.52"
+AlgebraicSolving = "0.13"
+GAP = "0.17.9 - 0.17"
+Hecke = "0.41.3 - 0.41"
+Nemo = "0.58"
+Singular = "0.29"
