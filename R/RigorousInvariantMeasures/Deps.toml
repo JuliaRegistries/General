@@ -1,13 +1,10 @@
 [0]
 Arpack = "7d9fca2a-8960-54d3-9f78-7d1dccf2cb97"
-CRlibm = "96374032-68de-5a5b-8d9e-752f78720389"
-DualNumbers = "fa6b7ba4-c1ee-5f82-b5fc-ecf0adba8f74"
 FastRounding = "fa42c844-2597-5d31-933b-ebd51ab2693f"
 IntervalArithmetic = "d1acc4aa-44c8-5952-acd4-ba5d80a2a253"
 IntervalOptimisation = "c7c68f13-a4a2-5b9a-b424-07d005f8d9d2"
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 ProgressMeter = "92933f4c-e287-5a05-a399-4b506db050ca"
-Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
 SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
 StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
 TaylorSeries = "6aa5eb33-94cf-58f4-a9d0-e4b2c4fc25ea"
@@ -30,6 +27,11 @@ TaylorModels = "314ce334-5f6e-57ae-acf6-00b6e903104a"
 ["0 - 0.2.2"]
 Pseudospectra = "d6c5b33e-0240-5bd5-a771-a97ae748a961"
 
+["0 - 0.3"]
+CRlibm = "96374032-68de-5a5b-8d9e-752f78720389"
+DualNumbers = "fa6b7ba4-c1ee-5f82-b5fc-ecf0adba8f74"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+
 ["0.2.1 - 0.2"]
 CUDA = "052768ef-5323-5732-b1bb-66c8b64840ba"
 GLPK = "60bf3e95-4087-53dc-ae20-288a0d20c6a6"
@@ -38,6 +40,11 @@ Polyhedra = "67491407-f73d-577b-9b50-8179a7c68029"
 ["0.2.2 - 0.2"]
 Adapt = "79e6a3ab-5dfb-504d-930d-738a2a938a0e"
 
+["0.3"]
+GenericFFT = "a8297547-1b15-4a5a-a998-a2ac5f1cef28"
+
 ["0.3 - 0"]
 BallArithmetic = "77e4f72b-b5a4-4fb0-ac2a-dcc32095a072"
-GenericFFT = "a8297547-1b15-4a5a-a998-a2ac5f1cef28"
+
+["0.4 - 0"]
+CertifiedPseudospectra = "63762aec-5db2-4bf6-a1b0-d46a1c2dd8e0"
