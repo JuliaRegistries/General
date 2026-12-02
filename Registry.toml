@@ -692,6 +692,7 @@ some amount of consideration when choosing package names.
 0bbe0808-d418-57ff-bb48-dc0bf000ef4b = { name = "poly2tri_jll", path = "jll/P/poly2tri_jll" }
 0bc52ce7-e54a-4624-bf8b-683aa79224c9 = { name = "MaxEntropyGraphs", path = "M/MaxEntropyGraphs" }
 0bc81568-2411-4001-9bf1-c899fa54f385 = { name = "HAML", path = "H/HAML" }
+0bc90ec8-66ae-4354-8e1d-92c57c2bd2b2 = { name = "cuMadNLP", path = "C/cuMadNLP" }
 0bca4576-84f4-4d90-8ffe-ffa030f20462 = { name = "SciMLBase", path = "S/SciMLBase" }
 0bca4874-a2b8-4dca-bc03-d2d86e344f1f = { name = "PyBoltz", path = "P/PyBoltz" }
 0bcc2ff6-69eb-520d-bede-0374fc5bd2fd = { name = "Bedgraph", path = "B/Bedgraph" }
@@ -3322,6 +3323,7 @@ some amount of consideration when choosing package names.
 383c0d22-5f9f-554f-9489-56ea6a7d49ac = { name = "Gnome_themes_extra_jll", path = "jll/G/Gnome_themes_extra_jll" }
 383ca8c5-e4ff-4104-b0a9-f7b279deed53 = { name = "StructuralEquationModels", path = "S/StructuralEquationModels" }
 3843c9a1-1f18-49ff-9d99-1b4c8a8e97ed = { name = "StochasticRounding", path = "S/StochasticRounding" }
+38486723-7c71-48b9-ad12-dc22a86097e8 = { name = "MadNLPCore", path = "M/MadNLPCore" }
 38527215-9240-4c91-a638-d4250620c9e2 = { name = "EmpiricalPotentials", path = "E/EmpiricalPotentials" }
 38540f10-b2f7-11e9-35d8-d573e4eb0ff2 = { name = "CommonSolve", path = "C/CommonSolve" }
 386407dc-74c0-5367-b2ac-4ae54610b78b = { name = "GAP_pkg_cohomolo_jll", path = "jll/G/GAP_pkg_cohomolo_jll" }
@@ -4187,6 +4189,7 @@ some amount of consideration when choosing package names.
 46bd3b77-1c99-43cd-804b-1e14830792b5 = { name = "RandomFourierFeatures", path = "R/RandomFourierFeatures" }
 46be3c60-2ac0-4ecc-a73a-6047605e59ae = { name = "HamiltonianExactDiag", path = "H/HamiltonianExactDiag" }
 46c19be6-bce2-539c-96b6-a48c64de3b10 = { name = "EntropicCone", path = "E/EntropicCone" }
+46c59620-3694-4de2-837b-22aafb5d4f0b = { name = "mtlMadNLP", path = "M/mtlMadNLP" }
 46cd3e9d-64ff-517d-a929-236bc1a1fc9d = { name = "StructuredOptimization", path = "S/StructuredOptimization" }
 46d2c3a1-f734-5fdb-9937-b9b9aeba4221 = { name = "MuladdMacro", path = "M/MuladdMacro" }
 46d52364-bc3b-4fac-a992-eb1d3ef2de15 = { name = "DecisionFocusedLearningAlgorithms", path = "D/DecisionFocusedLearningAlgorithms" }
@@ -8748,6 +8751,7 @@ some amount of consideration when choosing package names.
 94d3a556-5218-437b-92f8-5c9e05288610 = { name = "MultiprecisionExponential", path = "M/MultiprecisionExponential" }
 94d474ba-9a8a-4612-aaf4-76c1836fe059 = { name = "ConleyDynamics", path = "C/ConleyDynamics" }
 94d9ae2c-efc7-56f8-9a02-54c47b797961 = { name = "NativeFileDialog_jll", path = "jll/N/NativeFileDialog_jll" }
+94de30a0-4b21-4ba4-8ea5-b699003ba2ad = { name = "oneMadNLP", path = "O/oneMadNLP" }
 94e1309d-ccf4-42de-905f-515f1d7b1cae = { name = "HealthBase", path = "H/HealthBase" }
 94e857df-77ce-4151-89e5-788b33177be4 = { name = "SIMDTypes", path = "S/SIMDTypes" }
 94ee1d12-ae83-5a48-8b1c-48b8ff168ae0 = { name = "Quaternions", path = "Q/Quaternions" }
@@ -9742,6 +9746,7 @@ a641f28f-8d9e-4160-8071-676a3167f41f = { name = "SMDInterfacesUtils", path = "S/
 a64655d1-1e86-453c-b761-1219f9f51c2b = { name = "StrictModeTest", path = "S/StrictModeTest" }
 a64ab3a6-1e61-46d9-9cad-3303c166b426 = { name = "StructuredOutputs", path = "S/StructuredOutputs" }
 a64e8dd8-bb5a-11ec-104d-290571fc3a8d = { name = "BloqadeSchema", path = "B/BloqadeSchema" }
+a65213e2-99b2-4dc2-8349-7a266ca2b67f = { name = "MadCore", path = "M/MadCore" }
 a6525b86-64cd-54fa-8f65-62fc48bdc0e8 = { name = "SimpleRandom", path = "S/SimpleRandom" }
 a65dc6b1-eb27-53a1-bb3e-dea574b5389e = { name = "Xorg_libpciaccess_jll", path = "jll/X/Xorg_libpciaccess_jll" }
 a660ed4b-f19b-5b77-bc0d-0bc97335ea30 = { name = "GeographicLib_jll", path = "jll/G/GeographicLib_jll" }
@@ -10945,6 +10950,7 @@ ba30903b-d9e8-5048-a5ec-d1f5b0d4b47b = { name = "CodecXz", path = "C/CodecXz" }
 ba355c7d-02a9-511b-bb8a-ec390ce7a57a = { name = "MDAL_jll", path = "jll/M/MDAL_jll" }
 ba385536-920d-53da-b5db-5183e89bfaf8 = { name = "xtl_jll", path = "jll/X/xtl_jll" }
 ba3b429d-c409-5a27-9e45-21aab9233266 = { name = "primecount_jll", path = "jll/P/primecount_jll" }
+ba41df3d-a82f-4c16-9206-08582776670d = { name = "rocMadNLP", path = "R/rocMadNLP" }
 ba4760a4-c768-5bed-964b-cf806dc591cb = { name = "BayesNets", path = "B/BayesNets" }
 ba4b7379-301a-4be0-bee6-171e4e152787 = { name = "SelfOrganizingMaps", path = "S/SelfOrganizingMaps" }
 ba5e3d4b-8524-549f-bc71-e76ad9e9deed = { name = "Jive", path = "J/Jive" }
