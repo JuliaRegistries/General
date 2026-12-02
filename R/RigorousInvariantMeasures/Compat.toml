@@ -1,5 +1,4 @@
 [0]
-CRlibm = "1"
 ProgressMeter = "1"
 StaticArrays = "1"
 
@@ -32,6 +31,9 @@ Pseudospectra = "0.2"
 RecipesBase = "1.1.1-1"
 TaylorModels = "0.6"
 
+["0 - 0.3"]
+CRlibm = "1"
+
 ["0.2.1"]
 CUDA = "3"
 
@@ -61,7 +63,6 @@ Documenter = "1"
 
 ["0.2.3 - 0"]
 Arpack = "0.5"
-DualNumbers = "0.6"
 
 ["0.2.3 - 0.2"]
 Adapt = "4"
@@ -76,10 +77,23 @@ TaylorModels = "0.7"
 TaylorSeries = "0.17"
 julia = "1"
 
-["0.3 - 0"]
+["0.2.3 - 0.3"]
+DualNumbers = "0.6"
+
+["0.3"]
 BallArithmetic = "0.3"
 GenericFFT = "0.1"
 IntervalArithmetic = "1"
+julia = "1.10.0 - 1"
+
+["0.3 - 0"]
 IntervalOptimisation = "0.5"
 TaylorSeries = "0.21"
-julia = "1.10.0 - 1"
+
+["0.4 - 0"]
+BallArithmetic = "0.4"
+CertifiedPseudospectra = "0.1"
+IntervalArithmetic = "1.0.12 - 1"
+LinearAlgebra = "1"
+SparseArrays = "1"
+julia = "1.12.0 - 1"
