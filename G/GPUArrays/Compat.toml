@@ -94,13 +94,18 @@ Adapt = "4.7.3 - 4"
 KernelAbstractions = "0.9.43 - 0.10"
 
 ["12.2 - 12"]
-AcceleratedKernels = "0.5.8 - 0.5"
 GPUArraysCore = "0.2.2"
+
+["12.2 - 12.3"]
+AcceleratedKernels = "0.5.8 - 0.5"
 
 ["12.3 - 12"]
 Adapt = "4.8.0 - 4"
 KernelAbstractions = "0.10"
 KernelInterface = "0.4.7 - 0.4"
+
+["12.4 - 12"]
+AcceleratedKernels = "0.5.14 - 0.5"
 
 ["2.0.0"]
 AbstractFFTs = "0.4"
@@ -171,4 +176,6 @@ LinearAlgebra = "1"
 Printf = "1"
 Random = "1"
 Serialization = "1"
+
+["9.1 - 12.3"]
 Statistics = "1"
