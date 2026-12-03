@@ -1,6 +1,15 @@
 [0]
-DocStringExtensions = "0.9.5 - 0.9"
 Interfaces = "0.3"
 LinearAlgebra = "1"
 SparseArrays = "1"
+
+["0 - 0.1"]
+DocStringExtensions = "0.9.5 - 0.9"
 julia = "1.11.0 - 1"
+
+["0.2 - 0"]
+ConstructionBase = "1.6.0 - 1"
+DocStringExtensions = "0.9.5 - 0.10"
+ForwardDiff = ["0.10", "1"]
+PrecompileTools = "1"
+julia = "1.12.0 - 1"
