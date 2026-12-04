@@ -9,6 +9,12 @@ LazyArrays = "0.20"
 ["0 - 0.4"]
 julia = "1.5.0-1"
 
+["0.10.2 - 0"]
+Adapt = "4.7.0 - 4"
+JSON = ["0.21.4 - 0.21", "1"]
+KernelAbstractions = "0.9 - 0.10"
+Parameters = "0.12.3 - 0.13"
+
 ["0.2 - 0"]
 FileIO = "1"
 
@@ -92,8 +98,10 @@ DataMigrations = ["0.0.3", "0.1"]
 LazyArrays = ["0.20-0.22", "1-2"]
 
 ["0.6.8 - 0"]
-KernelAbstractions = "0.9"
 Statistics = "1"
+
+["0.6.8 - 0.10.1"]
+KernelAbstractions = "0.9"
 
 ["0.6.8 - 0.6"]
 GeometryBasics = "0.3-0.5"
@@ -117,18 +125,20 @@ Parameters = "0.12.3-0.12"
 Random = "1.10.0-1"
 
 ["0.7.9 - 0"]
-JSON = "0.21.4 - 0.21"
 Krylov = "0.9.6 - 0.10"
 LazyArrays = ["0.20 - 0.22", "1 - 2"]
 LinearAlgebra = "1.9.0 - 1"
 MeshIO = "0.4 - 0.5"
-Parameters = "0.12.3 - 0.12"
 Random = "1.10.0 - 1"
 SparseArrays = "1.9.0 - 1"
 julia = "1.10.0 - 1"
 
 ["0.7.9 - 0.10.0"]
 TetGen = "2"
+
+["0.7.9 - 0.10.1"]
+JSON = "0.21.4 - 0.21"
+Parameters = "0.12.3 - 0.12"
 
 ["0.7.9 - 0.8.0"]
 Catlab = "0.16.20 - 0.16"
