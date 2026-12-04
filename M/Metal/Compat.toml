@@ -137,12 +137,14 @@ LLVMDowngrader_jll = "0.10"
 GPUCompiler = "2.8.1 - 2"
 LLVMDowngrader_jll = "0.11"
 
+["1.12"]
+KernelInterface = "0.4"
+LLVMDowngrader_jll = "0.11 - 0.12"
+
 ["1.12 - 1"]
 CEnum = ["0.5", "1"]
 GPUArrays = "12.1.0 - 12"
-KernelInterface = "0.4"
 LLVM = "10.4.0 - 10"
-LLVMDowngrader_jll = "0.11 - 0.12"
 ObjectiveC = "7.1.0 - 7"
 UnsafeAtomics = "0.4"
 
@@ -151,9 +153,17 @@ GPUCompiler = "2.18.0 - 2"
 GPUToolbox = "3.4.0 - 3"
 
 ["1.12.1 - 1"]
+KernelAbstractions = "0.10"
+
+["1.12.1 - 1.12"]
 GPUCompiler = "2.23.1 - 2"
 GPUToolbox = "3.6.0 - 3"
-KernelAbstractions = "0.10"
+
+["1.13 - 1"]
+GPUCompiler = "2.25.0 - 2"
+GPUToolbox = "3.7.0 - 3"
+KernelInterface = "0.4.7 - 0.4"
+LLVMDowngrader_jll = "0.11 - 0.13"
 
 ["1.2"]
 LLVM = "7.2.0-8"
