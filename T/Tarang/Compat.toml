@@ -1,12 +1,10 @@
 [1]
 Adapt = "3-4"
 Arpack = "0.5"
-ChainRulesCore = "1"
 Dates = "1"
 ExponentialUtilities = "1"
 FFTW = "1"
 FastGaussQuadrature = ["0.5", "1"]
-ForwardDiff = "0.10"
 InteractiveUtils = "1"
 KernelAbstractions = "0.9"
 LinearAlgebra = "1"
@@ -16,7 +14,6 @@ MPI = "0.20.23-0.20"
 MPIPreferences = "0.1"
 NetCDF = "0.11-0.12"
 OrderedCollections = "1"
-Parameters = "0.12"
 PencilArrays = "0.19-0.20"
 PencilFFTs = "0.15-0.16"
 Preferences = "1"
@@ -30,10 +27,15 @@ SuiteSparse = "1"
 TOML = "1"
 julia = "1.10.0-1"
 
+["1-1.0.76"]
+ChainRulesCore = "1"
+ForwardDiff = "0.10"
+Parameters = "0.12"
+
 ["1.0.1-1"]
 AbstractFFTs = ["0.5", "1"]
 
-["1.0.6-1"]
+["1.0.6-1.0.76"]
 ArgParse = "1"
 
 ["1.0.76-1"]
