@@ -13,13 +13,15 @@ StructArrays = "09ab397b-f2b6-538f-b94a-2f83cf4a842a"
 ["0.10.2-0"]
 Exodus = "f57ae99e-f805-4780-bdca-96e224be1e5a"
 
-["0.12.1-0"]
+["0.12.1-0.15"]
 AcceleratedKernels = "6a4ca0a5-0e36-4168-a932-d9be78d558f1"
 
 ["0.13-0"]
-GPUArrays = "0c68f7d7-f131-5f86-a1c3-88cf8149b2d7"
 SparseMatricesCSR = "a0a7dd2c-ebf4-11e9-1f05-cf50bc540ca1"
 TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
+
+["0.13-0.15"]
+GPUArrays = "0c68f7d7-f131-5f86-a1c3-88cf8149b2d7"
 
 ["0.13.3-0"]
 DynamicExpressions = "a40a106e-89c9-4ca8-8020-a735e8728b6b"
@@ -29,6 +31,10 @@ BlockArrays = "8e7c35d0-a365-5155-bbbb-fb81a777f24e"
 
 ["0.15.3-0"]
 Preferences = "21216c6a-2e73-6563-6e65-726566657250"
+
+["0.16-0"]
+PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
+ReactantCore = "a3311ec8-5e00-46d5-b541-4f83e724a433"
 
 ["0.2.1-0.2"]
 KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
@@ -52,7 +58,7 @@ TimerOutputs = "a759f4b9-e2f1-59dc-863e-4aeb61b1ea8f"
 ["0.9-0"]
 ForwardDiff = "f6369f11-7733-5829-9624-2563aa707210"
 
-["0.9.1-0"]
+["0.9.1-0.15"]
 Adapt = "79e6a3ab-5dfb-504d-930d-738a2a938a0e"
 
 ["0.9.1-0.9.4"]
