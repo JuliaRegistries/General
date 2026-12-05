@@ -1,7 +1,5 @@
 ["0 - 1"]
-DocStringExtensions = "0.9"
 NamedTupleTools = "0.14"
-Parameters = "0.12"
 TableOperations = "1"
 
 ["0 - 1.1"]
@@ -13,15 +11,26 @@ OrderedCollections = "1.6.0-1"
 Tables = "1.5.0-1"
 julia = "1"
 
+["0 - 1.2"]
+DocStringExtensions = "0.9"
+Parameters = "0.12"
+
 ["1.1.1 - 1.1"]
 SplitApplyCombine = "1.2.3-1"
+
+["1.2"]
+OrderedCollections = "1"
 
 ["1.2 - 1"]
 CSV = ["0.10", "1"]
 DataFrames = "1"
 DelimitedFiles = "1"
 JSON = ["0.21", "1"]
-OrderedCollections = "1"
 SplitApplyCombine = "1"
 Tables = "1"
 julia = "1.10.0 - 1"
+
+["1.3 - 1"]
+DocStringExtensions = "0.9 - 0.10"
+OrderedCollections = "1 - 2"
+Parameters = "0.12 - 0.13"
