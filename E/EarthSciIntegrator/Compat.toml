@@ -17,13 +17,22 @@ EarthSciASTDiff = "0.6.1 - 0.6"
 
 ["0.1 - 0"]
 DiffEqCallbacks = "4"
-EarthSciIO = "0.4"
 SciMLBase = "2 - 3"
+
+["0.1 - 0.4"]
+EarthSciIO = "0.4"
 
 ["0.2"]
 EarthSciAST = "0.14"
 EarthSciASTDiff = "0.6.2 - 0.6"
 
-["0.3 - 0"]
+["0.3 - 0.4"]
 EarthSciAST = "0.17"
 EarthSciASTDiff = "0.8"
+
+["0.5 - 0"]
+Blosc = "0.7"
+EarthSciAST = "0.18"
+EarthSciASTDiff = "0.9"
+EarthSciIO = "0.5"
+Serialization = "1"
