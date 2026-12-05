@@ -6,12 +6,13 @@ Dictionaries = "0.2-0.3"
 
 ["0.1.8 - 1"]
 Dictionaries = "0.2-0.4"
-
-["0.1.8 - 2"]
 LinearAlgebra = "*"
 
 [1]
 PrecompileTools = "1"
+
+["2.0"]
+LinearAlgebra = "*"
 
 ["2.0.0"]
 Dictionaries = "0.2-0.4"
@@ -19,3 +20,7 @@ PrecompileTools = "1"
 
 ["2.0.1 - 2"]
 Dictionaries = "0.2 - 0.4"
+
+["2.1 - 2"]
+LinearAlgebra = ["0.0.0", "1"]
+PrecompileTools = "1"
