@@ -26,12 +26,14 @@ Markdown = "1"
 Memoize = "0.4"
 Polynomials = "4"
 Primes = "0.5"
-PyCall = "1.91.0 - 1"
 QuadGK = "2"
 REPL = "1"
 Roots = "3"
 SpecialFunctions = "2"
 julia = "1.10.0 - 1"
+
+["0.4.10 - 0.4"]
+PyCall = "1.91.0 - 1"
 
 ["0.4.2 - 0.4.5"]
 Statistics = ["0.7", "1"]
@@ -90,3 +92,6 @@ QuadGK = ["0.2", "1-2"]
 Roots = ["0.7-0.8", "1"]
 SpecialFunctions = ["0.6-0.8", "0.10"]
 VersionParsing = "1.1.2-1"
+
+["0.5 - 0"]
+PythonCall = "0.9"
