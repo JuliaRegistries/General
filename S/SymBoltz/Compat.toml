@@ -220,8 +220,13 @@ PreallocationTools = ["0.4.25 - 0.4", "1"]
 Symbolics = "7.7.1 - 7.40.0"
 
 ["2.1 - 2"]
-DataInterpolations = "8 - 10"
 FFTW = "1.10.0 - 1"
 LinearSolve = "5.18.0 - 5"
 ModelingToolkitTearing = "1.19.0 - 1"
 Symbolics = ["7.7.1 - 7.40.0", "7.41.1 - 7"]
+
+["2.1 - 2.2"]
+DataInterpolations = "8 - 10"
+
+["2.3 - 2"]
+FastInterpolations = "0.4.20 - 0.4"
