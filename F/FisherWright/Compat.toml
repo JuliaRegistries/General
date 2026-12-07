@@ -1,4 +1,4 @@
-[0]
+["0 - 1"]
 DataFrames = "1"
 Distributions = "0.25"
 julia = "1.10.0 - 1"
@@ -11,20 +11,25 @@ BnGStructs = "0.2"
 
 ["0.10 - 0"]
 BnGStructs = "0.3 - 0.4"
+
+["0.10 - 1"]
 CRC32c = "1"
 
 ["0.3.3 - 0.7.0"]
 BnGStructs = "0.2.5 - 0.2"
 
-["0.7.1 - 0"]
-Random = "1"
-Statistics = "1"
-
 ["0.7.1 - 0.8.0"]
 BnGStructs = "0.2.5 - 0.3"
+
+["0.7.1 - 1"]
+Random = "1"
+Statistics = "1"
 
 ["0.8.1 - 0.9"]
 BnGStructs = "0.2.5 - 0.4"
 
-["0.9 - 0"]
+["0.9 - 1"]
 LinearAlgebra = "1"
+
+[1]
+BnGStructs = "0.4"
