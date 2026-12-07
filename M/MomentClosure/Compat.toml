@@ -48,9 +48,11 @@ Cumulants = "1.0.6 - 1"
 DataStructures = "0.19.5 - 0.19"
 Distributions = "0.25.127 - 0.25"
 Latexify = "0.16.10 - 0.16"
+julia = "1.10.0 - 1"
+
+["0.4.1 - 0.4.10"]
 Random = "1"
 SciMLBase = "3.21.0 - 3"
-julia = "1.10.0 - 1"
 
 ["0.4.1 - 0.4.4"]
 ModelingToolkit = "11.26.0 - 11"
@@ -69,7 +71,15 @@ DocStringExtensions = "0.9.5 - 0.9"
 ["0.4.10 - 0"]
 DocStringExtensions = "0.9.5 - 0.10"
 
-["0.4.3 - 0"]
+["0.4.11 - 0"]
+Catalyst = "17.1.0 - 17"
+ModelingToolkitBase = "1.81.0 - 1"
+SciMLBase = "3.55.0 - 3"
+SymbolicIndexingInterface = "0.3.47 - 0.3"
+SymbolicUtils = "4.55.0 - 4"
+Symbolics = "7.47.0 - 7"
+
+["0.4.3 - 0.4.10"]
 SymbolicIndexingInterface = "0.3"
 
 ["0.4.4 - 0.4.5"]
@@ -80,12 +90,14 @@ StatsBase = "0.34"
 TermInterface = "2"
 
 ["0.4.6 - 0"]
-ModelingToolkitBase = "1.35.0 - 1"
 PrecompileTools = "1.2.1 - 1"
 
-["0.4.8 - 0"]
+["0.4.6 - 0.4.10"]
+ModelingToolkitBase = "1.35.0 - 1"
+
+["0.4.8 - 0.4.10"]
 SymbolicUtils = "4.46.5 - 4"
 Symbolics = "7.39.2 - 7"
 
-["0.4.9 - 0"]
+["0.4.9 - 0.4.10"]
 Catalyst = "16.2.0 - 17"
