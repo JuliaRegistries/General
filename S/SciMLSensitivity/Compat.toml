@@ -154,7 +154,6 @@ StaticArrays = "1.9.18 - 1"
 StaticArraysCore = "1.4.4 - 1"
 SymbolicIndexingInterface = "0.3.48 - 0.3"
 Tracker = "0.2.38 - 0.2"
-Zygote = "0.7.11 - 0.7"
 
 ["7.112.2 - 7.113"]
 Enzyme = "0.13.163 - 0.13"
@@ -174,6 +173,9 @@ SciMLLogging = "2"
 
 ["7.112.2 - 7.119.1"]
 FunctionWrappersWrappers = "1.9.1 - 1"
+
+["7.112.2 - 7.119.14"]
+Zygote = "0.7.11 - 0.7"
 
 ["7.112.2 - 7.119.7"]
 NonlinearSolveBase = "2.31.0 - 2"
@@ -214,6 +216,9 @@ SciMLBase = "3.47.0 - 3"
 
 ["7.119.10 - 7"]
 NonlinearSolveBase = "2.52.1 - 2"
+
+["7.119.15 - 7"]
+Zygote = ["0.7.11 - 0.7.16", "0.7.21 - 0.7"]
 
 ["7.119.2 - 7"]
 FunctionWrappersWrappers = "1.13.0 - 1"
