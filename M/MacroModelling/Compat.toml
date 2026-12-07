@@ -117,7 +117,7 @@ SymPyPythonCall = "0.1.1-0.1"
 ["0.1.29 - 0.1.30"]
 ThreadedSparseArrays = "0.2"
 
-["0.1.30 - 0"]
+["0.1.30 - 0.2"]
 MatrixEquations = "2"
 
 ["0.1.31 - 0"]
@@ -168,7 +168,6 @@ SymPyPythonCall = "0.2-0.3"
 
 ["0.1.37 - 0"]
 Accessors = "0.1"
-PythonCall = "0.9"
 
 ["0.1.37 - 0.1.38"]
 Subscripts = "0.1.3-0.2"
@@ -179,6 +178,9 @@ Symbolics = "5-6"
 
 ["0.1.37 - 0.1.41"]
 Polyester = "0.7"
+
+["0.1.37 - 0.2"]
+PythonCall = "0.9"
 
 ["0.1.37 - 0.2.1"]
 DynarePreprocessor_jll = "6"
@@ -220,12 +222,14 @@ Symbolics = "5 - 6"
 ["0.1.41 - 0"]
 DataStructures = "0.18 - 0.19"
 Subscripts = "0.1.3 - 0.1"
-SymPyPythonCall = "0.2 - 0.5"
 ThreadedSparseArrays = "0.2.3 - 0.2"
 julia = "1.10.0 - 1"
 
 ["0.1.41 - 0.1"]
 DifferentiationInterface = "0.6 - 0.7"
+
+["0.1.41 - 0.2"]
+SymPyPythonCall = "0.2 - 0.5"
 
 ["0.1.41 - 0.2.1"]
 DocStringExtensions = "0.8 - 0.9"
@@ -244,7 +248,7 @@ LineSearches = "7.4.0 - 7"
 ["0.1.43"]
 Symbolics = "5 - 6"
 
-["0.1.44 - 0"]
+["0.1.44 - 0.2"]
 Symbolics = "5 - 7"
 
 ["0.1.6 - 0"]
@@ -265,4 +269,11 @@ FastLapackInterface = "2"
 ["0.2.2 - 0"]
 DocStringExtensions = "0.8 - 0.10"
 DynarePreprocessor_jll = "6 - 7"
+
+["0.2.2 - 0.2"]
 LinearSolve = ["3", "5"]
+
+["0.3 - 0"]
+EnzymeCore = "0.8"
+LinearSolve = "3 - 5"
+MatrixEquations = "2 - 3"
