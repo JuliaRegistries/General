@@ -1,5 +1,4 @@
 [0]
-CSV = "0.10"
 FastPow = "0.1"
 RecipesBase = "1"
 Reexport = "1"
@@ -38,6 +37,9 @@ MuladdMacro = "0.2"
 
 ["0 - 0.4.1"]
 JSON = "0.21"
+
+["0 - 0.5.3"]
+CSV = "0.10"
 
 ["0.1.2 - 0.1"]
 PointNeighbors = "0.2"
@@ -112,13 +114,15 @@ ForwardDiff = "1"
 DataFrames = "1.6.0 - 1"
 Polyester = "0.7.10 - 0.7"
 StrideArraysCore = "0.5.7 - 0.5"
-TimerOutputs = "0.5.25 - 0.5"
-TrixiBase = "0.1.5 - 0.1"
 WriteVTK = "1.21.2 - 1"
 julia = "1.10.0 - 1"
 
 ["0.3.2 - 0.4.2"]
 PointNeighbors = "0.6.3 - 0.6"
+
+["0.3.2 - 0.5.3"]
+TimerOutputs = "0.5.25 - 0.5"
+TrixiBase = "0.1.5 - 0.1"
 
 ["0.4.1 - 0"]
 Statistics = "1"
@@ -135,7 +139,7 @@ Accessors = "0.1.43 - 0.1"
 ["0.4.4 - 0.4"]
 PointNeighbors = "0.6.5 - 0.6"
 
-["0.5 - 0"]
+["0.5 - 0.5.3"]
 PointNeighbors = "0.6.6 - 0.6"
 
 ["0.5.1 - 0"]
@@ -146,3 +150,9 @@ Random = "1"
 
 ["0.5.2 - 0"]
 SciMLBase = "3"
+
+["0.5.4 - 0"]
+CSV = ["0.10", "1"]
+PointNeighbors = "0.6.9 - 0.6"
+TimerOutputs = "1.2.0 - 1"
+TrixiBase = "0.2"
