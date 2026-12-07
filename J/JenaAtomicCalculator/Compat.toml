@@ -1,13 +1,10 @@
 [0]
 BSplineKit = "0.19"
-DataStructures = "0.18"
 FastGaussQuadrature = "1"
 FortranFiles = "0.6"
 GSL = "1"
 GaussQuadrature = "0.5"
 HypergeometricFunctions = "0.3"
-JLD2 = "0.5"
-SymEngine = "0.12"
 WignerSymbols = "2"
 
 ["0 - 0.1"]
@@ -28,6 +25,11 @@ Pluto = "0.20"
 
 ["0 - 0.5"]
 MacroTools = "0.5"
+
+["0 - 0.7"]
+DataStructures = "0.18"
+JLD2 = "0.5"
+SymEngine = "0.12"
 
 ["0.2 - 0"]
 Cubature = "1.5.0 - 1"
@@ -51,3 +53,8 @@ julia = "1.10.0 - 1"
 ArnoldiMethod = "0.4"
 SparseArrays = "1.12.0 - 1"
 julia = "1.12.0 - 1"
+
+["0.8 - 0"]
+DataStructures = "0.18 - 0.19"
+JLD2 = "0.5 - 0.6"
+SymEngine = "0.12 - 0.13"

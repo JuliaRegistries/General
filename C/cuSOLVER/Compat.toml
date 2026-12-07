@@ -60,7 +60,7 @@ CUDACore = "6.3.1"
 cuBLAS = "6.3.1"
 cuSPARSE = "6.3.1"
 
-["6.4 - 6"]
+["6.4 - 6.5"]
 CUDA_Runtime_jll = "0.25"
 
 ["6.4.0"]
@@ -86,7 +86,14 @@ CUDACore = "6.5.0"
 cuBLAS = "6.5.0"
 cuSPARSE = "6.5.0"
 
-["6.5.1 - 6"]
+["6.5.1 - 6.5"]
 CUDACore = "6.5.1"
 cuBLAS = "6.5.1"
 cuSPARSE = "6.5.1"
+
+["6.6 - 6"]
+CUDACore = "6.6.0"
+CUDA_Runtime_jll = "0.26"
+ScopedValues = "1.1.0 - 1"
+cuBLAS = "6.6.0"
+cuSPARSE = "6.6.0"

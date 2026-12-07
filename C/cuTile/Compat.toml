@@ -51,9 +51,11 @@ LMDB = "3"
 SHA = "0.7"
 
 ["0.3.2 - 1"]
-CUDA_Tile_jll = "13.3.0 - 13"
 GPUToolbox = "3"
 Preferences = "1.5.0 - 1"
+
+["0.3.2 - 1.1"]
+CUDA_Tile_jll = "13.3.0 - 13"
 
 [1]
 CUDACore = "6.3.0 - 6"
@@ -67,11 +69,18 @@ LMDB = "3"
 SHA = "0.7"
 Scratch = "1.2.0 - 1"
 
-["1.1 - 1"]
+["1.1"]
 CUDA_Compiler_jll = "0.5 - 0.6"
 CompilerCaching = "0.5.4 - 0.5"
+IRStructurizer = "0.7"
+
+["1.1 - 1"]
 GPUArrays = "11 - 12"
 GPUCompiler = "2.13.0 - 2"
-IRStructurizer = "0.7"
 ObjectFile = "0.5 - 0.6"
 Random = "1.11.0 - 1"
+
+["1.2 - 1"]
+CUDA_Compiler_jll = "0.6.3 - 0.6"
+CompilerCaching = "0.6.1 - 0.6"
+IRStructurizer = "0.7 - 0.8"

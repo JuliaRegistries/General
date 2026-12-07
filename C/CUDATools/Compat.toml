@@ -76,8 +76,10 @@ CUDACore = "6.4.2"
 CUPTI = "6.4.2"
 NVML = "6.4.2"
 
-["6.5 - 6"]
+["6.5"]
 GPUCompiler = "2.12.0 - 2"
+
+["6.5 - 6"]
 KernelInterface = "0.4"
 
 ["6.5.0"]
@@ -85,7 +87,13 @@ CUDACore = "6.5.0"
 CUPTI = "6.5.0"
 NVML = "6.5.0"
 
-["6.5.1 - 6"]
+["6.5.1 - 6.5"]
 CUDACore = "6.5.1"
 CUPTI = "6.5.1"
 NVML = "6.5.1"
+
+["6.6 - 6"]
+CUDACore = "6.6.0"
+CUPTI = "6.6.0"
+GPUCompiler = "2.24.0 - 2"
+NVML = "6.6.0"

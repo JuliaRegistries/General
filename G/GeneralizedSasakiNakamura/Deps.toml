@@ -1,11 +1,18 @@
 [0]
-DifferentialEquations = "0c46a032-eb83-5123-abaf-570d42b7fbaa"
-Interpolations = "a98d9a8b-a2ab-59e6-89dd-64a1c18fca59"
-Roots = "f2b01f46-fcfa-551c-844a-d8ac1e96c665"
 SpinWeightedSpheroidalHarmonics = "680e17a6-2a17-48fd-ae01-e2b5a643bef0"
 
 ["0 - 0.2"]
 QuadGK = "1fd47b50-473d-5c70-9696-f719f8f3bcdc"
+
+["0 - 0.9"]
+DifferentialEquations = "0c46a032-eb83-5123-abaf-570d42b7fbaa"
+Interpolations = "a98d9a8b-a2ab-59e6-89dd-64a1c18fca59"
+Roots = "f2b01f46-fcfa-551c-844a-d8ac1e96c665"
+
+["0.10 - 0"]
+OrdinaryDiffEq = "1dea7af3-3e70-54e6-95c3-0bf5283fa5ed"
+PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
+SciMLBase = "0bca4576-84f4-4d90-8ffe-ffa030f20462"
 
 ["0.3 - 0"]
 ForwardDiff = "f6369f11-7733-5829-9624-2563aa707210"
@@ -26,15 +33,17 @@ KerrGeodesics = "53139c06-1eed-45f1-8780-9fca08ecab11"
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 SpecialFunctions = "276daf66-3868-5448-9aa4-cd146d93841b"
 
-["0.8 - 0"]
+["0.8 - 0.9"]
 AdaptiveLevin = "cb2033fd-04a4-45e1-a176-a3c784c945f7"
 
 ["0.8.5 - 0"]
 Logging = "56ddb016-857b-54e1-b83d-db4d58db5568"
 LoggingExtras = "e6f89c97-d47a-5376-807f-9c37f3926c36"
 
+["0.9"]
+Serialization = "9e88b42a-f829-5b0c-bbe9-9e923198166b"
+
 ["0.9 - 0"]
 HDF5 = "f67ccb44-e63f-5c2f-98bd-6dc0ccc4ba2f"
 LsqFit = "2fda8390-95c7-5789-9bda-21331edee243"
 Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
-Serialization = "9e88b42a-f829-5b0c-bbe9-9e923198166b"

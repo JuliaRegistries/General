@@ -1,7 +1,3 @@
-[0]
-DifferentialEquations = "7"
-Roots = "2"
-
 ["0 - 0.2"]
 QuadGK = "2"
 SpinWeightedSpheroidalHarmonics = "0.3"
@@ -9,6 +5,20 @@ julia = "1"
 
 ["0 - 0.4.2"]
 Interpolations = "0.14"
+
+["0 - 0.9"]
+DifferentialEquations = "7"
+Roots = "2"
+
+["0.10 - 0"]
+KerrGeodesics = "0.5.2 - 0.5"
+LinearAlgebra = "1.12.0 - 1"
+OrdinaryDiffEq = "6.111.0 - 6"
+PrecompileTools = "1.2.0 - 1"
+Printf = "1.11.0 - 1"
+SciMLBase = "2.155.0 - 2"
+SpinWeightedSpheroidalHarmonics = "1.5.0 - 1"
+julia = "1.12.0 - 1"
 
 ["0.3 - 0"]
 ForwardDiff = "0.10"
@@ -24,11 +34,13 @@ julia = "1.8.0-1"
 HypergeometricFunctions = "0.3.23-0.3"
 
 ["0.4.3 - 0"]
-SpinWeightedSpheroidalHarmonics = "1"
 TaylorSeries = "0.18"
 
 ["0.4.3 - 0.8"]
 Interpolations = "0.15"
+
+["0.4.3 - 0.9"]
+SpinWeightedSpheroidalHarmonics = "1"
 
 ["0.5.3 - 0.5"]
 Optimization = "4"
@@ -39,12 +51,14 @@ StaticArrays = "1.9.11-1"
 
 ["0.7 - 0"]
 HypergeometricFunctions = "0.3.23 - 0.3"
-LinearAlgebra = "1.10.0 - 1"
 SpecialFunctions = "2.6.1 - 2"
 StaticArrays = "1.9.11 - 1"
 
 ["0.7 - 0.8.3"]
 KerrGeodesics = "0.1.7 - 0.1"
+
+["0.7 - 0.9"]
+LinearAlgebra = "1.10.0 - 1"
 
 ["0.7.0"]
 julia = "1.8.0 - 1"
@@ -52,7 +66,7 @@ julia = "1.8.0 - 1"
 ["0.7.1 - 0.8.4"]
 julia = "1.9.0 - 1"
 
-["0.8 - 0"]
+["0.8 - 0.9"]
 AdaptiveLevin = "0.1.1 - 0.1"
 
 ["0.8.4 - 0.8"]
@@ -60,12 +74,16 @@ KerrGeodesics = "0.2.1 - 0.2"
 
 ["0.8.5 - 0"]
 LoggingExtras = "1.2.0 - 1"
+
+["0.8.5 - 0.9"]
 julia = "1.10.0 - 1"
+
+["0.9"]
+Interpolations = "0.15 - 0.16"
+KerrGeodesics = "0.3"
+Printf = "1.10.0 - 1"
+Serialization = "1.10.0 - 1"
 
 ["0.9 - 0"]
 HDF5 = "0.17"
-Interpolations = "0.15 - 0.16"
-KerrGeodesics = "0.3"
 LsqFit = "0.15"
-Printf = "1.10.0 - 1"
-Serialization = "1.10.0 - 1"

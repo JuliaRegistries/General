@@ -54,7 +54,7 @@ CUDACore = "6.3.1"
 ["6.4"]
 GPUArrays = "11.5.14 - 11"
 
-["6.4 - 6"]
+["6.4 - 6.5"]
 CUDA_Runtime_jll = "0.25"
 
 ["6.4.0"]
@@ -74,5 +74,9 @@ KernelInterface = "0.4"
 ["6.5.0"]
 CUDACore = "6.5.0"
 
-["6.5.1 - 6"]
+["6.5.1 - 6.5"]
 CUDACore = "6.5.1"
+
+["6.6 - 6"]
+CUDACore = "6.6.0"
+CUDA_Runtime_jll = "0.26"

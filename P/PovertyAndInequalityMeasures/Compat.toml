@@ -2,15 +2,17 @@
 IterableTables = "1"
 IteratorInterfaceExtensions = "1"
 TableTraits = "1"
-julia = "1"
 
-["1-1.0.5"]
+["1 - 1.0.5"]
 TableTraitsUtils = "1.0.1-1"
+
+["1.0"]
+julia = "1"
 
 ["1.0.1"]
 DataFrames = "0.21.7-0.21"
 
-["1.0.2-1.0.3"]
+["1.0.2 - 1.0.3"]
 DataFrames = "0.21.7-0.22"
 
 ["1.0.5"]
@@ -20,9 +22,12 @@ DataFrames = ["0.21.7-0.22", "1"]
 ["1.0.8"]
 CSV = ["0.9", "1"]
 
-["1.0.8-1"]
+["1.0.8 - 1"]
 DataFrames = "1"
 TableTraitsUtils = "1"
 
-["1.0.9-1"]
+["1.0.9 - 1"]
 CSV = "0.10"
+
+["1.1 - 1"]
+julia = "1.10.0 - 1"

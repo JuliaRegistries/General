@@ -587,6 +587,8 @@ SciMLPublic = "1"
 ["6.2.2 - 7"]
 NeuralOperators = "0.5 - 0.7"
 OptimizationOptimisers = "0.3.21 - 0.3"
+
+["6.2.2 - 7.5"]
 QuasiMonteCarlo = "0.3.5 - 0.4"
 
 ["6.2.3 - 7"]
@@ -596,14 +598,21 @@ PrecompileTools = "1.2.1 - 1"
 Enzyme = "0.13.203 - 0.13"
 FastGaussQuadrature = "1.0.2 - 1"
 ModelingToolkit = "11.43.0 - 11"
-ModelingToolkitNeuralNets = "2.8.0 - 2"
 Optimization = "5.9.1 - 5"
-PDEBase = "0.1.36 - 0.1"
 SciMLBase = "3.54.0 - 3"
 SymbolicUtils = "4.46.6 - 4"
 
 ["7 - 7.4"]
 ModelingToolkitBase = "1.72.0 - 1"
 
+["7 - 7.5"]
+ModelingToolkitNeuralNets = "2.8.0 - 2"
+PDEBase = "0.1.36 - 0.1"
+
 ["7.5 - 7"]
 ModelingToolkitBase = "1.77.0 - 1"
+
+["7.6 - 7"]
+ModelingToolkitNeuralNets = "2.8.1 - 2"
+PDEBase = "0.1.44 - 0.1"
+QuasiMonteCarlo = "0.3.5 - 0.5"

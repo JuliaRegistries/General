@@ -6,13 +6,33 @@ InteractiveUtils = "1"
 JSON = "1"
 Markdown = "1"
 Pkg = "1"
-Pluto = "0.20.6 - 0.20"
 PlutoDependencyExplorer = "1"
 Random = "1"
 SHA = "0.7"
 UUIDs = "1"
+
+["0 - 0.2"]
 WasmTarget = "0.5.2 - 0.5"
 julia = "1.12"
 
-["0.2.1 - 0"]
+["0 - 0.3"]
+Pluto = "0.20.6 - 0.20"
+
+["0.2.1 - 0.3.1"]
 NodeJS_24_jll = "24.18.0"
+
+["0.3 - 0"]
+julia = "1.12 - 1.13"
+
+["0.3.0"]
+WasmTarget = "0.7"
+
+["0.3.1"]
+WasmTarget = "0.7.1 - 0.7"
+
+["0.3.2 - 0"]
+NodeJS_24_jll = "24"
+WasmTarget = ["0.7.1 - 0.99", "1"]
+
+["0.4 - 0"]
+Pluto = "1.1.0 - 1"

@@ -20,11 +20,21 @@ GLM = "1.9.0 - 1"
 ["0.2"]
 CausalTargeted = "0.4"
 
-["0.2 - 0"]
+["0.2 - 0.3.1"]
 CausalDynamics = "0.5"
 
 ["0.3.0"]
 CausalTargeted = "0.5"
 
-["0.3.1 - 0"]
+["0.3.1"]
 CausalTargeted = "0.5.3 - 0.5"
+
+["0.3.2"]
+CausalDynamics = "0.6"
+
+["0.3.2 - 0"]
+CausalTargeted = "0.6"
+PrecompileTools = "1"
+
+["0.3.3 - 0"]
+CausalDynamics = "0.6 - 0.7"
