@@ -26,6 +26,8 @@ jobs:
           import CompatHelper
           subdirs = String[
               ".ci",
+              ".ci/AutoMerge",
+              ".ci/Treecheck",
           ]
           CompatHelper.main(; subdirs)
         shell: julia --color=yes {0}
