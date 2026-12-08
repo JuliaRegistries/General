@@ -1,18 +1,27 @@
 [0]
-Base64 = "2a0f44e3-6c83-55bd-87e4-b1978d98bd5f"
 Briareus = "3e76a6d5-f1ed-43d7-92cb-456a492121d6"
-GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
-Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 Observables = "510215fc-4207-5dde-b226-833fc4488ee2"
 PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
 Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
+
+["0 - 0.3"]
+Base64 = "2a0f44e3-6c83-55bd-87e4-b1978d98bd5f"
+GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
 QML = "2db162a6-7e43-52c3-8d84-290c1c42d82a"
 QMLMakie = "08f9cac3-3b11-4f1c-9d88-d0e81c500f64"
 Qt6Base_jll = "c0090381-4147-56d7-9ebc-da0b1113ec56"
 Qt6Declarative_jll = "629bc702-f1f5-5709-abd5-49b8460ea067"
-TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
 
 ["0.2 - 0"]
 SHA = "ea8e919c-243c-51af-8825-aaa63cd721ce"
 ZipArchives = "49080126-0e18-4c2a-b176-c102e4b3760c"
+
+["0.4 - 0"]
+Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
+HTTP = "cd3eb016-35fb-5094-929b-558a96fad6f3"
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+Sockets = "6462fe0b-24de-5631-8697-dd941f90decc"

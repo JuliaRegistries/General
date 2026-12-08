@@ -1,20 +1,22 @@
 [0]
-Base64 = "1"
-GLMakie = "0.13"
-Libdl = "1"
 LinearAlgebra = "1"
 Observables = "0.5"
 PrecompileTools = "1"
 Printf = "1"
-QML = "0.13"
-QMLMakie = "0.3"
-Qt6Base_jll = "6.8.0 - 6"
-Qt6Declarative_jll = "6.8.0 - 6"
 TOML = "1"
 julia = "1.10.0 - 1"
 
 ["0 - 0.1"]
 Briareus = "0.1"
+
+["0 - 0.3"]
+Base64 = "1"
+GLMakie = "0.13"
+Libdl = "1"
+QML = "0.13"
+QMLMakie = "0.3"
+Qt6Base_jll = "6.8.0 - 6"
+Qt6Declarative_jll = "6.8.0 - 6"
 
 ["0.2 - 0"]
 SHA = ["0.7", "1"]
@@ -26,5 +28,13 @@ Briareus = "0.2"
 ["0.2.1 - 0.2"]
 Briareus = "0.2.1 - 0.2"
 
-["0.3 - 0"]
+["0.3"]
 Briareus = "0.3"
+
+["0.4 - 0"]
+Artifacts = "1"
+Briareus = "0.4"
+HTTP = "1"
+JSON = "1"
+Random = "1"
+Sockets = "1"
