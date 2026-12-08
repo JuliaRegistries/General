@@ -1,7 +1,6 @@
 [0]
 Arrow = "2"
 CodecBzip2 = "0.7 - 0.8"
-DataInterpolations = "6 - 8"
 Dates = "1"
 Downloads = "1"
 KernelAbstractions = "0.9"
@@ -12,3 +11,12 @@ Serialization = "1"
 SpecialFunctions = "2"
 TOML = "1"
 julia = "1.10.0 - 1"
+
+["0 - 0.1"]
+DataInterpolations = "6 - 8"
+
+["0.2 - 0"]
+Adapt = "4"
+CodecZlib = "0.7"
+DataInterpolations = ["4", "6 - 8"]
+JSON = "1.7.1 - 1"
