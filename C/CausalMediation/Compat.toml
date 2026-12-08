@@ -33,8 +33,14 @@ CausalTargeted = "0.5.3 - 0.5"
 CausalDynamics = "0.6"
 
 ["0.3.2 - 0"]
-CausalTargeted = "0.6"
 PrecompileTools = "1"
 
-["0.3.3 - 0"]
+["0.3.2 - 0.3.3"]
+CausalTargeted = "0.6"
+
+["0.3.3"]
 CausalDynamics = "0.6 - 0.7"
+
+["0.3.4 - 0"]
+CausalDynamics = "0.6 - 0.8"
+CausalTargeted = ["0.6", "0.9"]
