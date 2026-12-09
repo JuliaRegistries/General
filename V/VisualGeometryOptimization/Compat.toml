@@ -33,6 +33,12 @@ VisualGeometryDatasets = "0.3"
 julia = "1.10.0 - 1"
 
 [2]
-NLLSModel = "0.1"
 OptimizationVariableInterface = "0.3"
+
+["2.0.0"]
+NLLSModel = "0.1"
 SecondOrderOptimization = "0.2"
+
+["2.0.1 - 2"]
+NLLSModel = "0.2.2 - 0.2"
+SecondOrderOptimization = "0.3"
