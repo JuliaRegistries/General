@@ -110,9 +110,6 @@ PeriodicTable = "1.1.0-1"
 ["0.18.0"]
 SimpleCrystals = "0.1.6-0.1"
 
-["0.18.1 - 0"]
-UnitfulAtomic = "1"
-
 ["0.18.1 - 0.20"]
 LinearAlgebra = "1.7.0-1"
 Random = "1.7.0-1"
@@ -124,6 +121,9 @@ Zygote = "0.6.67-0.6"
 
 ["0.18.1 - 0.21.1"]
 SimpleCrystals = "0.2"
+
+["0.18.1 - 1"]
+UnitfulAtomic = "1"
 
 ["0.18.3"]
 Enzyme = "0.11.11-0.11"
@@ -159,7 +159,7 @@ julia = "1.5.0-1"
 Reexport = ["0.2", "1"]
 StaticArrays = ["0.12", "1"]
 
-["0.2.2 - 0"]
+["0.2.2 - 1"]
 Distances = "0.10"
 NearestNeighbors = "0.4"
 
@@ -176,12 +176,12 @@ Random = "1.9.0-1"
 SparseArrays = "1.9.0-1"
 Statistics = "1.9.0-1"
 
-["0.21.1 - 0"]
-AtomsCalculators = "0.2"
-BioStructures = "4"
-
 ["0.21.1 - 0.22.1"]
 CellListMap = "0.8.11-0.9"
+
+["0.21.1 - 1"]
+AtomsCalculators = "0.2"
+BioStructures = "4"
 
 ["0.21.2 - 0.21"]
 AtomsBase = "0.4"
@@ -191,33 +191,39 @@ SimpleCrystals = "0.3"
 UnsafeAtomicsLLVM = "0.1-0.2"
 
 ["0.22 - 0"]
-Atomix = ["0.1", "1"]
-AtomsBase = "0.5"
 GPUArrays = "11"
 KernelAbstractions = "0.9"
-SimpleCrystals = "0.4"
 
 ["0.22 - 0.22.1"]
 julia = "1.10.0-1"
 
+["0.22 - 1"]
+Atomix = ["0.1", "1"]
+AtomsBase = "0.5"
+SimpleCrystals = "0.4"
+
 ["0.22.2 - 0"]
 CellListMap = "0.8.11 - 0.9"
-Chemfiles = "0.10.3 - 0.10"
-Distributions = "0.23 - 0.25"
-Graphs = "1.8.0 - 1"
 LinearAlgebra = "1.9.0 - 1"
-PeriodicTable = "1.1.0 - 1"
 Random = "1.9.0 - 1"
-SparseArrays = "1.9.0 - 1"
-StaticArrays = "1.8.2 - 1"
 Statistics = "1.9.0 - 1"
-julia = "1.10.0 - 1"
 
 ["0.22.2 - 0.22"]
 UnsafeAtomicsLLVM = "0.1 - 0.2"
 
+["0.22.2 - 1"]
+Chemfiles = "0.10.3 - 0.10"
+Distributions = "0.23 - 0.25"
+Graphs = "1.8.0 - 1"
+PeriodicTable = "1.1.0 - 1"
+SparseArrays = "1.9.0 - 1"
+StaticArrays = "1.8.2 - 1"
+julia = "1.10.0 - 1"
+
 ["0.23 - 0"]
 AcceleratedKernels = "0.4.3 - 0.4"
+
+["0.23 - 1"]
 DataStructures = "0.18 - 0.19"
 FFTW = "1"
 SpecialFunctions = "2"
@@ -232,28 +238,27 @@ Distributions = "0.23-0.25"
 ["0.3 - 0.5"]
 julia = "1.6.0-1"
 
-["0.4 - 0"]
-Unitful = "1"
-
 ["0.4 - 0.5"]
 BioStructures = ["0.10-0.11", "1"]
+
+["0.4 - 1"]
+Unitful = "1"
 
 ["0.5"]
 CellListMap = "0.5"
 
 ["0.5 - 0"]
 Combinatorics = "1"
-EzXML = "1"
 
 ["0.5 - 0.13"]
 Chemfiles = "0.10"
 
+["0.5 - 1"]
+EzXML = "1"
+
 ["0.6"]
 AtomsBase = "0.1"
 NNlib = "0.7"
-
-["0.6 - 0"]
-Reexport = "1"
 
 ["0.6 - 0.10.2"]
 Zygote = "0.6.30-0.6"
@@ -274,5 +279,26 @@ julia = "1.7.0-1"
 ["0.6 - 0.21"]
 ChainRulesCore = "1"
 
+["0.6 - 1"]
+Reexport = "1"
+
 ["0.7 - 0.14"]
 AtomsBase = "0.2"
+
+[1]
+AcceleratedKernels = "0.5"
+Adapt = "4.7.0 - 4"
+CellListMap = "0.10.7 - 0.10"
+Distributed = "1.10.0 - 1"
+FillArrays = "1"
+GPUArrays = "11 - 12"
+KernelAbstractions = "0.10.8 - 0.10"
+KernelInterface = "0.4"
+LazyArtifacts = "1"
+LinearAlgebra = "1.10.0 - 1"
+PhiloxRNG = "1"
+ProgressMeter = "1.10.0 - 1"
+Random = "1.10.0 - 1"
+Statistics = "1.10.0 - 1"
+StatsBase = "0.34.6 - 0.34"
+Suppressor = "0.2"
