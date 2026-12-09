@@ -226,7 +226,6 @@ MLJBase = "0.2.3-0.2"
 
 ["0.20 - 0"]
 MLJEnsembles = "0.4"
-MLJIteration = "0.6"
 MLJTuning = "0.8"
 
 ["0.20 - 0.20.1"]
@@ -237,6 +236,9 @@ MLJBase = "1"
 
 ["0.20 - 0.20.7"]
 StatisticalMeasures = "0.1"
+
+["0.20 - 0.23"]
+MLJIteration = "0.6"
 
 ["0.20.1 - 0"]
 MLJBalancing = "0.1"
@@ -280,15 +282,17 @@ OpenML = "0.2 - 0.3"
 ProgressMeter = "1.1.0 - 1"
 Reexport = "1.2.0 - 1"
 StatsBase = "0.32 - 0.34"
-julia = "1.6.0 - 1"
 
 ["0.20.9 - 0.21"]
 CategoricalArrays = "0.8 - 0.10"
 
+["0.20.9 - 0.23"]
+julia = "1.6.0 - 1"
+
 ["0.20.9 - 0.23.2"]
 MLJBase = "1.5.0 - 1"
 
-["0.21 - 0"]
+["0.21 - 0.23"]
 MLJModels = "0.18"
 MLJTransforms = "0.1.1 - 0.1"
 
@@ -296,7 +300,7 @@ MLJTransforms = "0.1.1 - 0.1"
 CategoricalArrays = "1"
 StatisticalMeasures = "0.3"
 
-["0.23.1 - 0"]
+["0.23.1 - 0.23"]
 MLJWrappers = "0.1"
 
 ["0.23.2 - 0"]
@@ -304,6 +308,13 @@ DataAPI = "1.16.0 - 1"
 
 ["0.23.3 - 0"]
 MLJBase = "1.14.0 - 1"
+
+["0.24 - 0"]
+MLJIteration = "0.7"
+MLJModels = "1"
+MLJTransforms = "0.3"
+MLJWrappers = "0.2"
+julia = "1.10.0 - 1"
 
 ["0.3"]
 MLJBase = "0.4"
