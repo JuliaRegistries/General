@@ -7,7 +7,6 @@ DSP = "717857b8-e6f2-59f4-9121-6e50c889abd2"
 DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
 Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
 Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
-DocStringExtensions = "ffbed154-4ef7-542d-bbb7-c09d3a79fcae"
 FFTW = "7a1cc6ca-52ef-59f5-83cd-3a7055c09341"
 JLD2 = "033835bb-8acc-5ee8-8aae-3f567f8a3819"
 LIBSVM = "b1bec4e5-fd48-53fe-b0cb-9723c09d164b"
@@ -33,6 +32,9 @@ TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
 CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
 GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
 
+["0 - 0.8"]
+DocStringExtensions = "ffbed154-4ef7-542d-bbb7-c09d3a79fcae"
+
 ["0.4 - 0"]
 DataDeps = "124859b0-ceae-595e-8997-d05f6a7a8dfe"
 EuropeanDataFormat = "6e7d3c7c-811f-4696-823f-91ac5a3cab82"
@@ -48,3 +50,8 @@ SpecialFunctions = "276daf66-3868-5448-9aa4-cd146d93841b"
 
 ["0.8 - 0"]
 Tables = "bd369af6-aec1-5ad0-b16a-f7cc5008161c"
+
+["0.9 - 0"]
+Base64 = "2a0f44e3-6c83-55bd-87e4-b1978d98bd5f"
+LazyArtifacts = "4af54fe1-eca0-43a8-85a7-787d91b784e3"
+StatsAPI = "82ae8749-77ed-4fe6-ae5f-f523153014b0"
