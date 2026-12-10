@@ -3,15 +3,33 @@ Combinatorics = "1"
 DataStructures = "0.18"
 DocStringExtensions = "0.9"
 JuMP = "1"
+
+["0 - 0.1"]
 julia = "1.8.0-1"
 
-["0-0.1.0"]
+["0 - 0.1.0"]
 AbstractAlgebra = "0.31-0.32"
 
 ["0.1.1"]
 AbstractAlgebra = "0.31-0.33"
 
-["0.1.2-0"]
+["0.1.2 - 0"]
+ProgressMeter = "1"
+
+["0.1.2 - 0.1"]
 AbstractAlgebra = "0.31-0.41"
 GenericLinearAlgebra = "0.3"
-ProgressMeter = "1"
+
+["0.2 - 0"]
+AbstractAlgebra = "0.44 - 0.50"
+AbstractPermutations = "0.3.1 - 0.3"
+ClusteredLowRankSolver = "1.0.15 - 2"
+GenericLinearAlgebra = ["0.3", "0.4.2 - 0.4"]
+LinearAlgebra = "1"
+Memoization = "0.2.2 - 0.2"
+PermutationGroups = "0.6.3 - 0.6"
+SDPSymmetryReduction = "0.2"
+SparseArrays = "1"
+SymbolicWedderburn = "0.4.1 - 0.4"
+ThreadSafeDicts = "0.1.6 - 0.1"
+julia = "1.8.0 - 1"
