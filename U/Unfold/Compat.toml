@@ -3,10 +3,8 @@ DataFrames = "1"
 Distributions = "0.25"
 GLM = "1"
 IterativeSolvers = "0.9"
-MLBase = "0.9"
 Missings = "1"
 ProgressMeter = "1"
-StaticArrays = "1"
 Tables = "1"
 
 ["0 - 0.3.11"]
@@ -40,6 +38,10 @@ MixedModels = "4"
 
 ["0 - 0.8.11"]
 TimerOutputs = "0.5"
+
+["0 - 0.8.13"]
+MLBase = "0.9"
+StaticArrays = "1"
 
 ["0 - 0.8.4"]
 julia = "1.6.0-1"
@@ -101,7 +103,6 @@ Tullio = "0.3"
 LinearAlgebra = "1"
 
 ["0.7 - 0"]
-Logging = "1"
 Random = "1"
 SimpleTraits = "0.9"
 SparseArrays = "1"
@@ -111,6 +112,9 @@ TypedTables = "1"
 
 ["0.7 - 0.8.11"]
 OrderedCollections = "1"
+
+["0.7 - 0.8.13"]
+Logging = "1"
 
 ["0.7.7 - 0"]
 JLD2 = "0.5"
@@ -132,13 +136,15 @@ DSP = "0.7-0.8"
 ["0.8.10 - 0"]
 MLUtils = "0.4.8 - 0.4"
 
-["0.8.11 - 0"]
+["0.8.11 - 0.8.13"]
 CUDA = "4 - 6"
 
 ["0.8.12 - 0"]
 OrderedCollections = "1 - 2"
-StatsFuns = "1 - 2"
 TimerOutputs = ["0.5", "1"]
+
+["0.8.12 - 0.8.13"]
+StatsFuns = "1 - 2"
 
 ["0.8.13 - 0"]
 DocStringExtensions = "0.9 - 0.10"
@@ -151,12 +157,8 @@ BSplineKit = "0.16-0.18"
 BSplineKit = "0.16-0.17"
 
 ["0.8.5 - 0"]
-BSplineKit = ["0.16 - 0.17", "0.19"]
-DSP = "0.7 - 0.8"
 ImageTransformations = "0.9 - 0.10"
 Interpolations = "0.15 - 0.16"
-Krylov = "0.9 - 0.10"
-RobustModels = "0.4 - 0.6"
 StatsAPI = "1"
 StatsBase = "0.33 - 0.34"
 StatsModels = "0.6 - 0.7"
@@ -167,6 +169,14 @@ CUDA = "4 - 5"
 ["0.8.5 - 0.8.12"]
 julia = "1.6.0 - 1"
 
+["0.8.5 - 0.8.13"]
+BSplineKit = ["0.16 - 0.17", "0.19"]
+DSP = "0.7 - 0.8"
+Krylov = "0.9 - 0.10"
+RobustModels = "0.4 - 0.6"
+
 ["0.8.9 - 0"]
 PrecompileTools = "1"
+
+["0.8.9 - 0.8.13"]
 Suppressor = "0.2"
