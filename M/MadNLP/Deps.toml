@@ -1,10 +1,6 @@
 [0]
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
-Logging = "56ddb016-857b-54e1-b83d-db4d58db5568"
 NLPModels = "a4795742-8479-5a88-8948-cc11e1c8c1a6"
-Pkg = "44cfe95a-1eb2-52ea-b672-e2afdf69b78f"
-Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
-SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
 SuiteSparse = "4607b0f0-06f3-5cda-b6b1-a6196a1729e9"
 
 ["0 - 0.1"]
@@ -24,6 +20,12 @@ Parameters = "d96e819e-fc66-5662-9728-84c9c7592b0a"
 MPI = "da04e1cc-30fd-572f-bb4f-1f8673147195"
 SolverTools = "b5612192-2639-5dc1-abfe-fbedd65fab29"
 
+["0 - 0.11"]
+Logging = "56ddb016-857b-54e1-b83d-db4d58db5568"
+Pkg = "44cfe95a-1eb2-52ea-b672-e2afdf69b78f"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
+
 ["0 - 0.7"]
 Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
 MathOptInterface = "b8f27783-ece8-5eb3-8dc8-9495eed66fee"
@@ -33,11 +35,17 @@ MKL_jll = "856f044c-d86e-5d09-b602-aeab76dc8ba7"
 MUMPS_seq_jll = "d7ed1dd3-d0ae-5e8e-bfb4-87a502085b8d"
 OpenBLAS32_jll = "656ef2d0-ae68-5445-9ca0-591084a874a2"
 
-["0.1.6 - 0"]
-SolverCore = "ff4d7338-4cf1-434d-91df-b86cb86fb843"
-
 ["0.1.6 - 0.1"]
 AmplNLReader = "77dd3d4c-cb1d-5e09-9340-85030ff7ba66"
+
+["0.1.6 - 0.11"]
+SolverCore = "ff4d7338-4cf1-434d-91df-b86cb86fb843"
+
+["0.12 - 0"]
+HSL = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
+Krylov = "ba0b0d4f-ebba-5204-a429-3ac8c609bfb7"
+MadCore = "a65213e2-99b2-4dc2-8349-7a266ca2b67f"
+MadNLPCore = "38486723-7c71-48b9-ad12-dc22a86097e8"
 
 ["0.8.3 - 0"]
 LDLFactorizations = "40e66cde-538c-5869-a4ad-c39174c6795b"
