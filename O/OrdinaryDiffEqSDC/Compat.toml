@@ -7,8 +7,13 @@ LinearAlgebra = "1"
 MuladdMacro = "0.2.4 - 0.2"
 OrdinaryDiffEqCore = "4"
 OrdinaryDiffEqDifferentiation = "3"
-OrdinaryDiffEqNonlinearSolve = "2"
 RecursiveArrayTools = "4.2.0 - 4"
 Reexport = "1.2.2 - 1"
 SciMLBase = "3.39.0 - 3"
 julia = "1.10.0 - 1"
+
+["1.0.0"]
+OrdinaryDiffEqNonlinearSolve = "2"
+
+["1.0.1 - 1"]
+OrdinaryDiffEqNonlinearSolve = "2.11.0 - 2"
