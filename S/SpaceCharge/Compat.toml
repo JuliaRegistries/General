@@ -1,5 +1,4 @@
 [1]
-AbstractFFTs = "1.5.0 - 1"
 FFTW = "1.9.0 - 1"
 
 ["1 - 1.1"]
@@ -13,8 +12,10 @@ LinearAlgebra = "1.11.0 - 1"
 StaticArrays = "1.9.13 - 1"
 julia = "1.11.5 - 1"
 
+["1 - 2"]
+AbstractFFTs = "1.5.0 - 1"
+
 ["1.1.1 - 1"]
-Atomix = "1.1.0 - 1"
 KernelAbstractions = "0.9"
 
 ["1.1.1 - 1.1"]
@@ -23,5 +24,13 @@ CUDA = "5.8.0 - 5"
 ["1.1.1 - 1.2"]
 julia = "1.9.0 - 1"
 
-["1.3 - 1"]
+["1.1.1 - 2"]
+Atomix = "1.1.0 - 1"
+
+["1.3 - 2"]
 julia = "1.10.0 - 1"
+
+[2]
+AtomicAndPhysicalConstants = "0.12"
+FFTW = "1.10.0 - 1"
+KernelAbstractions = "0.9.35 - 0.9"
