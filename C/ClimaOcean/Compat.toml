@@ -1,8 +1,8 @@
-[0]
-KernelAbstractions = "0.9"
-
 ["0 - 0.1"]
 Oceananigans = "0.90"
+
+["0 - 0.10"]
+KernelAbstractions = "0.9"
 
 ["0 - 0.2.0"]
 SeawaterPolynomials = "0.3"
@@ -23,20 +23,32 @@ Statistics = "1.9.0-1"
 CubicSplines = "0.2"
 DataDeps = "0.7"
 
-["0.10 - 0"]
+["0.10"]
 AbstractFFTs = "1"
 Adapt = "3 - 4"
 CUDA = ["5.9.7 - 5", "6.0"]
-Dates = "1"
-Downloads = "1"
 FFTW = "1"
 LinearAlgebra = "1"
 NumericalEarth = "0.4 - 0.8"
 Oceananigans = "0.107 - 0.111"
-Printf = "1"
 Reexport = "1.2.2 - 1"
 SeawaterPolynomials = "0.3 - 0.4"
+
+["0.10 - 0"]
+Dates = "1"
+Downloads = "1"
+Printf = "1"
 WorldOceanAtlasTools = "0.6"
+
+["0.11 - 0"]
+ClimaSeaIce = "0.7.2 - 0.7"
+ConservativeRegridding = "0.2"
+DelimitedFiles = "1"
+GibbsSeaWater = "0.1.4 - 0.1"
+JLD2 = "0.6"
+NumericalEarth = "0.9.6 - 0.9"
+Oceananigans = "0.117.2 - 0.117"
+Statistics = "1"
 
 ["0.2.0"]
 Oceananigans = "0.90.10-0.90"
@@ -45,7 +57,7 @@ Oceananigans = "0.90.10-0.90"
 ClimaSeaIce = "0.1.2-0.2"
 Oceananigans = "0.91.11-0.92"
 
-["0.2.1 - 0"]
+["0.2.1 - 0.10"]
 StaticArrays = "1"
 
 ["0.2.1 - 0.2.2"]
@@ -76,7 +88,7 @@ ClimaSeaIce = "0.1.3-0.1"
 Oceananigans = "0.94"
 OrthogonalSphericalShellGrids = "0.1.2-0.2"
 
-["0.2.3 - 0"]
+["0.2.3 - 0.10"]
 MPI = "0.20"
 
 ["0.2.3 - 0.6"]
@@ -134,7 +146,7 @@ Oceananigans = "0.95.25-0.99"
 ["0.5.1"]
 Oceananigans = "0.95.26-0.99"
 
-["0.5.2 - 0"]
+["0.5.2 - 0.10"]
 PrecompileTools = "1"
 
 ["0.5.2 - 0.5.3"]
@@ -150,7 +162,7 @@ SeawaterPolynomials = "0.3.5-0.3"
 ["0.6.1 - 0.9"]
 ZipFile = "0.10"
 
-["0.6.10 - 0"]
+["0.6.10 - 0.10"]
 DocStringExtensions = "0.9"
 
 ["0.6.11 - 0.6"]
@@ -164,8 +176,10 @@ CFTime = "0.1-0.2"
 
 ["0.7 - 0"]
 NCDatasets = "0.12 - 0.14"
-Statistics = "1.9.0 - 1"
 julia = "1.10.0 - 1"
+
+["0.7 - 0.10"]
+Statistics = "1.9.0 - 1"
 
 ["0.7 - 0.8.0"]
 ClimaSeaIce = "0.3.1 - 0.3"
@@ -216,7 +230,7 @@ Thermodynamics = "0.14"
 ["0.8.4"]
 Oceananigans = "0.97.6 - 0.98"
 
-["0.8.4 - 0"]
+["0.8.4 - 0.10"]
 JLD2 = "0.4 - 0.6"
 
 ["0.8.5"]
@@ -225,7 +239,7 @@ Oceananigans = "0.97.6 - 0.99"
 ["0.8.6"]
 Oceananigans = "0.100.3 - 0.100"
 
-["0.8.6 - 0"]
+["0.8.6 - 0.10"]
 Glob = "1"
 
 ["0.8.6 - 0.8"]
