@@ -147,7 +147,7 @@ Distributions = "0.22"
 ["2 - 2.2.1"]
 DataFrames = "0.20"
 
-["2 - 4"]
+["2 - 5"]
 Requires = "1"
 
 ["2.0.5 - 4.5"]
@@ -227,7 +227,7 @@ DataFrames = "0.21-0.22"
 ["3 - 3.4.3"]
 AxisArrays = "0.4"
 
-["3 - 4"]
+["3 - 5"]
 StructuralCausalModels = "1"
 
 ["3.0"]
@@ -284,11 +284,6 @@ ParetoSmooth = "0.2-0.3"
 ["3.4.6 - 3"]
 ParetoSmooth = "0.2-0.5"
 
-[4]
-DataFrames = "1"
-Distributions = "0.25"
-KernelDensity = "0.6"
-
 ["4 - 4.5"]
 PrettyTables = "1"
 
@@ -300,6 +295,11 @@ StatsBase = "0.33"
 
 ["4 - 4.9"]
 Tables = "1.5.0-1"
+
+["4 - 5"]
+DataFrames = "1"
+Distributions = "0.25"
+KernelDensity = "0.6"
 
 ["4.0.0"]
 MonteCarloMeasurements = "0.10-0.11"
@@ -320,7 +320,10 @@ CSV = "0.9"
 ["4.10"]
 MCMCChains = "5.6.0 - 7"
 
-["4.10 - 4"]
+["4.10 - 4.11.1"]
+Optim = "1.5.0 - 1"
+
+["4.10 - 5"]
 CSV = ["0.10", "1"]
 DocStringExtensions = "0.9 - 0.10"
 OrderedCollections = "1.4.0 - 2"
@@ -330,33 +333,27 @@ StatsBase = "0.33 - 0.34"
 Tables = "1.5.0 - 1"
 julia = "1.10.0 - 1"
 
-["4.10 - 4.11.1"]
-Optim = "1.5.0 - 1"
-
-["4.11 - 4"]
+["4.11 - 5"]
 MCMCChains = "5.6.0 - 8"
 PrettyTables = "3"
 
-["4.11.1 - 4"]
+["4.11.1 - 5"]
 StatsFuns = "1 - 2"
 
-["4.11.2 - 4"]
+["4.11.2 - 5"]
 Optim = "1.5.0 - 2"
 
-["4.11.3 - 4"]
+["4.11.3 - 5"]
 Statistics = "1"
 
 ["4.2 - 4.9"]
 Reexport = "1.2.0-1"
 
-["4.3 - 4"]
+["4.3 - 5"]
 ParetoSmoothedImportanceSampling = "1"
 
 ["4.4 - 4.4.1"]
 ParetoSmooth = "0.6-0.7"
-
-["4.4.2 - 4"]
-MonteCarloMeasurements = "1"
 
 ["4.4.2 - 4.5"]
 ParetoSmooth = "0.7"
@@ -367,6 +364,9 @@ MCMCChains = "5"
 ["4.4.2 - 4.9"]
 Optim = "1.5.0-1"
 OrderedCollections = "1.4.0-1"
+
+["4.4.2 - 5"]
+MonteCarloMeasurements = "1"
 
 ["4.5"]
 CSV = "0.9-0.10"
@@ -397,12 +397,12 @@ StatsBase = "0.33-0.34"
 ["4.7.3"]
 NamedArrays = "0.9-0.10"
 
-["4.7.3 - 4"]
+["4.7.3 - 5"]
 Documenter = ["0.27", "1"]
-
-["4.7.4 - 4"]
-NamedArrays = "0.10"
-NamedTupleTools = "0.14"
 
 ["4.7.4 - 4.11.0"]
 StatsFuns = "1"
+
+["4.7.4 - 5"]
+NamedArrays = "0.10"
+NamedTupleTools = "0.14"
