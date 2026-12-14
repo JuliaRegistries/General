@@ -7,7 +7,6 @@ DiffEqBase = "2b5f629d-d688-5b77-993f-72d75c75574e"
 DiffEqCallbacks = "459566f4-90b8-5000-8ac3-15dfb0a30def"
 Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
 Downloads = "f43a241f-c20a-4ad4-852c-f6b1247861c6"
-ExponentialAction = "e24c0720-ea99-47e8-929e-571b494574d3"
 ForwardDiff = "f6369f11-7733-5829-9624-2563aa707210"
 FunctionChains = "8e6b2b91-af83-483e-ba35-d00930e4cf9b"
 Functors = "d9f16b24-f501-4c13-a1f2-28368ffc5196"
@@ -50,6 +49,9 @@ SciMLSensitivity = "1ed8b502-d754-442c-8d5d-10ac956f44a1"
 SimpleChains = "de6bee2f-e2f4-4ec7-b6ed-219cc6f6e9e5"
 Turing = "fce5fe82-541a-59a6-adf8-730c64b5f9a0"
 
+["0 - 0.3"]
+ExponentialAction = "e24c0720-ea99-47e8-929e-571b494574d3"
+
 ["0.2 - 0"]
 Roots = "f2b01f46-fcfa-551c-844a-d8ac1e96c665"
 Symbolics = "0c5d862f-8b57-4792-8d23-62f2024744c7"
@@ -59,3 +61,6 @@ OptimizationNLopt = "4e6fcdb7-1186-4e1f-a706-475e75c168bb"
 
 ["0.2.8 - 0"]
 OptimizationOptimisers = "42dfb2eb-d2b4-4451-abcd-913932933ac1"
+
+["0.4 - 0"]
+PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
