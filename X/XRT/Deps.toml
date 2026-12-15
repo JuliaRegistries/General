@@ -1,7 +1,6 @@
 [0]
 ArrayAllocators = "c9d4266f-a5cb-439d-837c-c97b191379f5"
 CxxWrap = "1f15a43c-97ca-5a2a-ae31-89f07a497df4"
-LazyJSON = "fc18253b-5e1b-504c-a4a2-9ece4944c004"
 Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
 Libuuid_jll = "38a345b3-de98-5d2b-a5d3-14cd9215e700"
 Logging = "56ddb016-857b-54e1-b83d-db4d58db5568"
@@ -10,7 +9,10 @@ Scratch = "6c6a2e73-6563-6170-7368-637461726353"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 xrt_jll = "bb401bc5-fb22-5674-bf0e-333823e8805f"
 
-["0.2 - 0"]
+["0-0.2"]
+LazyJSON = "fc18253b-5e1b-504c-a4a2-9ece4944c004"
+
+["0.2-0"]
 CMake = "631607c0-34d2-5d66-819e-eb0f9aa2061a"
 DocStringExtensions = "ffbed154-4ef7-542d-bbb7-c09d3a79fcae"
 PkgVersion = "eebad327-c553-4316-9ea0-9fa01ccd7688"
@@ -18,6 +20,9 @@ PrettyTables = "08abe8d2-0d0c-5749-adfa-8a2ac140af0d"
 Reexport = "189a3867-3050-52da-a836-e630ba90ab69"
 boost_jll = "28df3c45-c428-5900-9ff8-a3135698ca75"
 
-["0.2.3 - 0"]
+["0.2.3-0"]
 Preferences = "21216c6a-2e73-6563-6e65-726566657250"
 xrt_cxxwrap_jll = "234b3921-e25d-5fa7-97e5-3959209f55eb"
+
+["0.3-0"]
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
