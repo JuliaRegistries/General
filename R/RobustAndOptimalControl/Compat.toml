@@ -119,11 +119,13 @@ ControlSystemsBase = "1.17.0-1"
 ComponentArrays = "0.9 - 0.15"
 ControlSystemsBase = "1.17.0 - 1"
 DescriptorSystems = "1.2.0 - 1"
-GenericSchur = "0.5.2 - 0.5"
 julia = "1.7.0 - 1"
 
 ["0.4.42 - 0.4.46"]
 Optim = "1.5.0 - 1"
+
+["0.4.42 - 0.4.56"]
+GenericSchur = "0.5.2 - 0.5"
 
 ["0.4.47 - 0"]
 Optim = "1.5.0 - 2"
@@ -131,6 +133,9 @@ Optim = "1.5.0 - 2"
 ["0.4.55 - 0"]
 MatrixEquations = "2 - 3"
 MatrixPencils = "1 - 2"
+
+["0.4.57 - 0"]
+GenericSchur = "0.5.2 - 0.6"
 
 ["0.4.9 - 0.4.12"]
 ComponentArrays = "0.9-0.12"
