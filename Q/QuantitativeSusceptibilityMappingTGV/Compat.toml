@@ -1,7 +1,6 @@
 [0]
 ImageFiltering = "0.7"
 KernelAbstractions = "0.9"
-ROMEO = "1"
 
 ["0 - 0.1"]
 CUDA = "4"
@@ -21,6 +20,9 @@ julia = "1.7.0-1"
 ["0 - 0.5.2"]
 ImageMorphology = "0.4"
 
+["0 - 0.5.3"]
+ROMEO = "1"
+
 ["0.2"]
 CUDA = "4-5"
 
@@ -38,4 +40,10 @@ ProgressMeter = "1.7.0 - 1"
 Rotations = "1.5.0 - 1"
 StaticArrays = "1.6.0 - 1"
 Statistics = "1.7.0 - 1"
+
+["0.5.1 - 0.5.3"]
 julia = "1.7.0 - 1"
+
+["0.5.4 - 0"]
+ROMEO = "2"
+julia = "1.10.0 - 1"
