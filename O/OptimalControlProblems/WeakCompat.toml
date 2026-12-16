@@ -2,11 +2,16 @@
 CTDirect = "0.12"
 JuMP = "1"
 
-["0.2 - 0"]
-OptimalControl = "1"
-
 ["0.2 - 0.2.1"]
 JuMP = "1.25.0-1"
 
+["0.2 - 0.5"]
+OptimalControl = "1"
+
 ["0.2.2 - 0"]
 JuMP = "1"
+
+["0.6 - 0"]
+ModelingToolkit = "11"
+OptimalControl = "3"
+OptimalControlModels = "0.3.1 - 0.3"
