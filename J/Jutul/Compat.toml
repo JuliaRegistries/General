@@ -184,8 +184,13 @@ KernelAbstractions = "0.9"
 ["0.5.10 - 0"]
 Metis = "1.7.0 - 1"
 ScopedValues = "1.3.0 - 1"
-ThreadTeams = "2"
 TimerOutputs = ["0.5.19 - 0.5", "1"]
+
+["0.5.10 - 0.5.12"]
+ThreadTeams = "2"
+
+["0.5.13 - 0"]
+ThreadTeams = "2.0.1 - 2"
 
 ["0.5.2 - 0"]
 julia = "1.10.0 - 1"
