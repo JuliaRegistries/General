@@ -280,6 +280,45 @@ Technically if you skip the second step things will keep working, because GitHub
 but it is best practice. For this reason, when you try to register a new release, the Julia
 Registrator will complain if the second step is skipped.
 
+### What is the procedure for an unmaintained package or repository dispute?
+
+> **Draft policy proposal:** This section summarizes the process discussed in
+> [#25367](https://github.com/JuliaRegistries/General/issues/25367) and is open to
+> maintainer and community feedback.
+
+General records package metadata and repository URLs; it does not own or transfer
+the source repository. Repository ownership, GitHub access, and package-name
+disputes are handled separately by the repository host and the people involved.
+Registry maintainers decide URL changes and disputed registrations case by case.
+
+If a package appears unmaintained and you want to continue maintaining it:
+
+1. Try to contact the current owner through the repository and any publicly
+   listed contact address. Document your maintenance proposal and the attempts
+   to reach the owner.
+2. Prefer asking the owner to transfer the repository or add maintainers. A
+   successful transfer should be followed by the normal [repository URL update
+   process](#how-do-i-transfer-a-package-to-an-organization-or-another-user).
+3. If the owner does not respond, prepare a maintained fork or a transfer to a
+   suitable organization. Explain why the continuation is needed, how it will be
+   maintained, and how its license and registered release history will be
+   preserved.
+4. Open a manual pull request that updates the repository URL in `Package.toml`.
+   Show that all git tree SHAs for registered versions remain available, as
+   described in [CONTRIBUTING.md](./CONTRIBUTING.md#appendix-checking-if-a-repository-contains-all-registered-versions-of-a-package).
+   Link the original repository, the evidence of contact attempts, and the
+   continuation announcement.
+5. Invite the original owner and interested maintainers to comment. Under the
+   process proposed in #25367, the pull request would remain open for two months
+   to allow objections and discussion before a registry maintainer considers a
+   merge. This waiting period and the final decision remain subject to maintainer
+   review; opening a URL-change PR does not itself authorize a takeover.
+
+If continuity of the repository or package identity cannot be preserved, register
+the continuation as a new package with a new UUID and, where appropriate, a
+distinct name. Do not change an existing package's UUID or registered history to
+point at unrelated source code.
+
 ### How do I move a package into a subdirectory of a repository?
 
 If you have a package that has already been registered, and decide to change the repository layout so that it instead resides in a subdirectory, do this:
