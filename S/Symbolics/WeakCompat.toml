@@ -74,6 +74,8 @@ LuxCore = "1"
 [7]
 Distributions = "0.25"
 LaTeXStrings = "1.3.0 - 1"
+
+["7 - 7.53.3"]
 Latexify = "0.16"
 
 ["7.10 - 7"]
@@ -94,8 +96,12 @@ PreallocationTools = "1"
 ["7.39 - 7"]
 StaticArrays = "1"
 
-["7.46 - 7"]
+["7.46 - 7.53.3"]
 Nemo = ["0.46 - 0.49", "0.52 - 0.57"]
+
+["7.53.4 - 7"]
+Latexify = "0.16 - 0.17"
+Nemo = ["0.46 - 0.49", "0.52 - 0.58"]
 
 ["7.6 - 7.36"]
 PreallocationTools = ["0.4", "1"]
