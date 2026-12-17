@@ -13,11 +13,11 @@ julia = "1"
 AbstractMCMC = "0.3"
 StructArrays = "0.0.0-0.4"
 
-["0.3 - 0"]
-Requires = "1"
-
 ["0.3 - 0.5.3"]
 Distributions = "0.20-0.23"
+
+["0.3 - 0.8"]
+Requires = "1"
 
 ["0.4.0"]
 AbstractMCMC = "0.4"
@@ -76,8 +76,14 @@ AbstractMCMC = "5.6.0-5"
 ["0.8.5 - 0"]
 DocStringExtensions = "0.9"
 
-["0.8.9 - 0"]
+["0.8.9 - 0.8"]
 AbstractMCMC = "5.9.0 - 5"
 LinearAlgebra = "1.6.0 - 1"
 Random = "1.6.0 - 1"
 julia = "1.6.0 - 1"
+
+["0.9 - 0"]
+AbstractMCMC = "5.17.0 - 5"
+LinearAlgebra = ["0.0.0", "1.6.0 - 1"]
+Random = ["0.0.0", "1.6.0 - 1"]
+julia = "1.10.0 - 1"
