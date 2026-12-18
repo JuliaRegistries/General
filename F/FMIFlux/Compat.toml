@@ -57,15 +57,15 @@ SciMLSensitivity = "7.31.0-7"
 ["0.10.2 - 0.10.5"]
 ChainRulesCore = "1.16.0-1"
 
-["0.10.4 - 0"]
-DifferentiableEigen = "0.2"
-
 ["0.10.4 - 0.10"]
 DifferentialEquations = "7.8.0-7"
 
 ["0.10.4 - 0.10.5"]
 FMIImport = "0.15.7-0.15"
 Flux = "0.13.17-0.13"
+
+["0.10.4 - 1"]
+DifferentiableEigen = "0.2"
 
 ["0.10.6 - 0.10"]
 FMIImport = "0.15.8-0.15"
@@ -98,10 +98,12 @@ ThreadPools = "2.1.0-2"
 OrdinaryDiffEq = "6"
 
 ["0.14 - 0"]
-Colors = "0.12 - 0.13"
 FMIImport = "1.1.0 - 1"
-FMISensitivity = "0.3"
 Optim = "1.6.0 - 1"
+
+["0.14 - 1"]
+Colors = "0.12 - 0.13"
+FMISensitivity = "0.3"
 Statistics = "1.10.0 - 1"
 StatsBase = "0.34"
 ThreadPools = "2.1.0 - 2"
@@ -228,3 +230,8 @@ FMIImport = "0.13"
 
 ["0.9.1 - 0.9"]
 FMIImport = "0.13-0.14"
+
+[1]
+FMIBase = "1.6.4 - 1"
+FMIImport = "1.4.0 - 1"
+Optim = "1.6.0 - 2"
