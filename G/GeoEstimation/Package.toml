@@ -1,3 +1,7 @@
 name = "GeoEstimation"
 uuid = "a4aa24f8-9f24-4d1a-b848-66d123bfa54d"
 repo = "https://github.com/juliohm/GeoEstimation.jl.git"
+
+[metadata.deprecated]
+reason = "This package is deprecated. All the functionality has been migrated to GeoStatsSolvers"
+alternative = "GeoStatsSolvers"
