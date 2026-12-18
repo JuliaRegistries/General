@@ -64,7 +64,7 @@ SciMLOperators = "1.24.0 - 1"
 ["1.14.1 - 1.15.1"]
 LinearSolve = "5"
 
-["1.14.2 - 1"]
+["1.14.2 - 1.17.0"]
 SciMLBase = "3.37.0 - 3"
 
 ["1.15.0"]
@@ -74,14 +74,20 @@ NonlinearSolveBase = "2.41.0 - 2"
 NonlinearSolveBase = "2.43.0 - 2"
 
 ["1.15.2 - 1"]
-LinearSolve = "5.4.0 - 5"
 SciMLLogging = "2"
+
+["1.15.2 - 1.17.0"]
+LinearSolve = "5.4.0 - 5"
 
 ["1.16 - 1.16.1"]
 NonlinearSolveBase = "2.56.0 - 2"
 
 ["1.16.2 - 1"]
 NonlinearSolveBase = "2.58.0 - 2"
+
+["1.17.1 - 1"]
+LinearSolve = "5.21.0 - 5"
+SciMLBase = "3.59.0 - 3"
 
 ["1.2 - 1.6"]
 LinearSolve = "2.36.1-3"
