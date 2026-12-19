@@ -8,11 +8,13 @@ SparseArrays = "1.10.0 - 1"
 
 ["0 - 2"]
 LinearAlgebra = "1.10.0 - 1"
-NLPModels = "0.21.5 - 0.21"
 julia = "1.10.0 - 1"
 
 ["0 - 2.2.1"]
 SymbolicIndexingInterface = "0.3.40 - 0.3"
+
+["0 - 2.4.0"]
+NLPModels = "0.21.5 - 0.21"
 
 ["0.2"]
 OptimizationBase = "4.0.1 - 4"
@@ -69,11 +71,18 @@ OptimizationNLPModels = "1.6.0 - 1"
 
 ["2.3.1 - 2"]
 OptimizationBase = "5.5.0 - 5"
-SciMLBase = "3"
 SciMLLogging = "2"
+
+["2.3.1 - 2.4.0"]
+SciMLBase = "3"
 
 ["2.3.2 - 2"]
 OptimizationNLPModels = "1.6.1 - 1"
 
-["2.3.3 - 2"]
+["2.3.3 - 2.4.0"]
 MadNLP = "0.9.1 - 0.11"
+
+["2.4.1 - 2"]
+MadNLP = "0.10.1 - 0.11"
+NLPModels = "0.21.12 - 0.21"
+SciMLBase = "3.21.0 - 3"
