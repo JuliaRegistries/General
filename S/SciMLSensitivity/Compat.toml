@@ -194,19 +194,23 @@ LinearSolve = ["3.86.0 - 3", "4.2.0 - 5"]
 
 ["7.117 - 7"]
 Distributions = "0.25.126 - 0.25"
-SciMLOperators = "1"
 
 ["7.117 - 7.119.0"]
 SciMLBase = "3.40.0 - 3"
+
+["7.117 - 7.119.15"]
+SciMLOperators = "1"
 
 ["7.118.1 - 7"]
 ArrayInterface = "7.29.0 - 7"
 FunctionProperties = "1.1.0 - 1"
 LinearSolve = "5.4.0 - 5"
-PrecompileTools = "1.2.0 - 1"
 
 ["7.118.1 - 7.119.1"]
 OrdinaryDiffEqCore = "4.3.0 - 4"
+
+["7.118.1 - 7.119.15"]
+PrecompileTools = "1.2.0 - 1"
 
 ["7.119.1 - 7"]
 SciMLLogging = "2.1.0 - 2"
@@ -220,8 +224,15 @@ NonlinearSolveBase = "2.52.1 - 2"
 ["7.119.15 - 7"]
 Zygote = ["0.7.11 - 0.7.16", "0.7.21 - 0.7"]
 
+["7.119.16 - 7"]
+OrdinaryDiffEqCore = "4.22.0 - 4"
+PrecompileTools = "1.2.1 - 1"
+SciMLOperators = "1.22.0 - 1"
+
 ["7.119.2 - 7"]
 FunctionWrappersWrappers = "1.13.0 - 1"
+
+["7.119.2 - 7.119.15"]
 OrdinaryDiffEqCore = "4.15.1 - 4"
 
 ["7.119.6 - 7"]
