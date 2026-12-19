@@ -56,13 +56,10 @@ OrdinaryDiffEq = "6 - 7"
 ThreadsX = "0.1.8 - 0.1"
 
 ["0.4 - 0"]
-DiffEqCallbacks = "4.17.0 - 4"
-DifferentiationInterface = "0.7.12 - 0.7"
 LinearAlgebra = "1.10.0 - 1"
 PreallocationTools = "1.2.0 - 1"
 RecipesBase = "1.3.0 - 1"
 SciMLStructures = "1.10.0 - 1"
-SymbolicIndexingInterface = "0.3"
 
 ["0.4 - 0.4.3"]
 OrdinaryDiffEq = "7"
@@ -73,6 +70,11 @@ PrecompileTools = "1"
 ["0.4 - 0.4.5"]
 SciMLBase = "3.17.0 - 3"
 
+["0.4 - 0.4.6"]
+DiffEqCallbacks = "4.17.0 - 4"
+DifferentiationInterface = "0.7.12 - 0.7"
+SymbolicIndexingInterface = "0.3"
+
 ["0.4.1 - 0.4.3"]
 OrdinaryDiffEqDifferentiation = "3.2.0 - 3.2.2"
 
@@ -82,9 +84,15 @@ SciMLPublic = "1"
 ["0.4.4 - 0.4.5"]
 OrdinaryDiffEq = "7.3.0 - 7"
 
-["0.4.5 - 0"]
+["0.4.5 - 0.4.6"]
 PrecompileTools = "1.0.1 - 1"
 
 ["0.4.6 - 0"]
 OrdinaryDiffEq = "7.7.0 - 7"
 SciMLBase = "3.46.0 - 3"
+
+["0.4.7 - 0"]
+DiffEqCallbacks = "4.18.0 - 4"
+DifferentiationInterface = "0.7.18 - 0.7"
+PrecompileTools = "1.2.0 - 1"
+SymbolicIndexingInterface = "0.3.48 - 0.3"
