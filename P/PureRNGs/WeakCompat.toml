@@ -2,7 +2,6 @@
 AMDGPU = "2"
 Adapt = "4"
 CUDA = "5.8.0 - 6"
-Distributions = "0.25"
 EnzymeCore = "0.8"
 ForwardDiff = ["0.10", "1"]
 KernelAbstractions = "0.9 - 0.10"
@@ -11,3 +10,9 @@ Mooncake = "0.4.147 - 0.5"
 Reactant = "0.2.280 - 0.2"
 StaticArrays = "1"
 StatsBase = "0.34"
+
+["0 - 0.0.3"]
+Distributions = "0.25"
+
+["0.0.4 - 0"]
+Distributions = "0.25.126 - 0.25"
