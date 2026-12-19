@@ -91,11 +91,16 @@ DiffEqBase = "6.189.1 - 6"
 ["2.27 - 2.29.6"]
 PreallocationTools = ["0.4.27 - 0.4", "1"]
 
-["2.28 - 2"]
+["2.28 - 2.29.11"]
 ChainRulesCore = "1"
 
 ["2.28 - 2.29.2"]
 DiffEqBase = "6.189.1 - 7"
+
+["2.29.12 - 2"]
+ChainRulesCore = "1.26.0 - 1"
+DiffEqBase = "7.5.0 - 7"
+PreallocationTools = "1.2.0 - 1"
 
 ["2.29.3 - 2.29.6"]
 DiffEqBase = "6.190.0 - 7"
@@ -113,9 +118,11 @@ SymbolicUtils = "4.38.1 - 4"
 ModelingToolkitBase = "1.49.0 - 1"
 
 ["2.29.7 - 2"]
+PrecompileTools = "1.2.1 - 1"
+
+["2.29.7 - 2.29.11"]
 DiffEqBase = "7"
 PreallocationTools = "1.0.1 - 1"
-PrecompileTools = "1.2.1 - 1"
 
 ["2.29.9 - 2"]
 Symbolics = "7.39.2 - 7"
