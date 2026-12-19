@@ -30,7 +30,7 @@ julia = "1.9.0 - 1"
 ["0.2.11 - 0.2.14"]
 DiffEqBase = "6.100.0 - 6"
 
-["0.2.11 - 2"]
+["0.2.11 - 2.3"]
 SIMD = "3.5.0 - 3"
 
 ["0.2.14 - 0"]
@@ -88,7 +88,7 @@ SciMLLogging = "1.10.1 - 2"
 Parameters = "0.12 - 0.13"
 Reexport = "1.2.2 - 1"
 
-["1.0.3 - 2"]
+["1.0.3 - 2.3"]
 LinearAlgebra = "1"
 
 ["2.0"]
@@ -106,6 +106,13 @@ SciMLLogging = "2"
 ["2.1 - 2.2"]
 SciMLBase = "3.10.0 - 3"
 
-["2.3 - 2"]
+["2.3"]
 RecursiveArrayTools = "4"
+
+["2.3 - 2"]
 SciMLBase = "3.40.0 - 3"
+
+["2.4 - 2"]
+LinearAlgebra = "1.10.0 - 1"
+RecursiveArrayTools = "4.3.0 - 4"
+SIMD = "3.7.0 - 3"
