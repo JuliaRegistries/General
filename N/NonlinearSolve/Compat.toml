@@ -369,14 +369,9 @@ SparseMatrixColorings = "0.4.5 - 0.4"
 SymbolicIndexingInterface = "0.3.36 - 0.3"
 
 ["4.10 - 4"]
-ADTypes = "1.9.0 - 1"
-ArrayInterface = "7.16.0 - 7"
-CommonSolve = "0.2.4 - 0.2"
 ConcreteStructs = "0.2.3 - 0.2"
 FastClosures = "0.3.2 - 0.3"
-FiniteDiff = "2.24.0 - 2"
 LinearAlgebra = "1.10.0 - 1"
-PrecompileTools = "1.2.0 - 1"
 julia = "1.10.0 - 1"
 
 ["4.10 - 4.12"]
@@ -392,30 +387,33 @@ LineSearch = "0.1.4 - 0.1"
 ["4.10 - 4.27"]
 StaticArraysCore = "1.4.0 - 1"
 
+["4.10 - 4.33.1"]
+ADTypes = "1.9.0 - 1"
+ArrayInterface = "7.16.0 - 7"
+CommonSolve = "0.2.4 - 0.2"
+FiniteDiff = "2.24.0 - 2"
+PrecompileTools = "1.2.0 - 1"
+
 ["4.11"]
 NonlinearSolveBase = "1.15.0 - 1"
 
 ["4.11 - 4"]
-DifferentiationInterface = "0.7.3 - 0.7"
-Preferences = "1.4.3 - 1"
 Reexport = "1.2.2 - 1"
-SymbolicIndexingInterface = "0.3.43 - 0.3"
 
 ["4.11 - 4.12"]
 NonlinearSolveQuasiNewton = "1.8.0 - 1"
 SciMLBase = "2.116.0 - 2"
+
+["4.11 - 4.33.1"]
+DifferentiationInterface = "0.7.3 - 0.7"
+Preferences = "1.4.3 - 1"
+SymbolicIndexingInterface = "0.3.43 - 0.3"
 
 ["4.12"]
 NonlinearSolveBase = "2"
 
 ["4.13"]
 ReTestItems = "1.24.0 - 1"
-
-["4.13 - 4"]
-BracketingNonlinearSolve = "1.6.0 - 1"
-ForwardDiff = "1"
-NonlinearSolveSpectralMethods = "1.6.0 - 1"
-SimpleNonlinearSolve = "2.10.0 - 2"
 
 ["4.13 - 4.15.0"]
 NonlinearSolveFirstOrder = "1.11.0 - 1"
@@ -432,6 +430,12 @@ LinearSolve = "3.48.0 - 3"
 
 ["4.13 - 4.26.0"]
 NonlinearSolveQuasiNewton = "1.12.0 - 1"
+
+["4.13 - 4.33.1"]
+BracketingNonlinearSolve = "1.6.0 - 1"
+ForwardDiff = "1"
+NonlinearSolveSpectralMethods = "1.6.0 - 1"
+SimpleNonlinearSolve = "2.10.0 - 2"
 
 ["4.15.1 - 4.15"]
 NonlinearSolveFirstOrder = "1.12.0 - 1"
@@ -536,6 +540,20 @@ NonlinearSolveFirstOrder = "2.8.0 - 2"
 ["4.33.1 - 4"]
 LinearSolve = "5.21.0 - 5"
 SciMLBase = "3.59.0 - 3"
+
+["4.33.2 - 4"]
+ADTypes = "1.22.0 - 1"
+ArrayInterface = "7.25.0 - 7"
+BracketingNonlinearSolve = "1.12.0 - 1"
+CommonSolve = "0.2.7 - 0.2"
+DifferentiationInterface = "0.7.18 - 0.7"
+FiniteDiff = "2.31.0 - 2"
+ForwardDiff = "1.4.0 - 1"
+NonlinearSolveSpectralMethods = "1.7.0 - 1"
+PrecompileTools = "1.2.1 - 1"
+Preferences = "1.5.0 - 1"
+SimpleNonlinearSolve = "2.12.0 - 2"
+SymbolicIndexingInterface = "0.3.48 - 0.3"
 
 ["4.4 - 4.9"]
 LinearSolve = "2.36.1-3"
