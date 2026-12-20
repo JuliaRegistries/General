@@ -66,12 +66,14 @@ Distances = "0.10.9 - 0.10"
 FillArrays = ["0.10 - 0.13", "1"]
 Functors = "0.1 - 0.5"
 IrrationalConstants = "0.1 - 0.2"
-LogExpFunctions = "0.2.1 - 0.3"
 SpecialFunctions = ["0.8 - 0.10", "1 - 2"]
 StatsBase = "0.32 - 0.34"
 
 ["0.10.66 - 0.10"]
 Requires = "1.0.1 - 1"
+
+["0.10.66 - 0.11.1"]
+LogExpFunctions = "0.2.1 - 0.3"
 
 ["0.10.67 - 0.10"]
 julia = "1.6.0 - 1"
@@ -81,6 +83,9 @@ FillArrays = "0.10-0.12"
 
 ["0.11 - 0"]
 julia = "1.10.0 - 1"
+
+["0.11.2 - 0"]
+LogExpFunctions = ["0.2.1 - 0.3", "1"]
 
 ["0.2"]
 StatsFuns = "0.8"
