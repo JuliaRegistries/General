@@ -36,10 +36,13 @@ FastGaussQuadrature = "0.4-0.5"
 Functors = "0.1-0.4"
 IrrationalConstants = "0.1-0.2"
 
-["0.4.7 - 0"]
+["0.4.7 - 0.4.8"]
 LinearAlgebra = "1"
 Random = "1"
 Test = "1"
+
+["0.4.8"]
+StatsFuns = ["0.9.13 - 0.9", "1"]
 
 ["0.4.8 - 0"]
 ChainRulesCore = "1.7.0 - 1"
@@ -49,5 +52,10 @@ Functors = "0.1 - 0.5"
 InverseFunctions = "0.1.2 - 0.1"
 IrrationalConstants = "0.1 - 0.2"
 SpecialFunctions = "1 - 2"
-StatsFuns = ["0.9.13 - 0.9", "1"]
 julia = "1.6.0 - 1"
+
+["0.4.9 - 0"]
+LinearAlgebra = ["0.0.0", "1"]
+Random = ["0.0.0", "1"]
+StatsFuns = ["0.9.13 - 0.9", "1", "2.3.0 - 2"]
+Test = ["0.0.0", "1"]
