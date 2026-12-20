@@ -1,22 +1,8 @@
 [1]
-BlockArrays = "1.1.0 - 1"
 Combinatorics = "1"
-CommonSolve = "0.2.4 - 0.2"
-ConstructionBase = "1"
-EnumX = "1.0.4 - 1"
 ExprTools = "0.1.10 - 0.1"
-FillArrays = "1.13.0 - 1"
-Graphs = "1.5.2 - 1"
-InteractiveUtils = "1"
-Libdl = "1"
-LinearAlgebra = "1"
-REPL = "1"
-Random = "1"
 ReadOnlyDicts = "1"
 SciMLPublic = "1"
-Serialization = "1"
-SparseArrays = "1"
-StaticArrays = "1.9.14 - 1"
 
 ["1 - 1.16"]
 DiffEqBase = "6.189.1 - 6"
@@ -96,6 +82,22 @@ PreallocationTools = "0.4.27 - 0.4"
 ["1 - 1.72"]
 SymbolicIndexingInterface = "0.3.39 - 0.3"
 
+["1 - 1.85.0"]
+BlockArrays = "1.1.0 - 1"
+CommonSolve = "0.2.4 - 0.2"
+ConstructionBase = "1"
+EnumX = "1.0.4 - 1"
+FillArrays = "1.13.0 - 1"
+Graphs = "1.5.2 - 1"
+InteractiveUtils = "1"
+Libdl = "1"
+LinearAlgebra = "1"
+REPL = "1"
+Random = "1"
+Serialization = "1"
+SparseArrays = "1"
+StaticArrays = "1.9.14 - 1"
+
 ["1.10 - 1.11"]
 SymbolicUtils = "4.15.1 - 4.45"
 
@@ -108,7 +110,7 @@ Symbolics = "7.12.0 - 7"
 ["1.12.2 - 1.22"]
 SymbolicUtils = "4.18.0 - 4.45"
 
-["1.16 - 1"]
+["1.16 - 1.85.0"]
 EnzymeCore = "0.8"
 
 ["1.17 - 1.21"]
@@ -163,7 +165,6 @@ SymbolicUtils = "4.27.0 - 4.45"
 Symbolics = "7.24.0 - 7"
 
 ["1.4 - 1"]
-DataStructures = "0.18 - 0.19"
 PrecompileTools = "1.2.1 - 1"
 
 ["1.4 - 1.57.0"]
@@ -177,6 +178,9 @@ DocStringExtensions = "0.8 - 0.9"
 
 ["1.4 - 1.79.0"]
 RuntimeGeneratedFunctions = "0.5.12 - 0.5"
+
+["1.4 - 1.85.0"]
+DataStructures = "0.18 - 0.19"
 
 ["1.42.2 - 1.65"]
 DomainSets = "0.6 - 0.8"
@@ -197,7 +201,6 @@ SymbolicUtils = "4.35.2 - 4.45"
 SCCNonlinearSolve = "1.13.0 - 1"
 
 ["1.49 - 1"]
-BipartiteGraphs = "0.1.3 - 0.1"
 FunctionWrappers = "1.1.2 - 1"
 
 ["1.49 - 1.51"]
@@ -206,8 +209,8 @@ OffsetArrays = "1.3.0 - 1"
 ["1.49 - 1.65"]
 ImplicitDiscreteSolve = ["0.1.2 - 0.1", "1", "2.1.2 - 2"]
 
-["1.51.1 - 1"]
-SimpleNonlinearSolve = "2.11.1 - 2"
+["1.49 - 1.85.0"]
+BipartiteGraphs = "0.1.3 - 0.1"
 
 ["1.51.1 - 1.51"]
 JumpProcesses = "9.27.0 - 9"
@@ -218,8 +221,10 @@ SciMLBase = "3.19.0 - 3"
 ["1.51.1 - 1.65"]
 DiffEqBase = "7.4.2 - 7"
 
+["1.51.1 - 1.85.0"]
+SimpleNonlinearSolve = "2.11.1 - 2"
+
 ["1.52 - 1"]
-OffsetArrays = "1.11.0 - 1"
 julia = "1.10.0 - 1"
 
 ["1.52 - 1.54.0"]
@@ -231,10 +236,16 @@ SymbolicUtils = "4.35.3 - 4.45"
 ["1.52 - 1.77"]
 JumpProcesses = "9.28.0 - 9"
 
+["1.52 - 1.85.0"]
+OffsetArrays = "1.11.0 - 1"
+
 ["1.54.1 - 1.68.1"]
 Symbolics = "7.32.1 - 7"
 
 ["1.54.2 - 1"]
+UnPack = "1"
+
+["1.54.2 - 1.85.0"]
 ArrayInterface = "7"
 Compat = "4"
 DiffEqCallbacks = "4"
@@ -242,9 +253,8 @@ NaNMath = "1"
 Reexport = "1"
 Setfield = "1"
 SpecialFunctions = "2"
-UnPack = "1"
 
-["1.55 - 1"]
+["1.55 - 1.85.0"]
 DiffRules = "1"
 
 ["1.57 - 1.68.0"]
@@ -262,22 +272,16 @@ Symbolics = "7.8.0 - 7"
 ["1.6.3 - 1.9"]
 SymbolicUtils = "4.12.0 - 4.45"
 
-["1.60 - 1"]
-Printf = "1"
-
 ["1.60 - 1.62"]
 SciMLBase = "3.38.0 - 3"
+
+["1.60 - 1.85.0"]
+Printf = "1"
 
 ["1.63 - 1.65"]
 SciMLBase = "3.44.0 - 3"
 
 ["1.66 - 1"]
-AbstractTrees = "0.4"
-DomainSets = "0.7 - 0.8"
-FunctionWrappersWrappers = "1"
-IntervalSets = "0.7"
-PreallocationTools = "1"
-RecursiveArrayTools = "4"
 SciMLStructures = "1.10.2 - 1"
 StaticArraysCore = "1.4.0 - 1"
 TermInterface = "2"
@@ -294,10 +298,18 @@ DiffEqBase = "7.14.0 - 7"
 ["1.66 - 1.84"]
 DocStringExtensions = "0.9"
 
+["1.66 - 1.85.0"]
+AbstractTrees = "0.4"
+DomainSets = "0.7 - 0.8"
+FunctionWrappersWrappers = "1"
+IntervalSets = "0.7"
+PreallocationTools = "1"
+RecursiveArrayTools = "4"
+
 ["1.68.1"]
 OrderedCollections = "2"
 
-["1.68.1 - 1"]
+["1.68.1 - 1.85.0"]
 ForwardDiff = "1"
 
 ["1.68.2 - 1"]
@@ -313,7 +325,7 @@ SymbolicUtils = "4.35.3 - 4"
 ["1.69 - 1"]
 ImplicitDiscreteSolve = "2.3.0 - 2"
 
-["1.70 - 1"]
+["1.70 - 1.85.0"]
 ADTypes = "1.14.0 - 1"
 
 ["1.71 - 1"]
@@ -344,8 +356,10 @@ JumpProcesses = "10"
 SciMLLogging = "2"
 
 ["1.79.1 - 1"]
-RuntimeGeneratedFunctions = "0.5.14 - 0.5"
 SymbolicUtils = "4.55.0 - 4"
+
+["1.79.1 - 1.85.0"]
+RuntimeGeneratedFunctions = "0.5.14 - 0.5"
 
 ["1.8 - 1.65"]
 PreallocationTools = ["0.4.27 - 0.4", "1"]
@@ -360,5 +374,47 @@ Symbolics = "7.47.0 - 7"
 DiffEqBase = "7.21.1 - 7"
 
 ["1.85 - 1"]
-DocStringExtensions = "0.9 - 0.10"
 Symbolics = "7.52.0 - 7"
+
+["1.85.0"]
+DocStringExtensions = "0.9 - 0.10"
+
+["1.85.1 - 1"]
+ADTypes = "1.22.0 - 1"
+AbstractTrees = "0.4.5 - 0.4"
+ArrayInterface = "7.25.0 - 7"
+BipartiteGraphs = "0.1.7 - 0.1"
+BlockArrays = "1.9.0 - 1"
+CommonSolve = "0.2.7 - 0.2"
+Compat = "4.18.0 - 4"
+ConstructionBase = "1.6.0 - 1"
+DataStructures = "0.19.5 - 0.19"
+DiffEqCallbacks = "4.18.0 - 4"
+DiffRules = "1.16.0 - 1"
+DocStringExtensions = "0.9.5 - 0.10"
+DomainSets = "0.7.18 - 0.8"
+EnumX = "1.0.7 - 1"
+EnzymeCore = "0.8.20 - 0.8"
+FillArrays = "1.16.0 - 1"
+ForwardDiff = "1.4.0 - 1"
+FunctionWrappersWrappers = "1.9.0 - 1"
+Graphs = "1.14.0 - 1"
+InteractiveUtils = "1.10.0 - 1"
+IntervalSets = "0.7.14 - 0.7"
+Libdl = "1.10.0 - 1"
+LinearAlgebra = "1.10.0 - 1"
+NaNMath = "1.1.0 - 1"
+OffsetArrays = "1.17.0 - 1"
+PreallocationTools = "1.2.0 - 1"
+Printf = "1.10.0 - 1"
+REPL = "1.10.0 - 1"
+Random = "1.10.0 - 1"
+RecursiveArrayTools = "4.3.0 - 4"
+Reexport = "1.2.0 - 1"
+RuntimeGeneratedFunctions = "0.5.19 - 0.5"
+Serialization = "1.10.0 - 1"
+Setfield = "1.1.0 - 1"
+SimpleNonlinearSolve = "2.12.0 - 2"
+SparseArrays = "1.10.0 - 1"
+SpecialFunctions = "2.8.0 - 2"
+StaticArrays = "1.9.18 - 1"
