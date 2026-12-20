@@ -1,11 +1,30 @@
 [0]
-CSV = "0.10"
 DataFrames = "1"
 FFTW = "1"
 IncompleteLU = "0.2.1 - 0.2"
 JSON = "1"
-Krylov = "0.9"
-PlotlySupply = "1.8.0 - 1"
 SpecialFunctions = "2"
 StaticArrays = "1"
+
+["0 - 0.1"]
+CSV = "0.10"
+Krylov = "0.9"
+PlotlySupply = "1.8.0 - 1"
 julia = "1.10.0 - 1"
+
+["0.2 - 0"]
+CSV = ["0.10", "1"]
+CodecZlib = "0.7"
+EzXML = "1.2.3 - 1"
+GMP_jll = "6"
+Krylov = "0.9 - 0.10"
+LinearAlgebra = "1"
+MPFR_jll = "4"
+PlotlySupply = "1.8.0 - 2"
+Random = "1"
+SHA = ["0.7", "1"]
+SparseArrays = "1"
+TOML = "1"
+Tar = "1"
+XML2_jll = "2.13.9 - 2"
+julia = "1.12.0 - 1"
