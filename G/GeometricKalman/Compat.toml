@@ -1,10 +1,20 @@
 [0]
 Distributions = "0.25.115 - 0.25"
+StatsBase = "0.34.3 - 0.34"
+julia = "1.10.0 - 1"
+
+["0 - 0.1.0"]
 ForwardDiff = "0.10.38 - 0.10"
 Manifolds = "0.10.8 - 0.10"
 ManifoldsBase = "1"
 Manopt = "0.5.4 - 0.5"
 RecursiveArrayTools = "3.27.4 - 3"
 Rotations = "1.7.1 - 1"
-StatsBase = "0.34.3 - 0.34"
-julia = "1.10.0 - 1"
+
+["0.1.1 - 0"]
+ForwardDiff = ["0.10.38 - 0.10", "1"]
+LieGroups = "0.1.13 - 0.1"
+Manifolds = "0.11.33 - 0.11"
+ManifoldsBase = "2.5.1 - 2"
+Manopt = "1"
+RecursiveArrayTools = "4"
