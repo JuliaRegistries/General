@@ -248,20 +248,33 @@ CEnum = ["0.5", "1"]
 Crayons = "4"
 IntelITT = "0.2"
 LLVM = "10"
-NEO_jll = "26.35.39758"
 PTI_jll = "1.2.0 - 1"
 PrettyTables = "3"
 Statistics = "1"
+
+["2.10 - 2.11"]
+NEO_jll = "26.35.39758"
 oneAPI_Level_Zero_Loader_jll = "1.32.0 - 1"
 oneAPI_Support_jll = "0.11"
 
+["2.11"]
+GPUCompiler = "2.26.0 - 2"
+SPIRVIntrinsics = "1.6.0 - 1"
+
 ["2.11 - 2"]
 GPUArrays = "12.4.0 - 12"
-GPUCompiler = "2.26.0 - 2"
 GPUToolbox = "3.7.0 - 3"
 KernelAbstractions = "0.10"
 KernelInterface = "0.4.7 - 0.4"
-SPIRVIntrinsics = "1.6.0 - 1"
+
+["2.12 - 2"]
+Artifacts = "1"
+GPUCompiler = "2.30.0 - 2"
+NEO_jll = "26.44.40734"
+OpenCL_jll = "2024.10.24 - 2024"
+SPIRVIntrinsics = "1.6.2 - 1"
+oneAPI_Level_Zero_Loader_jll = "1.34.0 - 1"
+oneAPI_Support_jll = "0.13"
 
 ["2.2 - 2.4"]
 NEO_jll = "25.31.34666"
