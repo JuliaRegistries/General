@@ -48,6 +48,9 @@ Roots = "2.2.2 - 2"
 ["0.14"]
 Optim = "1.9.4 - 2"
 
+["0.15"]
+TransportMaps = "0.1.5 - 0.1"
+
 ["0.15 - 0"]
 ADTypes = "1.21.0 - 1"
 Clarabel = "0.11.1 - 0.11"
@@ -57,7 +60,18 @@ JuMP = "1.30.1 - 1"
 Mooncake = "0.4.196 - 0.5"
 Optim = "2"
 Roots = "2.2.2 - 3"
-TransportMaps = "0.1.5 - 0.1"
+
+["0.16 - 0"]
+AbstractGPs = "0.5.24 - 0.5"
+Dates = "1.10.0 - 1"
+Distributed = "1.10.0 - 1"
+LinearAlgebra = "1.10.0 - 1"
+NLSolversBase = "8.0.1 - 8"
+ParameterHandling = "0.5"
+QuasiMonteCarlo = "0.3 - 0.4"
+Random = "1.10.0 - 1"
+RecipesBase = "1.3.4 - 1"
+TransportMaps = "0.3"
 
 ["0.2 - 0"]
 Dierckx = "0.5"
@@ -122,6 +136,8 @@ FastGaussQuadrature = "0.4-0.5"
 
 ["0.7 - 0"]
 DelimitedFiles = "1"
+
+["0.7 - 0.15"]
 QuasiMonteCarlo = "0.3"
 
 ["0.7 - 0.9"]
