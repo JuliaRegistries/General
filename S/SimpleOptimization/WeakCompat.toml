@@ -1,11 +1,16 @@
-["1 - 2"]
-Enzyme = "0.13"
-
 ["1 - 2.0.1"]
 ForwardDiff = ["0.10", "1"]
 
-["1.2.3 - 2"]
+["1 - 2.0.3"]
+Enzyme = "0.13"
+
+["1.2.3 - 2.0.3"]
 DifferentiationInterface = "0.7.13 - 0.7"
 
-["2.0.2 - 2"]
+["2.0.2 - 2.0.3"]
 ForwardDiff = "1"
+
+["2.0.4 - 2"]
+DifferentiationInterface = "0.7.18 - 0.7"
+Enzyme = "0.13.162 - 0.13"
+ForwardDiff = "1.4.0 - 1"
