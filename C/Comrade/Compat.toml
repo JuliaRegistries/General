@@ -193,6 +193,9 @@ DocStringExtensions = "0.8 - 0.10"
 ProbabilityTransports = "0.1.5 - 0.1"
 VLBISkyModels = "0.6.30 - 0.6"
 
+["0.11.36 - 0"]
+DensityInterface = ["0.4", "1"]
+
 ["0.11.7 - 0"]
 Measurements = "2"
 
@@ -225,8 +228,10 @@ AbstractFFTs = "1"
 NFFT = "0.10"
 
 ["0.2.2 - 0"]
-DensityInterface = "0.4"
 RecipesBase = "1"
+
+["0.2.2 - 0.11.35"]
+DensityInterface = "0.4"
 
 ["0.2.2 - 0.3"]
 HypercubeTransform = "0.2.4-0.2"
