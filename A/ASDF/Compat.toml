@@ -17,7 +17,6 @@ PyCall = "1.90-1"
 [2]
 AbstractTrees = "0.4.5 - 0.4"
 ChunkCodecLibBzip2 = ["0.2", "1"]
-ChunkCodecLibLz4 = ["0.2.1 - 0.2", "1"]
 ChunkCodecLibZlib = ["0.2", "1"]
 ChunkCodecLibZstd = ["0.2", "1"]
 FileIO = "1"
@@ -34,6 +33,9 @@ CodecXz = "0.7.4 - 0.7"
 ["2 - 2.1.1"]
 YAML = "0.4.9 - 0.4"
 
+["2 - 2.2"]
+ChunkCodecLibLz4 = ["0.2.1 - 0.2", "1"]
+
 ["2.0.2 - 2"]
 ChunkCodecLibLzma = "1"
 
@@ -46,3 +48,6 @@ Dates = "1"
 
 ["2.1.2 - 2"]
 YAML = "0.4.18 - 0.4"
+
+["2.3 - 2"]
+ChunkCodecLibLz4 = "1.1.0 - 1"
