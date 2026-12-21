@@ -71,18 +71,22 @@ QuadGK = "2.9.0 - 2"
 SciMLBase = "2.24.0 - 2"
 
 ["4.6.1 - 5"]
-CommonSolve = "0.2.4 - 0.2"
 LinearAlgebra = "1.10.0 - 1"
 Random = "1.10.0 - 1"
 julia = "1.10.0 - 1"
 
+["4.6.1 - 5.6.0"]
+CommonSolve = "0.2.4 - 0.2"
+
 ["4.7 - 5"]
-HCubature = "1.7.0 - 1"
 QuadGK = "2.11.0 - 2"
 Reexport = "1.2.0 - 1"
 
 ["4.7 - 5.3"]
 SciMLBase = "2.104.0 - 2"
+
+["4.7 - 5.6.0"]
+HCubature = "1.7.0 - 1"
 
 ["4.9 - 5.4.1"]
 ArrayInterface = "7"
@@ -96,13 +100,22 @@ SciMLBase = "2.104.0 - 3"
 ["5.4.1 - 5.4"]
 SciMLLogging = "1.10.1 - 2"
 
-["5.4.2 - 5"]
+["5.4.2 - 5.6.0"]
 ArrayInterface = "7.9.0 - 7"
 
 ["5.5 - 5"]
 PrecompileTools = "1.2.1 - 1"
-SciMLBase = "3.10.0 - 3"
 SciMLLogging = "2"
 
-["5.5.1 - 5"]
+["5.5 - 5.6.0"]
+SciMLBase = "3.10.0 - 3"
+
+["5.5.1 - 5.6.0"]
 MonteCarloIntegration = "0.2 - 0.3"
+
+["5.6.1 - 5"]
+ArrayInterface = "7.25.0 - 7"
+CommonSolve = "0.2.7 - 0.2"
+HCubature = "1.8.0 - 1"
+MonteCarloIntegration = "0.2 - 0.4"
+SciMLBase = "3.21.0 - 3"
