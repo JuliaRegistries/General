@@ -34,11 +34,13 @@ CompositionalNetworks = "0.3"
 PrettyTables = "1"
 
 ["0.3 - 0"]
-DataFrames = "1"
 MacroTools = "0.5"
 
 ["0.3 - 0.5.8"]
 ConstraintDomains = "0.3"
+
+["0.3 - 1"]
+DataFrames = "1"
 
 ["0.4 - 0"]
 PrettyTables = "2"
@@ -54,7 +56,7 @@ julia = "1.8.0-1"
 TestItemRunner = "0.2"
 TestItems = "0.1"
 
-["0.5.4 - 0"]
+["0.5.4 - 1"]
 Dictionaries = "0.4"
 
 ["0.5.5 - 0.5.8"]
@@ -67,5 +69,15 @@ TestItems = ["0.1", "1"]
 CompositionalNetworks = "0.6"
 ConstraintCommons = "0.3"
 ConstraintDomains = "0.4"
-TestItems = "1"
 julia = "1.10.0 - 1"
+
+["0.5.9 - 1"]
+TestItems = "1"
+
+[1]
+CompositionalNetworks = "1"
+ConstraintCommons = "1"
+ConstraintDomains = "1"
+PrettyTables = "2 - 3"
+TOML = "1"
+julia = "1.12.0 - 1"
