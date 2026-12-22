@@ -1,12 +1,12 @@
-[0]
-LinearAlgebra = "1"
-
 ["0 - 0.0.1"]
 ModelingToolkit = "9.77.0-9"
 Rotations = "1.7.1-1"
 SciMLBase = "2.85.0-2"
 Symbolics = "6.37.0-6"
 julia = "1.11.0-1"
+
+["0 - 0.2.7"]
+LinearAlgebra = "1"
 
 ["0.0.2 - 0"]
 Rotations = "1.7.1 - 1"
@@ -39,12 +39,12 @@ ModelingToolkit = "11.5.0 - 11"
 SciMLBase = "2.125.0 - 2"
 Symbolics = "7.2.0 - 7"
 
-["0.2.2 - 0"]
-SciMLBase = "3.1.0 - 3"
-Symbolics = "7.18.1 - 7"
-
 ["0.2.2 - 0.2.3"]
 ModelingToolkit = "11.22.0 - 11"
+
+["0.2.2 - 0.2.7"]
+SciMLBase = "3.1.0 - 3"
+Symbolics = "7.18.1 - 7"
 
 ["0.2.3 - 0"]
 julia = "1.10.0 - 1"
@@ -52,5 +52,11 @@ julia = "1.10.0 - 1"
 ["0.2.4 - 0.2.6"]
 ModelingToolkitBase = "1.30.0 - 1"
 
-["0.2.7 - 0"]
+["0.2.7"]
 ModelingToolkitBase = "1.32.0 - 1"
+
+["0.2.8 - 0"]
+LinearAlgebra = "1.10.0 - 1"
+ModelingToolkitBase = "1.43.0 - 1"
+SciMLBase = "3.21.0 - 3"
+Symbolics = "7.28.0 - 7"
