@@ -6,10 +6,12 @@ AbstractGPs = "0.5"
 Flux = "0.15 - 0.16"
 XGBoost = "2"
 
+["7 - 8"]
+Optimisers = "0.4.4 - 0.4"
+
 ["7 - 9"]
 GaussianMixtures = "0.3.13 - 0.3"
 LIBSVM = "0.8"
-Optimisers = "0.4.4 - 0.4"
 
 ["7.10.2 - 9"]
 PolyChaos = "2.1.2 - 2"
@@ -21,24 +23,33 @@ PolyChaos = ["0.2.5 - 0.2", "1"]
 PolyChaos = "1"
 
 ["7.5 - 8"]
-Flux = "0.16.2 - 0.16"
-
-["7.5 - 9"]
 AbstractGPs = "0.5.18 - 0.5"
+Flux = "0.16.2 - 0.16"
 XGBoost = "2.4.1 - 2"
 
 ["7.5.5 - 7.5"]
 PolyChaos = "1 - 2"
 
 ["7.5.5 - 8"]
+KernelFunctions = "0.10 - 0.11"
 NNlib = "0.9"
 
 ["7.5.5 - 9"]
-KernelFunctions = "0.10 - 0.11"
 ScikitLearnBase = "0.5"
 
 ["7.6 - 7.10.1"]
 PolyChaos = "2"
 
-[9]
+["9.0.0"]
+AbstractGPs = "0.5.18 - 0.5"
+KernelFunctions = "0.10 - 0.11"
 Lux = "1.19.0 - 1"
+Optimisers = "0.4.4 - 0.4"
+XGBoost = "2.4.1 - 2"
+
+["9.0.1 - 9"]
+AbstractGPs = "0.5.24 - 0.5"
+KernelFunctions = "0.11"
+Lux = "1.31.0 - 1"
+Optimisers = "0.4.7 - 0.4"
+XGBoost = "2.5.0 - 2"
