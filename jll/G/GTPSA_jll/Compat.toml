@@ -8,9 +8,14 @@ Libdl = "1"
 ["1-1.5"]
 JLLWrappers = "1.2.0-1"
 
-["1.5-1"]
+["1.5-2"]
 Artifacts = ["0.0.0", "1"]
 Libdl = ["0.0.0", "1"]
 
-["1.6-1"]
+["1.6-2"]
 JLLWrappers = "1.7.0-1"
+
+[2]
+CompilerSupportLibraries_jll = "1.0.5-1"
+julia = "1.10.0-1"
+libblastrampoline_jll = "5.4.0-5"
