@@ -77,9 +77,6 @@ UnsafeAtomics = "0.3"
 ["0.5.1 - 0.5.9"]
 UnsafeAtomics = "0.3 - 0.4"
 
-["0.5.7 - 0.5.13"]
-KernelAbstractions = "0.9.43 - 0.10.9"
-
 ["0.5.10 - 0"]
 Adapt = "4"
 
@@ -88,8 +85,17 @@ PrecompileTools = "1"
 
 ["0.5.14 - 0"]
 Atomix = "1.7.0 - 1"
+
+["0.5.14 - 0.5.15"]
 KernelAbstractions = "0.9.43 - 0.10"
 KernelInterface = "0.4"
 
 ["0.5.15 - 0"]
 LinearAlgebra = "1"
+
+["0.5.16 - 0"]
+KernelAbstractions = "0.10.10 - 0.10"
+KernelInterface = "0.5"
+
+["0.5.7 - 0.5.13"]
+KernelAbstractions = "0.9.43 - 0.10.9"
