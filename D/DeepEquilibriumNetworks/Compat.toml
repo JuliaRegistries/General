@@ -32,7 +32,7 @@ Lux = "0.4"
 ["0 - 1.2"]
 SciMLBase = "1.19.0-1"
 
-["0 - 2"]
+["0 - 2.8.2"]
 ChainRulesCore = "1"
 
 ["0.1.1 - 0.2.3"]
@@ -97,11 +97,11 @@ SciMLSensitivity = "7.43.0-7"
 Statistics = "1.9.0-1"
 julia = "1.9.0-1"
 
-["1.4 - 2"]
-ConcreteStructs = "0.2"
-
 ["1.4 - 2.6"]
 SciMLBase = "2"
+
+["1.4 - 2.8.2"]
+ConcreteStructs = "0.2"
 
 ["2 - 2.1"]
 SteadyStateDiffEq = "2"
@@ -149,9 +149,6 @@ Lux = "0.5.56-0.5"
 ["2.2 - 2.4"]
 SteadyStateDiffEq = "2.3.2-2"
 
-["2.3 - 2"]
-LuxCore = "1"
-
 ["2.3 - 2.4"]
 SciMLSensitivity = "7.43.0-7"
 Static = "1.1.1-1"
@@ -159,14 +156,14 @@ Static = "1.1.1-1"
 ["2.3 - 2.7.5"]
 Lux = "1"
 
+["2.3 - 2.8.2"]
+LuxCore = "1"
+
 ["2.4"]
 NonlinearSolveBase = "1.5.0-1"
 
 ["2.5 - 2"]
-CommonSolve = "0.2"
-NNlib = "0.9"
 Random = "1.10.0 - 1"
-Static = "1"
 julia = "1.10.0 - 1"
 
 ["2.5 - 2.7.0"]
@@ -179,20 +176,42 @@ SteadyStateDiffEq = "2.3.0 - 2"
 NonlinearSolveBase = "1.5.0 - 2"
 SciMLSensitivity = "7.43.0 - 7"
 
+["2.5 - 2.8.2"]
+CommonSolve = "0.2"
+NNlib = "0.9"
+Static = "1"
+
 ["2.7 - 2.7.5"]
 SciMLBase = ["2", "3.3.0 - 3"]
 
 ["2.7.1 - 2"]
-ADTypes = "1.14.0 - 1"
 PrecompileTools = "1.2.1 - 1"
-SteadyStateDiffEq = "2.5.0 - 2"
 
 ["2.7.1 - 2.7.5"]
 DiffEqBase = "6.176.0 - 7"
 
-["2.7.6 - 2"]
+["2.7.1 - 2.8.2"]
+ADTypes = "1.14.0 - 1"
+SteadyStateDiffEq = "2.5.0 - 2"
+
+["2.7.6 - 2.8.2"]
 DiffEqBase = "7"
 Lux = "1.16.0 - 1"
 NonlinearSolveBase = "2"
 SciMLBase = "3.3.0 - 3"
 SciMLSensitivity = "7.105.0 - 7"
+
+["2.8.3 - 2"]
+ADTypes = "1.22.0 - 1"
+ChainRulesCore = "1.26.0 - 1"
+CommonSolve = "0.2.7 - 0.2"
+ConcreteStructs = "0.2.4 - 0.2"
+DiffEqBase = "7.5.0 - 7"
+Lux = "1.31.0 - 1"
+LuxCore = "1.5.0 - 1"
+NNlib = "0.9.36 - 0.9"
+NonlinearSolveBase = "2.31.0 - 2"
+SciMLBase = "3.21.0 - 3"
+SciMLSensitivity = "7.112.0 - 7"
+Static = "1.4.0 - 1"
+SteadyStateDiffEq = "2.11.0 - 2"
