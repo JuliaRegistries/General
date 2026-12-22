@@ -1,12 +1,18 @@
 [0]
-LinearAlgebra = "1"
 julia = "1.10.0 - 1"
 
 ["0 - 0.1.0"]
 PrecompileTools = "1"
 
-["0.1.1 - 0"]
+["0 - 0.1.5"]
+LinearAlgebra = "1"
+
+["0.1.1 - 0.1.5"]
 PrecompileTools = "1.1.0 - 1"
 
 ["0.1.4 - 0"]
 libblastrampoline_jll = "5"
+
+["0.1.6 - 0"]
+LinearAlgebra = "1.10.0 - 1"
+PrecompileTools = "1.2.0 - 1"
