@@ -191,11 +191,11 @@ NonlinearSolveBase = "2.20.0 - 2"
 ["2.12 - 2"]
 LineSearch = "0.1.9 - 0.1"
 
-["2.12.1 - 2"]
-ADTypes = "1.13.0 - 1"
-
 ["2.12.1 - 2.13.0"]
 SciMLBase = "3.19.0 - 3"
+
+["2.12.1 - 2.15.0"]
+ADTypes = "1.13.0 - 1"
 
 ["2.13 - 2"]
 Setfield = "1.1.2 - 1"
@@ -213,8 +213,17 @@ NonlinearSolveBase = "2.41.0 - 2"
 BracketingNonlinearSolve = "1.12.6 - 1"
 SciMLLogging = "2"
 
-["2.14.2 - 2"]
+["2.14.2 - 2.15.0"]
 ForwardDiff = "1"
+
+["2.15.1 - 2"]
+ADTypes = "1.22.0 - 1"
+ArrayInterface = "7.25.0 - 7"
+CommonSolve = "0.2.7 - 0.2"
+DifferentiationInterface = "0.7.18 - 0.7"
+FiniteDiff = "2.31.0 - 2"
+ForwardDiff = "1.4.0 - 1"
+PrecompileTools = "1.2.1 - 1"
 
 ["2.2.1 - 2.5"]
 ForwardDiff = ["0.10.36-0.10", "1"]
@@ -226,14 +235,10 @@ SciMLBase = "2.69.0-2"
 DifferentiationInterface = "0.6.16-0.7"
 
 ["2.6 - 2"]
-ArrayInterface = "7.16.0 - 7"
-CommonSolve = "0.2.4 - 0.2"
 ConcreteStructs = "0.2.3 - 0.2"
 FastClosures = "0.3.2 - 0.3"
-FiniteDiff = "2.24.0 - 2"
 LinearAlgebra = "1.10.0 - 1"
 MaybeInplace = "0.1.4 - 0.1"
-PrecompileTools = "1.2.0 - 1"
 StaticArraysCore = "1.4.3 - 1"
 julia = "1.10.0 - 1"
 
@@ -249,6 +254,12 @@ ADTypes = "1.2.0 - 1"
 ["2.6 - 2.14.1"]
 ForwardDiff = ["0.10.36 - 0.10", "1"]
 
+["2.6 - 2.15.0"]
+ArrayInterface = "7.16.0 - 7"
+CommonSolve = "0.2.4 - 0.2"
+FiniteDiff = "2.24.0 - 2"
+PrecompileTools = "1.2.0 - 1"
+
 ["2.6 - 2.7"]
 DifferentiationInterface = "0.6.16 - 0.7"
 NonlinearSolveBase = "1.4.0 - 1"
@@ -262,11 +273,13 @@ BracketingNonlinearSolve = "1.1.0 - 1"
 NonlinearSolveBase = "1.15.0 - 1"
 
 ["2.8 - 2"]
-DifferentiationInterface = "0.7.3 - 0.7"
 Reexport = "1.2.2 - 1"
 
 ["2.8 - 2.11.0"]
 SciMLBase = "2.116.0 - 2"
+
+["2.8 - 2.15.0"]
+DifferentiationInterface = "0.7.3 - 0.7"
 
 ["2.9"]
 NonlinearSolveBase = "2"
