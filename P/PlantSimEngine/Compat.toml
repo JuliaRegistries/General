@@ -62,17 +62,24 @@ Term = "2"
 julia = "1.10.0 - 1"
 
 ["0.14.1 - 0"]
-InteractiveUtils = "1.10.0 - 1"
 Random = "1.10.0 - 1"
 
 ["0.14.1 - 0.14"]
 JSON = "1"
 
+["0.14.1 - 0.15"]
+InteractiveUtils = "1.10.0 - 1"
+
+["0.15"]
+MultiScaleTreeGraph = "0.16"
+
 ["0.15 - 0"]
 CSV = ["0.10", "1"]
 JSON = "1.6.1 - 1"
-MultiScaleTreeGraph = "0.16"
 PlantMeteo = "0.9"
+
+["0.16 - 0"]
+MultiScaleTreeGraph = "0.16 - 0.17"
 
 ["0.2 - 0.6.0"]
 MultiScaleTreeGraph = "0.4-0.9"
