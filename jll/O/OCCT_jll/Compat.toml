@@ -1,16 +1,19 @@
-[7]
-julia = "1.6.0-1"
-
 ["7-7.7"]
 JLLWrappers = "1.2.0-1"
+
+[7-8]
+julia = "1.6.0-1"
 
 ["7.7"]
 FreeType2_jll = "2.10.4-2"
 
-["7.7-7"]
+["7.7-8"]
 Artifacts = ["0.0.0", "1"]
 Libdl = ["0.0.0", "1"]
 
-["7.9-7"]
+["7.9-8"]
 FreeType2_jll = "2.13.4-2"
 JLLWrappers = "1.7.0-1"
+
+[8]
+CompilerSupportLibraries_jll = ["0.5", "1"]
