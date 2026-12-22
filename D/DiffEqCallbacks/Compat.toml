@@ -172,7 +172,6 @@ SciMLBase = ["2.54.0 - 2", "3.1.0 - 3"]
 DiffEqBase = "6.155.4 - 7"
 
 ["4.18 - 4"]
-DifferentiationInterface = "0.7.3 - 0.7"
 PrecompileTools = "1.2.1 - 1"
 StaticArraysCore = "1.4.3 - 1"
 
@@ -180,13 +179,16 @@ StaticArraysCore = "1.4.3 - 1"
 RecursiveArrayTools = "3.36.0 - 4"
 SciMLBase = ["2.146.0 - 2", "3.1.0 - 3"]
 
+["4.18 - 4.20.0"]
+DifferentiationInterface = "0.7.3 - 0.7"
+
 ["4.18.0"]
 DiffEqBase = "6.190.2 - 7"
 
 ["4.18.1 - 4.19.2"]
 DiffEqBase = "6.211.0 - 7"
 
-["4.19.3 - 4"]
+["4.19.3 - 4.20.0"]
 DiffEqBase = "7"
 RecursiveArrayTools = "4"
 SciMLBase = "3.1.0 - 3"
@@ -196,6 +198,13 @@ Random = "1.10.0 - 1"
 
 ["4.2 - 4.9"]
 Functors = "0.5"
+
+["4.20.1 - 4"]
+DataStructures = "0.18.22 - 0.19"
+DiffEqBase = "7.5.0 - 7"
+DifferentiationInterface = "0.7.18 - 0.7"
+RecursiveArrayTools = "4.3.0 - 4"
+SciMLBase = "3.21.0 - 3"
 
 ["4.5 - 4.7"]
 DifferentiationInterface = "0.6.1-0.7"
@@ -223,5 +232,5 @@ SciMLBase = "2.54.0 - 2"
 DifferentiationInterface = "0.6.1 - 0.7"
 StaticArraysCore = "1.4.0 - 1"
 
-["4.9 - 4"]
+["4.9 - 4.20.0"]
 DataStructures = "0.18.13 - 0.19"
