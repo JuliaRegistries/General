@@ -1,7 +1,5 @@
 [1]
-Adapt = "4"
 LinearAlgebra = "1.10.0 - 1"
-RecursiveArrayTools = "4"
 julia = "1.10.0 - 1"
 
 ["1 - 1.1.0"]
@@ -9,7 +7,19 @@ ArrayInterface = "7"
 StaticArraysCore = "1.4.0 - 1"
 SymbolicIndexingInterface = "0.3.35 - 0.3"
 
+["1 - 1.2.1"]
+Adapt = "4"
+RecursiveArrayTools = "4"
+
 ["1.1.1 - 1"]
-ArrayInterface = "7.17.0 - 7"
 StaticArraysCore = "1.4.2 - 1"
+
+["1.1.1 - 1.2.1"]
+ArrayInterface = "7.17.0 - 7"
 SymbolicIndexingInterface = "0.3.42 - 0.3"
+
+["1.2.2 - 1"]
+Adapt = "4.6.0 - 4"
+ArrayInterface = "7.25.0 - 7"
+RecursiveArrayTools = "4.3.0 - 4"
+SymbolicIndexingInterface = "0.3.48 - 0.3"
