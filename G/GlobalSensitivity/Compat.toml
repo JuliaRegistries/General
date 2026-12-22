@@ -56,16 +56,16 @@ PrecompileTools = "1"
 ["2.11 - 2.12.0"]
 RecursiveArrayTools = "3.2.0 - 4"
 
-["2.12.1 - 2"]
+["2.12.1 - 2.12.6"]
+PrecompileTools = "1.2.0 - 1"
+
+["2.12.1 - 2.14.0"]
 FFTW = "1.4.0 - 1"
 ForwardDiff = "1.0.1 - 1"
 RecursiveArrayTools = "4"
 StatsBase = "0.34.6 - 0.34"
 
-["2.12.1 - 2.12.6"]
-PrecompileTools = "1.2.0 - 1"
-
-["2.12.5 - 2"]
+["2.12.5 - 2.14.0"]
 ADTypes = "1"
 AbstractFFTs = "1"
 DifferentiationInterface = "0.7"
@@ -76,14 +76,27 @@ PrecompileTools = "1.2.1 - 1"
 ["2.12.7 - 2.12.8"]
 QuasiMonteCarlo = "0.3 - 0.4"
 
-["2.12.9 - 2"]
-Copulas = ["0.1.22 - 0.1", "1"]
-
 ["2.12.9 - 2.13"]
 QuasiMonteCarlo = "0.4.3 - 0.4"
 
+["2.12.9 - 2.14.0"]
+Copulas = ["0.1.22 - 0.1", "1"]
+
 ["2.14 - 2"]
 QuasiMonteCarlo = "0.4.3 - 0.5"
+
+["2.14.1 - 2"]
+ADTypes = "1.22.0 - 1"
+AbstractFFTs = "1.5.0 - 1"
+ComplexityMeasures = "3.10.0 - 3"
+Copulas = ["0.1.35 - 0.1", "1"]
+DifferentiationInterface = "0.7.18 - 0.7"
+Distributions = "0.25.126 - 0.25"
+FFTW = "1.10.0 - 1"
+ForwardDiff = "1.4.0 - 1"
+KernelDensity = "0.6.12 - 0.6"
+RecursiveArrayTools = "4.3.0 - 4"
+StatsBase = "0.34.12 - 0.34"
 
 ["2.2 - 2"]
 Combinatorics = "1"
@@ -125,9 +138,6 @@ ComplexityMeasures = "3.6.0-3"
 StatsBase = "0.33.7-0.34"
 
 ["2.8 - 2"]
-ComplexityMeasures = "3.6.0 - 3"
-Distributions = "0.25.87 - 0.25"
-KernelDensity = "0.6.4 - 0.6"
 julia = "1.10.0 - 1"
 
 ["2.8 - 2.10"]
@@ -146,6 +156,11 @@ QuasiMonteCarlo = "0.2.3 - 0.3"
 
 ["2.8 - 2.12.8"]
 Copulas = "0.1.22 - 0.1"
+
+["2.8 - 2.14.0"]
+ComplexityMeasures = "3.6.0 - 3"
+Distributions = "0.25.87 - 0.25"
+KernelDensity = "0.6.4 - 0.6"
 
 ["2.8 - 2.9"]
 LinearAlgebra = ["0.0.0", "1"]
