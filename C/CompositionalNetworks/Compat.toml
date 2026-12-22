@@ -53,15 +53,15 @@ Unrolled = "0.1"
 ["0.2.7 - 0.3.1"]
 Evolutionary = "0.10"
 
-["0.3 - 0"]
-Distances = "0.10"
-
 ["0.3 - 0.3.2"]
 ConstraintDomains = "0.3"
 ThreadSafeDicts = "0.0.6"
 
 ["0.3 - 0.4"]
 Memoization = "0.1"
+
+["0.3 - 1"]
+Distances = "0.10"
 
 ["0.3.0"]
 JuliaFormatter = "0.16"
@@ -94,18 +94,18 @@ ConstraintCommons = "0.1"
 TestItemRunner = "0.2"
 TestItems = "0.1"
 
-["0.5.5 - 0"]
-Dictionaries = "0.4"
-
 ["0.5.5 - 0.5.8"]
 julia = "1.8.0-1"
 
-["0.5.6 - 0"]
-Random = "1"
+["0.5.5 - 1"]
+Dictionaries = "0.4"
 
 ["0.5.6 - 0.5"]
 ConstraintCommons = "0.2"
 JuliaFormatter = "1"
+
+["0.5.6 - 1"]
+Random = "1"
 
 ["0.5.8 - 0.5"]
 TestItems = ["0.1", "1"]
@@ -114,8 +114,10 @@ TestItems = ["0.1", "1"]
 julia = "1.9.0-1"
 
 ["0.6 - 0"]
-TestItems = "1"
 julia = "1.10.0 - 1"
+
+["0.6 - 1"]
+TestItems = "1"
 
 ["0.6.0"]
 ConstraintCommons = "0.2 - 0.3"
@@ -126,5 +128,13 @@ JuliaFormatter = "1 - 2"
 ["0.6.1 - 0"]
 ConstraintCommons = "0.3"
 ConstraintDomains = "0.4"
+
+["0.6.1 - 1"]
 ExproniconLite = "0.10"
 JuliaFormatter = "2"
+
+[1]
+ConstraintCommons = "1"
+ConstraintDomains = "1"
+OrderedCollections = "1 - 2"
+julia = "1.12.0 - 1"
