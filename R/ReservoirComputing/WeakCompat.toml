@@ -11,11 +11,13 @@ LIBSVM = "0.8"
 MLJLinearModels = "0.9.2-0.10"
 
 ["0.11.4 - 0"]
-MLJLinearModels = "0.9.2 - 0.10"
 SparseArrays = "1.10.0 - 1"
 
 ["0.11.4 - 0.12.30"]
 CellularAutomata = "0.0.6"
+
+["0.11.4 - 0.12.48"]
+MLJLinearModels = "0.9.2 - 0.10"
 
 ["0.12.16 - 0.12.26"]
 LinearSolve = "3.57.0 - 3"
@@ -38,8 +40,12 @@ CellularAutomata = ["0.0.6", "0.1"]
 ["0.12.33 - 0.12.40"]
 DataInterpolations = "9"
 
-["0.12.40 - 0"]
+["0.12.40 - 0.12.48"]
 StateSpaceSets = "2"
 
 ["0.12.41 - 0"]
 DataInterpolations = ["9", "10.1.0 - 10"]
+
+["0.12.49 - 0"]
+MLJLinearModels = "0.10.1 - 0.10"
+StateSpaceSets = "2.5.0 - 2"
