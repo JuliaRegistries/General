@@ -47,7 +47,7 @@ SafeTestsets = "0.1"
 ["1.19 - 1.22.0"]
 Adapt = "4"
 
-["1.22.1 - 1"]
+["1.22.1 - 1.30.5"]
 Adapt = "4.5.2 - 4"
 
 ["1.26.1 - 1"]
@@ -59,6 +59,10 @@ PrecompileTools = "1.2.1 - 1"
 ["1.30.5 - 1"]
 DocStringExtensions = "0.9.4 - 0.10"
 
+["1.30.6 - 1"]
+Adapt = "4.6.0 - 4"
+ArrayInterface = "7.25.0 - 7"
+
 ["1.4"]
 DocStringExtensions = "0.8 - 0.9"
 LinearAlgebra = "1.6.0 - 1"
@@ -68,7 +72,6 @@ julia = "1.10.0 - 1"
 
 ["1.5 - 1"]
 Accessors = "0.1.42 - 0.1"
-ArrayInterface = "7.19.0 - 7"
 LinearAlgebra = "1.10.0 - 1"
 
 ["1.5 - 1.14"]
@@ -76,3 +79,6 @@ MacroTools = "0.5.16 - 0.5"
 
 ["1.5 - 1.30.4"]
 DocStringExtensions = "0.9.4 - 0.9"
+
+["1.5 - 1.30.5"]
+ArrayInterface = "7.19.0 - 7"
