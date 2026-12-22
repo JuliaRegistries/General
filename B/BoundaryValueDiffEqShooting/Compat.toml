@@ -103,11 +103,11 @@ OrdinaryDiffEqTsit5 = "1 - 2"
 ["1.16 - 1.17.1"]
 SciMLBase = "3"
 
-["1.17.1 - 1"]
-DifferentiationInterface = "0.7.15 - 0.7"
-
 ["1.17.1 - 1.18.2"]
 PreallocationTools = "1.2.0 - 1"
+
+["1.17.1 - 1.19.0"]
+DifferentiationInterface = "0.7.15 - 0.7"
 
 ["1.17.2 - 1"]
 SciMLBase = "3.30.0 - 3"
@@ -123,14 +123,24 @@ BoundaryValueDiffEqCore = "2.8.1 - 2"
 OrdinaryDiffEqTsit5 = "2"
 
 ["1.18.1 - 1"]
-ForwardDiff = "1"
 SciMLLogging = "2"
+
+["1.18.1 - 1.19.0"]
+ForwardDiff = "1"
 
 ["1.18.3 - 1"]
 PreallocationTools = "1.7.1 - 1"
 
-["1.19 - 1"]
+["1.19.0"]
 KernelAbstractions = "0.9"
+
+["1.19.1 - 1"]
+ADTypes = "1.22.0 - 1"
+ArrayInterface = "7.25.0 - 7"
+DifferentiationInterface = "0.7.18 - 0.7"
+ForwardDiff = "1.4.0 - 1"
+KernelAbstractions = "0.9.41 - 0.9"
+PrecompileTools = "1.2.1 - 1"
 
 ["1.4 - 1.6.0"]
 SciMLBase = "2.71.0-2"
@@ -162,12 +172,9 @@ Preferences = "1.4.0 - 1"
 SciMLBase = "2.82.0 - 2"
 
 ["1.9 - 1"]
-ADTypes = "1.14.0 - 1"
-ArrayInterface = "7.18.0 - 7"
 ConcreteStructs = "0.2.3 - 0.2"
 FastClosures = "0.3.2 - 0.3"
 LinearAlgebra = "1.10.0 - 1"
-PrecompileTools = "1.2.0 - 1"
 Setfield = "1.1.1 - 1"
 SparseArrays = "1.10.0 - 1"
 julia = "1.10.0 - 1"
@@ -186,3 +193,8 @@ Reexport = "1.2.0 - 1"
 
 ["1.9 - 1.18.0"]
 ForwardDiff = ["0.10.38 - 0.10", "1"]
+
+["1.9 - 1.19.0"]
+ADTypes = "1.14.0 - 1"
+ArrayInterface = "7.18.0 - 7"
+PrecompileTools = "1.2.0 - 1"
