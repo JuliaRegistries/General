@@ -22,11 +22,13 @@ TimerOutputs = "0.5.28 - 0.5"
 DataStructures = "0.18.22 - 0.19"
 
 ["0.2.3 - 0"]
-CommonSolve = "0.2.4 - 0.2"
 julia = "1.10.0 - 1"
 
 ["0.2.3 - 0.3.0"]
 RecursiveArrayTools = "3.39.0 - 3"
+
+["0.2.3 - 0.4.5"]
+CommonSolve = "0.2.4 - 0.2"
 
 ["0.3 - 0.3.3"]
 PrecompileTools = "1"
@@ -54,7 +56,7 @@ OrdinaryDiffEqCore = "4.4.0 - 4"
 ["0.3.3 - 0.4.4"]
 BinaryHeaps = "1"
 
-["0.3.4 - 0"]
+["0.3.4 - 0.4.5"]
 PrecompileTools = "1.1.0 - 1"
 SymbolicIndexingInterface = "0.3.36 - 0.3"
 
@@ -69,10 +71,20 @@ SciMLBase = "3.36.0 - 3"
 SciMLLogging = "2"
 
 ["0.4.2 - 0"]
+TimerOutputs = "1"
+
+["0.4.2 - 0.4.5"]
 OrdinaryDiffEqCore = "4.14.3 - 4"
 OrdinaryDiffEqLowOrderRK = "2"
 RecursiveArrayTools = "4"
-TimerOutputs = "1"
 
 ["0.4.5 - 0"]
 BinaryHeaps = "1 - 2"
+
+["0.4.6 - 0"]
+CommonSolve = "0.2.7 - 0.2"
+OrdinaryDiffEqCore = "4.22.0 - 4"
+OrdinaryDiffEqLowOrderRK = "2.1.0 - 2"
+PrecompileTools = "1.2.0 - 1"
+RecursiveArrayTools = "4.3.0 - 4"
+SymbolicIndexingInterface = "0.3.48 - 0.3"
