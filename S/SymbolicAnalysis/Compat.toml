@@ -1,8 +1,3 @@
-[0]
-Distributions = "0.25"
-PDMats = "0.11"
-StatsBase = "0.34"
-
 ["0 - 0.2"]
 Symbolics = "5"
 
@@ -26,6 +21,11 @@ Dictionaries = "0.4"
 DomainSets = "0.7"
 IfElse = "0.1"
 LogExpFunctions = "0.3"
+
+["0 - 0.5.9"]
+Distributions = "0.25"
+PDMats = "0.11"
+StatsBase = "0.34"
 
 ["0.2.1 - 0.2"]
 SymbolicUtils = "2.1.1"
@@ -60,10 +60,6 @@ RecursiveArrayTools = "3 - 4"
 ["0.3.6 - 0.5.0"]
 PrecompileTools = "1"
 
-["0.3.7 - 0"]
-DomainSets = "0.7 - 0.8"
-Manifolds = "0.10 - 0.11"
-
 ["0.3.7 - 0.3"]
 Symbolics = "7.28.0 - 7"
 
@@ -76,30 +72,47 @@ LogExpFunctions = ["0.3", "1"]
 ["0.3.7 - 0.5.5"]
 DSP = "0.7 - 0.8"
 
+["0.3.7 - 0.5.9"]
+DomainSets = "0.7 - 0.8"
+Manifolds = "0.10 - 0.11"
+
 ["0.4 - 0.5.1"]
 Symbolics = "7.31.2 - 7"
 
 ["0.5 - 0"]
-IntervalSets = "0.7"
 TermInterface = "2"
 
 ["0.5 - 0.5.1"]
 ManifoldsBase = "1 - 2"
 SymbolicUtils = "4.45.0 - 4"
 
+["0.5 - 0.5.9"]
+IntervalSets = "0.7"
+
 ["0.5.1 - 0"]
 PrecompileTools = "1.2.1 - 1"
 SciMLPublic = "1"
 
+["0.5.10 - 0"]
+DSP = "0.8.5 - 0.8"
+Distributions = "0.25.126 - 0.25"
+DomainSets = "0.8"
+IntervalSets = "0.7.14 - 0.7"
+LogExpFunctions = "1"
+Manifolds = "0.11.28 - 0.11"
+ManifoldsBase = "2.4.0 - 2"
+PDMats = "0.11.37 - 0.11"
+StatsBase = "0.34.12 - 0.34"
+
 ["0.5.2"]
 SymbolicUtils = "4.46.1 - 4"
 
-["0.5.2 - 0"]
-LogExpFunctions = ["0.3.28 - 0.3", "1"]
-ManifoldsBase = "2"
-
 ["0.5.2 - 0.5.4"]
 Symbolics = "7.39.2 - 7"
+
+["0.5.2 - 0.5.9"]
+LogExpFunctions = ["0.3.28 - 0.3", "1"]
+ManifoldsBase = "2"
 
 ["0.5.3 - 0.5.6"]
 SymbolicUtils = "4.46.6 - 4"
@@ -108,8 +121,10 @@ SymbolicUtils = "4.46.6 - 4"
 Symbolics = "7.40.0 - 7"
 
 ["0.5.6 - 0"]
-DSP = "0.8"
 Symbolics = "7.41.0 - 7"
+
+["0.5.6 - 0.5.9"]
+DSP = "0.8"
 
 ["0.5.7"]
 SymbolicUtils = ["4.46.6 - 4.48", "4.49.1 - 4"]
