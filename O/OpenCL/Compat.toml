@@ -60,6 +60,7 @@ SPIRVIntrinsics = "0.3"
 
 ["0.10.3 - 0"]
 GPUArrays = "11.2.1 - 11"
+SPIRV_Tools_jll = "2025.1.0 - 2025"
 
 ["0.10.3 - 0.10.10"]
 LLVM = "9.1.0 - 9"
@@ -73,7 +74,6 @@ SPIRV_LLVM_Backend_jll = "20"
 ["0.10.3 - 1"]
 OpenCL_jll = "2024.10.24"
 Preferences = "1"
-SPIRV_Tools_jll = "2025.1.0 - 2025"
 julia = "1.10.0 - 1"
 
 ["0.10.4 - 0.10.5"]
@@ -101,10 +101,23 @@ julia = "1.6.0-1"
 
 [1]
 GPUArrays = "12.1.0 - 12"
+LLVM = "10"
+UnsafeAtomics = "0.4"
+
+["1.0"]
 GPUCompiler = "2.18.0 - 2"
 GPUToolbox = "3.4.0 - 3"
 KernelInterface = "0.4"
-LLVM = "10"
 SPIRVIntrinsics = "1.5.1 - 1"
-UnsafeAtomics = "0.4"
+SPIRV_Tools_jll = "2025.1.0 - 2025"
 spirv2clc_jll = "0.2.7 - 0.2"
+
+["1.1 - 1"]
+GPUCompiler = "2.30.0 - 2"
+GPUToolbox = "3.7.0 - 3"
+KernelAbstractions = "0.10"
+KernelInterface = "0.4.7 - 0.4"
+PrecompileTools = "1"
+SPIRVIntrinsics = "1.7.0 - 1"
+SPIRV_Tools_jll = ["2025.1.0 - 2025", "2026.4.0 - 2026"]
+spirv2clc_jll = "0.2.9 - 0.2"
