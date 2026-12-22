@@ -22,11 +22,11 @@ Distributions = "0.21-0.24"
 ["0.2.1 - 0.4.2"]
 LatticeRules = "0.0.1"
 
-["0.2.10 - 0"]
-Primes = "0.5"
-
 ["0.2.10 - 0.3.0"]
 StatsBase = "0.33"
+
+["0.2.10 - 0.5.1"]
+Primes = "0.5"
 
 ["0.2.3 - 0.3.2"]
 Distributions = "0.21-0.25"
@@ -34,14 +34,14 @@ Distributions = "0.21-0.25"
 ["0.2.4 - 0.3.3"]
 julia = "1.6.0-1"
 
-["0.3 - 0"]
+["0.3 - 0.5.1"]
 ConcreteStructs = "0.2"
-
-["0.3.1 - 0"]
-Accessors = "0.1"
 
 ["0.3.1 - 0.3.3"]
 StatsBase = "0.33-0.34"
+
+["0.3.1 - 0.5.1"]
+Accessors = "0.1"
 
 ["0.3.3"]
 Requires = "1"
@@ -55,7 +55,7 @@ julia = "1.10.0 - 1"
 ["0.3.5 - 0.3.6"]
 PrecompileTools = "1"
 
-["0.3.7 - 0"]
+["0.3.7 - 0.5.1"]
 PrecompileTools = "1.0.2 - 1"
 
 ["0.4 - 0"]
@@ -66,3 +66,9 @@ LatticeRules = "0.0.2"
 
 ["0.5 - 0"]
 LatticeRules = "0.0.2 - 0.0.3"
+
+["0.5.2 - 0"]
+Accessors = "0.1.44 - 0.1"
+ConcreteStructs = "0.2.4 - 0.2"
+PrecompileTools = "1.2.0 - 1"
+Primes = "0.5.7 - 0.5"
