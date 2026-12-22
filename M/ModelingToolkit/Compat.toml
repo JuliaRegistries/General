@@ -139,7 +139,7 @@ SciMLBase = "2.108.0 - 2"
 ImplicitDiscreteSolve = ["0.1.2 - 0.1", "1"]
 SymbolicUtils = "3.30.0 - 3"
 
-["10.18 - 11"]
+["10.18 - 11.48"]
 StaticArrays = "1.9.14 - 1"
 
 ["10.18 - 11.5"]
@@ -163,7 +163,7 @@ DataStructures = "0.17 - 0.19"
 ["10.28 - 10.31"]
 PreallocationTools = "0.4.27 - 0.4"
 
-["10.28 - 11"]
+["10.28 - 11.48"]
 FillArrays = "1.13.0 - 1"
 
 ["10.3 - 10.4"]
@@ -223,10 +223,6 @@ DataStructures = "0.17 - 0.18"
 ["10.5 - 10.7"]
 DifferentiationInterface = "0.6.47 - 0.6"
 
-["10.5 - 11"]
-ADTypes = "1.14.0 - 1"
-Graphs = "1.5.2 - 1"
-
 ["10.5 - 11.26"]
 CommonSolve = "0.2.4 - 0.2"
 SimpleNonlinearSolve = ["0.1", "1 - 2"]
@@ -240,12 +236,15 @@ Setfield = ["0.7 - 0.8", "1"]
 DocStringExtensions = "0.7 - 0.9"
 RuntimeGeneratedFunctions = "0.5.9 - 0.5"
 
+["10.5 - 11.48"]
+ADTypes = "1.14.0 - 1"
+Graphs = "1.5.2 - 1"
+
 ["10.8 - 11.26"]
 DifferentiationInterface = "0.6.47 - 0.7"
 
 [11]
 BlockArrays = "1.9.3 - 1"
-REPL = "1"
 
 ["11 - 11.2"]
 ModelingToolkitBase = "1 - 1.41"
@@ -258,6 +257,9 @@ Symbolics = "7"
 
 ["11 - 11.4"]
 PreallocationTools = "0.4.27 - 0.4"
+
+["11 - 11.48"]
+REPL = "1"
 
 ["11.0"]
 ModelingToolkitTearing = "1"
@@ -345,7 +347,7 @@ ModelingToolkitBase = "1.37.0 - 1.41"
 ["11.26.6"]
 ModelingToolkitBase = "1.41.0 - 1.41"
 
-["11.26.6 - 11"]
+["11.26.6 - 11.48"]
 SymbolicUtils = "4.31.0 - 4"
 
 ["11.26.7"]
@@ -361,14 +363,9 @@ OrderedCollections = "1 - 2"
 ModelingToolkitBase = "1.43.0 - 1"
 
 ["11.27 - 11"]
-BipartiteGraphs = "0.1.4 - 0.1"
 Combinatorics = "1.0.2 - 1"
 CommonSolve = "0.2.6 - 0.2"
-ConstructionBase = "1.5.8 - 1"
-DifferentiationInterface = "0.7.13 - 0.7"
-ForwardDiff = "1"
 PreallocationTools = "1.2.0 - 1"
-SimpleNonlinearSolve = "2.10.0 - 2"
 julia = "1.10.0 - 1"
 
 ["11.27 - 11.31"]
@@ -382,6 +379,13 @@ SciMLBase = "3"
 
 ["11.27 - 11.43"]
 SymbolicIndexingInterface = "0.3.46 - 0.3"
+
+["11.27 - 11.48"]
+BipartiteGraphs = "0.1.4 - 0.1"
+ConstructionBase = "1.5.8 - 1"
+DifferentiationInterface = "0.7.13 - 0.7"
+ForwardDiff = "1"
+SimpleNonlinearSolve = "2.10.0 - 2"
 
 ["11.28 - 11.28.2"]
 ModelingToolkitBase = "1.44.0 - 1"
@@ -424,7 +428,6 @@ SciMLBase = "3.19.0 - 3"
 ModelingToolkitBase = "1.52.0 - 1"
 
 ["11.32 - 11"]
-OffsetArrays = "1.11.0 - 1"
 StateSelection = "1.10.5 - 1"
 
 ["11.32 - 11.33"]
@@ -432,6 +435,9 @@ ModelingToolkitTearing = "1.18.0 - 1"
 
 ["11.32 - 11.34.0"]
 Symbolics = "7.31.0 - 7"
+
+["11.32 - 11.48"]
+OffsetArrays = "1.11.0 - 1"
 
 ["11.33 - 11.34.0"]
 ModelingToolkitBase = "1.53.0 - 1"
@@ -446,9 +452,11 @@ ModelingToolkitBase = "1.54.0 - 1"
 Symbolics = "7.32.1 - 7"
 
 ["11.35.1 - 11"]
+UnPack = "1"
+
+["11.35.1 - 11.48"]
 Reexport = "1"
 Setfield = "1"
-UnPack = "1"
 
 ["11.36"]
 ModelingToolkitBase = "1.56.0 - 1"
@@ -463,7 +471,6 @@ TermInterface = "2"
 ModelingToolkitBase = "1.63.0 - 1"
 
 ["11.39.1 - 11"]
-DocStringExtensions = "0.9"
 SciMLStructures = "1.10.2 - 1"
 
 ["11.39.1 - 11.41"]
@@ -472,6 +479,9 @@ ModelingToolkitBase = "1.64.0 - 1"
 ["11.39.1 - 11.43"]
 DiffEqBase = "7.14.0 - 7"
 SciMLBase = "3.46.0 - 3"
+
+["11.39.1 - 11.48"]
+DocStringExtensions = "0.9"
 
 ["11.41 - 11"]
 OrderedCollections = "1.8.0 - 2"
@@ -525,20 +535,46 @@ Symbolics = "7.47.0 - 7"
 DiffEqBase = "7.21.1 - 7"
 ModelingToolkitBase = "1.82.0 - 1"
 
+["11.49 - 11"]
+ADTypes = "1.22.0 - 1"
+BipartiteGraphs = "0.1.7 - 0.1"
+ConstructionBase = "1.6.0 - 1"
+DataStructures = "0.19.5 - 0.19"
+DifferentiationInterface = "0.7.18 - 0.7"
+DocStringExtensions = "0.9.5 - 0.9"
+FillArrays = "1.16.0 - 1"
+ForwardDiff = "1.4.0 - 1"
+Graphs = "1.14.0 - 1"
+InteractiveUtils = "1.10.0 - 1"
+Libdl = "1.10.0 - 1"
+LinearAlgebra = "1.10.0 - 1"
+OffsetArrays = "1.17.0 - 1"
+REPL = "1.10.0 - 1"
+Reexport = "1.2.0 - 1"
+RuntimeGeneratedFunctions = "0.5.19 - 0.5"
+Serialization = "1.10.0 - 1"
+Setfield = "1.1.0 - 1"
+SimpleNonlinearSolve = "2.12.0 - 2"
+SparseArrays = "1.10.0 - 1"
+StaticArrays = "1.9.18 - 1"
+SymbolicUtils = "4.35.0 - 4"
+
 ["11.5"]
 ModelingToolkitBase = "1.4.0 - 1.41"
 
 ["11.5 - 11"]
-DataStructures = "0.18 - 0.19"
 Moshi = "0.3.6 - 0.3"
 PrecompileTools = "1.2.1 - 1"
-RuntimeGeneratedFunctions = "0.5.12 - 0.5"
 
 ["11.5 - 11.26"]
 PreallocationTools = ["0.4.27 - 0.4", "1"]
 
 ["11.5 - 11.39.0"]
 DocStringExtensions = "0.8 - 0.9"
+
+["11.5 - 11.48"]
+DataStructures = "0.18 - 0.19"
+RuntimeGeneratedFunctions = "0.5.12 - 0.5"
 
 ["11.6 - 11.11"]
 SciMLBase = "2.132.0 - 2"
@@ -1013,7 +1049,7 @@ SciMLBase = "2.0.1-2"
 ["8.73 - 10"]
 Distributed = "1"
 
-["8.73 - 11"]
+["8.73 - 11.48"]
 InteractiveUtils = "1"
 Libdl = "1"
 LinearAlgebra = "1"
