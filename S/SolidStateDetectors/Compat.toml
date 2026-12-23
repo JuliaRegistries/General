@@ -129,6 +129,11 @@ ArraysOfArrays = "0.5 - 0.6"
 GPUArrays = "8 - 12"
 KernelAbstractions = "0.8 - 0.10"
 
+["0.11.13 - 0"]
+LinearAlgebra = "1"
+Random = "1"
+Statistics = "1"
+
 ["0.11.5 - 0"]
 OrderedCollections = "1.1.0 - 2"
 Parameters = ["0.12", "0.13.1 - 0.13"]
@@ -350,12 +355,9 @@ GPUArrays = "8-10"
 
 ["0.9.6 - 0"]
 Clustering = "0.15"
-LinearAlgebra = ["0.0.0", "1"]
-Random = ["0.0.0", "1"]
 RecipesBase = "1"
 Rotations = "1"
 StaticArrays = "1"
-Statistics = ["0.0.0", "1"]
 
 ["0.9.6 - 0.10.0"]
 DataStructures = "0.11-0.18"
@@ -371,6 +373,11 @@ Unitful = "1.11.0-1"
 
 ["0.9.6 - 0.10.2"]
 IntervalSets = "0.5-0.7"
+
+["0.9.6 - 0.11.12"]
+LinearAlgebra = ["0.0.0", "1"]
+Random = ["0.0.0", "1"]
+Statistics = ["0.0.0", "1"]
 
 ["0.9.8 - 0.10.17"]
 StatsBase = "0.33.7-0.34"
