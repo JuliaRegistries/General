@@ -13,7 +13,7 @@ JLD2 = "0.4"
 ["0 - 0.2.4"]
 julia = "1.9.0-1"
 
-["0 - 0.6"]
+["0 - 0.5.10"]
 CUDA = "4-5"
 Downloads = "1.6.0-1"
 NCDatasets = "0.12-0.14"
@@ -91,7 +91,7 @@ OrthogonalSphericalShellGrids = "0.1.2-0.2"
 ["0.2.3 - 0.10"]
 MPI = "0.20"
 
-["0.2.3 - 0.6"]
+["0.2.3 - 0.5.10"]
 JLD2 = "0.4-0.5"
 OffsetArrays = "1.14.0-1"
 SurfaceFluxes = "0.11-0.12"
@@ -104,7 +104,7 @@ OrthogonalSphericalShellGrids = "0.1.8-0.1"
 Oceananigans = "0.95.2-0.99"
 OrthogonalSphericalShellGrids = "0.2"
 
-["0.2.5 - 0.6"]
+["0.2.5 - 0.5.10"]
 julia = "1.10.0-1"
 
 ["0.3.2"]
@@ -137,7 +137,7 @@ ClimaSeaIce = "0.2.3-0.2"
 ["0.4.7 - 0.4"]
 Oceananigans = "0.95.21-0.99"
 
-["0.4.7 - 0.6.1"]
+["0.4.7 - 0.5.10"]
 ClimaSeaIce = "0.2.4-0.2"
 
 ["0.5.0"]
@@ -145,6 +145,19 @@ Oceananigans = "0.95.25-0.99"
 
 ["0.5.1"]
 Oceananigans = "0.95.26-0.99"
+
+["0.5.11 - 0.5"]
+CUDA = "4 - 6"
+ClimaSeaIce = "0.2.4 - 0.2"
+Downloads = "1.6.0 - 1"
+JLD2 = "0.4 - 0.5"
+NCDatasets = "0.12 - 0.14"
+Oceananigans = "0.96 - 0.99"
+OffsetArrays = "1.14.0 - 1"
+SeawaterPolynomials = "0.3.5 - 0.3"
+Statistics = "1.9.0 - 1"
+SurfaceFluxes = "0.11 - 0.12"
+julia = "1.10.0 - 1"
 
 ["0.5.2 - 0.10"]
 PrecompileTools = "1"
@@ -155,9 +168,24 @@ Oceananigans = "0.95.27-0.99"
 ["0.5.4"]
 Oceananigans = "0.95.28-0.99"
 
-["0.5.5 - 0.6"]
+["0.5.5 - 0.5.10"]
 Oceananigans = "0.96-0.99"
 SeawaterPolynomials = "0.3.5-0.3"
+
+["0.6"]
+CUDA = "4-5"
+Downloads = "1.6.0-1"
+JLD2 = "0.4-0.5"
+NCDatasets = "0.12-0.14"
+Oceananigans = "0.96-0.99"
+OffsetArrays = "1.14.0-1"
+SeawaterPolynomials = "0.3.5-0.3"
+Statistics = "1.9.0-1"
+SurfaceFluxes = "0.11-0.12"
+julia = "1.10.0-1"
+
+["0.6 - 0.6.1"]
+ClimaSeaIce = "0.2.4-0.2"
 
 ["0.6.1 - 0.9"]
 ZipFile = "0.10"
