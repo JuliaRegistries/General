@@ -62,9 +62,16 @@ CoordinateTransformations = "0.6"
 GeometryBasics = "0.5"
 LinearAlgebra = "1"
 
+["0.7"]
+PlantGeom = "0.20"
+PlantSimEngine = "0.15"
+
 ["0.7 - 0"]
 MultiScaleTreeGraph = "0.16"
 OrderedCollections = "1.6.0 - 2"
-PlantGeom = "0.20"
 PlantMeteo = "0.8.2 - 0.9"
-PlantSimEngine = "0.15"
+
+["0.8 - 0"]
+PlantGeom = "0.20 - 0.21"
+PlantSimEngine = "0.15 - 0.16"
+PrecompileTools = "1"
