@@ -59,7 +59,7 @@ KernelAbstractions = "0.9.28-0.9"
 ["11 - 11.5.14"]
 GPUArraysCore = "0.2.0"
 
-["11.2 - 12"]
+["11.2 - 13"]
 ScopedValues = "1"
 
 ["11.2.3 - 11.2.5"]
@@ -68,19 +68,19 @@ KernelAbstractions = "0.9.28 - 0.9"
 ["11.2.3 - 11.5.15"]
 LLVM = "3.9.0 - 9"
 
-["11.2.3 - 12"]
+["11.2.3 - 13"]
 julia = "1.10.0 - 1"
 
 ["11.2.6 - 11"]
 KernelAbstractions = "0.9.28 - 0.10"
 
-["11.3 - 12"]
+["11.3 - 13"]
 SparseArrays = "1"
 
 ["11.5.15 - 12.1"]
 GPUArraysCore = "0.2.1"
 
-["11.5.16 - 12"]
+["11.5.16 - 13"]
 LLVM = "3.9.0 - 10"
 
 ["11.5.6 - 11"]
@@ -93,23 +93,23 @@ AcceleratedKernels = "0.5"
 Adapt = "4.7.3 - 4"
 KernelAbstractions = "0.9.43 - 0.10"
 
-["12.2 - 12"]
-GPUArraysCore = "0.2.2"
-
 ["12.2 - 12.3"]
 AcceleratedKernels = "0.5.8 - 0.5"
 
-["12.3 - 12"]
-Adapt = "4.8.0 - 4"
-KernelAbstractions = "0.10"
+["12.2 - 13"]
+GPUArraysCore = "0.2.2"
 
 ["12.3 - 12.4"]
 KernelInterface = "0.4.7 - 0.4"
 
-["12.4 - 12"]
+["12.3 - 13"]
+Adapt = "4.8.0 - 4"
+KernelAbstractions = "0.10"
+
+["12.4 - 13"]
 AcceleratedKernels = "0.5.14 - 0.5"
 
-["12.5 - 12"]
+["12.5 - 13"]
 KernelInterface = "0.4.7 - 0.5"
 
 ["2.0.0"]
@@ -143,7 +143,7 @@ julia = "1.6.0-1"
 ["8.2 - 8.6.5"]
 LLVM = "3.9.0-4"
 
-["8.4 - 12"]
+["8.4 - 13"]
 Reexport = "1"
 
 ["8.4 - 8.4.1"]
@@ -176,11 +176,11 @@ julia = "1.8.0-1"
 ["9.0"]
 Statistics = "1.8.0-1"
 
-["9.1 - 12"]
+["9.1 - 12.3"]
+Statistics = "1"
+
+["9.1 - 13"]
 LinearAlgebra = "1"
 Printf = "1"
 Random = "1"
 Serialization = "1"
-
-["9.1 - 12.3"]
-Statistics = "1"
