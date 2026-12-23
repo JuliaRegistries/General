@@ -20,15 +20,24 @@ Downloads = "1.6.0-1"
 PrecompileTools = "1.2.1-1"
 
 ["0.1.7 - 0"]
-Bonito = "4.0.4 - 4"
 ColorSchemes = "3.29.0 - 3"
 Downloads = "1.6.0 - 1"
 GraphMakie = "0.6"
 Graphs = "1.12.0 - 1"
-NetworkDynamics = "0.9.13 - 0.10"
 Observables = "0.5.5 - 0.5"
-OrderedCollections = "1.8.0 - 1"
 PrecompileTools = "1.2.1 - 1"
-SciMLBase = "2.75.1 - 2"
 WGLMakie = "0.13"
+
+["0.1.7 - 0.1.8"]
+Bonito = "4.0.4 - 4"
+NetworkDynamics = "0.9.13 - 0.10"
+OrderedCollections = "1.8.0 - 1"
+SciMLBase = "2.75.1 - 2"
 julia = "1.10.0 - 1"
+
+["0.1.9 - 0"]
+Bonito = "5"
+NetworkDynamics = ["0.10", "1"]
+OrderedCollections = "1.8.0 - 2"
+SciMLBase = "3"
+julia = "1.11.0 - 1"
