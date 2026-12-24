@@ -11,10 +11,18 @@ Printf = "1"
 Random = "1"
 SHA = ["0.7", "1"]
 Sockets = "1"
-Sparlectra = "2.0"
-SparlectraAdapters = "2.0"
 SparseArrays = "1"
 TOML = "1.0.3 - 1"
 UUIDs = "1"
 ZipArchives = "2.6.0 - 2"
 julia = "1.12.0 - 1"
+
+["2.0"]
+Sparlectra = "2.0"
+SparlectraAdapters = "2.0"
+
+["2.1 - 2"]
+Sparlectra = "2.1"
+SparlectraAdapters = "2.1"
+SparlectraBatch = "0.1.1 - 0.1"
+SparlectraDiagram = "0.1.1 - 0.1"
