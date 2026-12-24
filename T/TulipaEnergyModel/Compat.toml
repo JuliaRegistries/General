@@ -19,15 +19,15 @@ julia = "1.10.0-1"
 ["0.11 - 0.12"]
 TulipaIO = "0.3"
 
-["0.13 - 0"]
-DuckDB = "1"
-
 ["0.13 - 0.15"]
 TulipaIO = "0.4"
 
 ["0.13 - 0.16"]
 DuckDB_jll = "1.2.1-1"
 JSON = "0.21.4-0.21"
+
+["0.13 - 0.23"]
+DuckDB = "1"
 
 ["0.16 - 0"]
 TulipaIO = "0.5"
@@ -59,6 +59,9 @@ OrderedCollections = "1 - 2"
 ["0.23 - 0"]
 Dates = "1"
 TimerOutputs = ["0.5", "1.1.0 - 1"]
+
+["0.24 - 0"]
+DuckDB = "1 - 2"
 
 ["0.4 - 0.20"]
 SparseArrays = "1"
