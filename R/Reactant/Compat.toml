@@ -764,9 +764,7 @@ Downloads = "1.6.0 - 1"
 Enzyme = "0.13.115 - 0.13"
 EnzymeCore = "0.8.14 - 0.8"
 FileWatching = "1.10.0 - 1"
-GPUCompiler = ["1.17.0 - 1", "2.9 - 2.10"]
 JSON = "1.4.0 - 1"
-LLVM = "9.4.6 - 9"
 LLVMOpenMP_jll = ["18.1.7 - 18", "22.1.0 - 22", "23.1.0 - 23"]
 Libdl = "1.10.0 - 1"
 LinearAlgebra = "1.10.0 - 1"
@@ -788,6 +786,10 @@ StyledStrings = "1.0.3 - 1"
 UUIDs = "1.10.0 - 1"
 julia = "1.10.0 - 1"
 
+["0.2.318 - 0.2.323"]
+GPUCompiler = ["1.17.0 - 1", "2.9 - 2.10"]
+LLVM = "9.4.6 - 9"
+
 ["0.2.319"]
 Reactant_jll = "0.0.459"
 
@@ -800,8 +802,13 @@ Reactant_jll = "0.0.460"
 ["0.2.322"]
 Reactant_jll = "0.0.461"
 
-["0.2.323 - 0"]
+["0.2.323"]
 Reactant_jll = "0.0.462"
+
+["0.2.324 - 0"]
+GPUCompiler = ["1.17.0 - 1", "2.9.0 - 2"]
+LLVM = "9.4.6 - 10"
+Reactant_jll = "0.0.463"
 
 ["0.2.34"]
 Reactant_jll = "0.0.79"
