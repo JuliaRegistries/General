@@ -1,6 +1,5 @@
 [0]
 ImageFiltering = "0.7"
-KernelAbstractions = "0.9"
 
 ["0 - 0.1"]
 CUDA = "4"
@@ -22,6 +21,9 @@ ImageMorphology = "0.4"
 
 ["0 - 0.5.3"]
 ROMEO = "1"
+
+["0 - 0.5.4"]
+KernelAbstractions = "0.9"
 
 ["0.2"]
 CUDA = "4-5"
@@ -47,3 +49,6 @@ julia = "1.7.0 - 1"
 ["0.5.4 - 0"]
 ROMEO = "2"
 julia = "1.10.0 - 1"
+
+["0.5.5 - 0"]
+KernelAbstractions = "0.9 - 0.10"
