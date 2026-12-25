@@ -82,7 +82,6 @@ WriteVTK = "1.21.2 - 1"
 MacroTools = "0.5.16 - 0.5"
 
 ["1.8 - 1"]
-BenchmarkTools = "1"
 CodecBzip2 = "0.8"
 CodecLz4 = "0.4"
 CodecZlib = "0.7"
@@ -94,7 +93,6 @@ ElasticArrays = "1.2.0 - 1"
 FileIO = "1"
 FortranFiles = "0.6"
 HDF5 = "0.17.3 - 0.17"
-HTTP = "1 - 2"
 ImageTransformations = "0.9 - 0.10"
 IndexedTables = "1"
 JLD2 = "0.6"
@@ -103,7 +101,6 @@ JSON3 = "1.14.0 - 1"
 MacroTools = "0.5"
 Mmap = "1"
 NearestNeighbors = "0.4.27 - 0.4"
-OnlineStats = "1.7.0 - 1"
 PrecompileTools = "1"
 ProgressMeter = "1.10.0 - 1"
 Statistics = "1"
@@ -111,10 +108,15 @@ StatsBase = "0.34"
 StructArrays = ["0.4", "0.7"]
 TOML = "1"
 Tar = "1"
-TimerOutputs = ["0.5", "1"]
 TranscodingStreams = "0.11"
 WAV = "1.2.0 - 1"
 WriteVTK = "1.21.0 - 1"
+
+["1.8 - 1.11"]
+BenchmarkTools = "1"
+HTTP = "1 - 2"
+OnlineStats = "1.7.0 - 1"
+TimerOutputs = ["0.5", "1"]
 
 ["1.8 - 1.8.2"]
 Images = "0.24 - 0.26"
