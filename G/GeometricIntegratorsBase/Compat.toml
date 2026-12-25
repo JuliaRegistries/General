@@ -1,6 +1,5 @@
 [0]
 LinearAlgebra = "1"
-Unicode = "1"
 
 ["0 - 0.1"]
 GeometricBase = "0.12"
@@ -15,6 +14,9 @@ julia = "1.6.0 - 1"
 
 ["0 - 0.6.10"]
 OffsetArrays = "1"
+
+["0 - 0.8.4"]
+Unicode = "1"
 
 ["0.1.10 - 0.1"]
 SimpleSolvers = "0.7.5 - 0.7"
@@ -104,8 +106,14 @@ GeometricBase = "0.15.4 - 0.15"
 julia = "1.13.0 - 1"
 
 ["0.8 - 0"]
-CommonSolve = "0.2.4 - 0.2"
 GeometricEquations = "0.21.9 - 0.21"
-GeometricSolutions = "0.7.4 - 0.7"
 GeometricSolvers = "0.1.5 - 0.1"
 Test = "1"
+
+["0.8 - 0.8.4"]
+CommonSolve = "0.2.4 - 0.2"
+GeometricSolutions = "0.7.4 - 0.7"
+
+["0.8.5 - 0"]
+CommonSolve = "0.2.9 - 0.2"
+GeometricSolutions = "0.7.4 - 0.8"
