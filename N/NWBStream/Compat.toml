@@ -9,7 +9,15 @@ DelimitedFiles = "1.6.0-1"
 DataFrames = "1.4.0-1"
 julia = "1.6.0-1"
 
+["0.2.1"]
+NetworkOptions = "1"
+
 ["0.2.1 - 0"]
 DataFrames = "1.4.0 - 1"
-NetworkOptions = "1"
 julia = "1.6.0 - 1"
+
+["0.2.2 - 0"]
+DelimitedFiles = ["0.0.0", "1.6.0 - 1"]
+Downloads = ["0.0.0", "1.4.0 - 1"]
+NetworkOptions = ["0.0.0", "1"]
+Pkg = ["0.0.0", "1.5.0 - 1"]
