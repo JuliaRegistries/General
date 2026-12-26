@@ -166,11 +166,13 @@ ADRIAIndicators = "0.2.1 - 0.2"
 julia = "1.11.0 - 1"
 
 ["0.17 - 0"]
-DimensionalData = "0.29 - 0.30"
 OrderedCollections = "1 - 2"
 StatsFuns = "1 - 2"
-YAXArrays = "0.6 - 0.7"
 Zarr = "0.9 - 0.10"
+
+["0.17 - 0.21"]
+DimensionalData = "0.29 - 0.30"
+YAXArrays = "0.6 - 0.7"
 
 ["0.17.1 - 0"]
 Serialization = "1.11.0 - 1"
@@ -178,13 +180,21 @@ Serialization = "1.11.0 - 1"
 ["0.17.1 - 0.20"]
 Flatten = "0.4.3 - 0.4"
 
-["0.17.2 - 0"]
+["0.17.2 - 0.21"]
 CoralBlox = "1.1.10 - 1"
 
-["0.21 - 0"]
+["0.21"]
 ADRIAinterfaces = "0.2"
-JMcDM = "0.8.4 - 0.8"
 Random123 = "1.7.0 - 1"
+
+["0.21 - 0"]
+JMcDM = "0.8.4 - 0.8"
+
+["0.22 - 0"]
+ADRIAinterfaces = "0.3"
+CoralBlox = "1.2.1 - 1"
+DimensionalData = "0.30"
+YAXArrays = "0.7"
 
 ["0.4.5 - 0.11"]
 ArchGDAL = "0.9-0.10"
