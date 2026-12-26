@@ -188,10 +188,12 @@ Distributions = "0.25.120 - 0.25"
 ["7 - 9"]
 LinearAlgebra = "1.10.0 - 1"
 Random = "1.10.0 - 1"
-SparseArrays = "1.10.0 - 1"
 Statistics = "1.10.0 - 1"
 SurrogatesBase = "1.1.0 - 1"
 julia = "1.10.0 - 1"
+
+["7 - 9.0.2"]
+SparseArrays = "1.10.0 - 1"
 
 ["7.2 - 8"]
 PrecompileTools = "1.2.0 - 1"
@@ -235,7 +237,6 @@ SciMLBase = "3"
 Zygote = "0.7.8 - 0.7"
 
 ["9.0.1 - 9"]
-ChainRulesCore = "1.26.0 - 1"
 CommonSolve = "0.2.7 - 0.2"
 Distributions = "0.25.126 - 0.25"
 ExtendableSparse = "2.3.0 - 2"
@@ -243,6 +244,9 @@ IterativeSolvers = "0.9.4 - 0.9"
 PrecompileTools = "1.2.1 - 1"
 SciMLBase = "3.21.0 - 3"
 Zygote = "0.7.11 - 0.7"
+
+["9.0.1 - 9.0.2"]
+ChainRulesCore = "1.26.0 - 1"
 
 ["9.0.2 - 9"]
 QuasiMonteCarlo = "0.4 - 0.5"
