@@ -1,8 +1,6 @@
 [0]
-ADRIA = "0.17"
 ArchGDAL = "0.10"
 DataFrames = "1"
-DimensionalData = "0.29 - 0.30"
 Distances = "0.10"
 Distributions = "0.25"
 GeoFormatTypes = "0.4"
@@ -16,5 +14,14 @@ Reexport = "1"
 SimpleWeightedGraphs = "1"
 Statistics = "1"
 StatsBase = "0.34"
-YAXArrays = "0.5 - 0.6"
 julia = "1.11.0 - 1"
+
+["0 - 0.1"]
+ADRIA = "0.17"
+DimensionalData = "0.29 - 0.30"
+YAXArrays = "0.5 - 0.6"
+
+["0.2 - 0"]
+ADRIA = "0.19 - 0.22"
+DimensionalData = "0.30"
+YAXArrays = "0.7"
