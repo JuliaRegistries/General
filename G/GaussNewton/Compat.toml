@@ -1,4 +1,9 @@
 [0]
 FiniteDiff = "2"
-ForwardDiff = "0.10"
 julia = "1"
+
+["0 - 0.1"]
+ForwardDiff = "0.10"
+
+["0.2 - 0"]
+ForwardDiff = ["0.10", "1"]
