@@ -1,5 +1,4 @@
 [0]
-ADRIA = "0.17"
 Bootstrap = "2"
 Clustering = "0.15"
 DataEnvelopmentAnalysis = "0.9"
@@ -13,5 +12,12 @@ StableRNGs = "1"
 StaticArrays = "1"
 Statistics = "1"
 StatsBase = "0.33 - 0.34"
-YAXArrays = "0.5 - 0.6"
 julia = "1.11.0 - 1"
+
+["0 - 0.2.0"]
+ADRIA = "0.17"
+YAXArrays = "0.5 - 0.6"
+
+["0.2.1 - 0"]
+ADRIA = "0.19 - 0.22"
+YAXArrays = "0.7"
