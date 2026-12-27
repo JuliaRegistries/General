@@ -126,9 +126,11 @@ SciMLBase = "2.52.2 - 2"
 julia = "1.9.0 - 1"
 
 ["2.49 - 4"]
+Logging = "1.9.0 - 1"
+
+["2.49 - 5"]
 Distributed = "1.9.0 - 1"
 LinearAlgebra = "1.9.0 - 1"
-Logging = "1.9.0 - 1"
 StructArrays = "0.6 - 0.7"
 
 ["2.50"]
@@ -171,14 +173,14 @@ RecursiveArrayTools = "0.0.0-1"
 RecursiveArrayTools = "4"
 SciMLBase = "3"
 
-["3 - 4"]
+["3 - 5"]
 DiffEqBase = "7"
 julia = "1.10.0 - 1"
 
 ["3.0"]
 DiffEqNoiseProcess = "5"
 
-["3.1 - 4"]
+["3.1 - 5"]
 DiffEqNoiseProcess = "5.30.0 - 5"
 
 ["3.1.2 - 3"]
@@ -211,3 +213,14 @@ RecursiveArrayTools = "4"
 RootedTrees = "2"
 SciMLBase = "3"
 Statistics = "1"
+
+[5]
+CommonSolve = "0.2.6 - 0.2"
+RecipesBase = "1.3.4 - 1"
+RecursiveArrayTools = "4.2.0 - 4"
+RootedTrees = "2.8.0 - 2"
+SciMLBase = "3.61.0 - 3"
+SciMLBenchmarkTools = "1.2.0 - 1"
+Serialization = "1.9.0 - 1"
+SimpleNonlinearSolve = "2"
+Statistics = "1.10.0 - 1"
