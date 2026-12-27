@@ -21,9 +21,11 @@ Reexport = "189a3867-3050-52da-a836-e630ba90ab69"
 SuiteSparse = "4607b0f0-06f3-5cda-b6b1-a6196a1729e9"
 
 ["3.4.1 - 6"]
-Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
+
+["3.4.1 - 6.12.2"]
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
 
 ["3.5 - 6"]
 Logging = "56ddb016-857b-54e1-b83d-db4d58db5568"
@@ -43,10 +45,12 @@ PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
 
 ["5 - 6"]
 Accessors = "7d9f7c33-5ae7-4f3b-8dc6-eff91059b697"
-ArrayInterface = "4fba245c-0d91-5ea0-9b3e-6abc04ee57a9"
 LinearSolve = "7ed4a6bd-45f5-4d41-b270-4a48e9bafcae"
 NonlinearSolveBase = "be0214bd-f91f-a760-ac4e-3421ce2b2da0"
 SymbolicIndexingInterface = "2efcf032-c050-4f8e-a9bb-153293bab1f5"
+
+["5 - 6.12.2"]
+ArrayInterface = "4fba245c-0d91-5ea0-9b3e-6abc04ee57a9"
 
 ["5.2 - 6"]
 SciMLLogging = "a6db7da4-7206-11f0-1eab-35f2a5dbe1d1"
