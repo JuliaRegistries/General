@@ -114,12 +114,12 @@ Requires = "1.0"
 ["3.1.8 - 3.8.0"]
 Requires = ["1.0", "1.1.1-1"]
 
-["3.12.3 - 3"]
-CodeTracking = "3"
-
 ["3.12.3 - 3.15"]
 JuliaInterpreter = "0.10.8 - 0.10"
 LoweredCodeUtils = "3.5.0 - 3"
+
+["3.12.3 - 3.18.0"]
+CodeTracking = "3"
 
 ["3.13 - 3"]
 Preferences = "1.5.0 - 1"
@@ -138,6 +138,9 @@ JuliaInterpreter = "0.11"
 
 ["3.17.2 - 3"]
 JuliaInterpreter = "0.11 - 0.12"
+
+["3.18.1 - 3"]
+CodeTracking = "3.0.3 - 3"
 
 ["3.3 - 3.4"]
 LoweredCodeUtils = "2.2.0-2"
