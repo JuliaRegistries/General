@@ -1,10 +1,22 @@
 [0]
 julia = "1.6.0-1"
 
-["0.1.1-0"]
+["0.1.1 - 0"]
 CBLS = "0.1"
 Constraints = "0.2"
 Dictionaries = "0.3"
 JuMP = "0.21"
 LocalSearchSolvers = "0.3"
 MathOptInterface = "0.9"
+
+[1]
+CBLS = "1"
+ConstraintDomains = "1"
+Constraints = "1"
+Dictionaries = "0.3 - 0.4"
+EzXML = "1"
+JuMP = "1"
+LocalSearchSolvers = "1"
+MathOptInterface = "1"
+TestItems = "1"
+julia = "1.12.0 - 1"
