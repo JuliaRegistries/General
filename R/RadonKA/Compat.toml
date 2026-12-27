@@ -1,21 +1,31 @@
-[0]
+["0 - 0.2"]
+julia = "1.9.0-1"
+
+["0 - 0.6"]
 FFTW = "1.7.0-1"
 IndexFunArrays = "0.2"
 
-["0-0.2"]
-julia = "1.9.0-1"
-
-["0-0.6.2"]
+["0 - 0.6.2"]
 Atomix = "0.1"
 KernelAbstractions = "0.9"
 
-["0.2-0"]
+["0.2 - 0"]
 ChainRulesCore = "1"
+
+["0.2 - 0.6"]
 PrecompileTools = "1.2.0-1"
 
-["0.3-0"]
+["0.3 - 0.6"]
 julia = "1"
 
-["0.6.3-0"]
+["0.6.3 - 0"]
 Atomix = "1"
+
+["0.6.3 - 0.6"]
 KernelAbstractions = "0.9.28-0.9"
+
+["0.7 - 0"]
+FFTW = "1.7.0 - 1"
+KernelAbstractions = "0.9 - 0.10"
+PrecompileTools = "1.2.0 - 1"
+julia = "1.10.0 - 1"
