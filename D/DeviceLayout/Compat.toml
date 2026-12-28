@@ -68,9 +68,16 @@ BipartiteMatching = "0.1.1 - 0.1"
 ["1.23 - 1"]
 JSON = "1"
 
-["1.24 - 1"]
+["1.24"]
 Clipper = "0.7"
 Clipper2_jll = "2.0.1"
+
+["1.25 - 1"]
+Clipper = "0.8"
+Clipper2_jll = "3.0.0"
+DelaunayTriangulation = "1.6.7 - 1"
+NearestNeighbors = ["0.4.24 - 0.4", "1"]
+SparseArrays = "1"
 
 ["1.4 - 1"]
 FileIO = "1.6.0 - 1"
@@ -85,6 +92,8 @@ Interpolations = "0.14 - 0.15"
 ["1.8 - 1"]
 Distances = "0.10.12 - 0.10"
 Interpolations = "0.14 - 0.16"
+
+["1.8 - 1.24"]
 NearestNeighbors = "0.4.24 - 0.4"
 
 ["1.9 - 1"]
