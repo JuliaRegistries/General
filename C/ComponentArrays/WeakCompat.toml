@@ -106,7 +106,6 @@ GPUArrays = ["11", "12.1.0 - 12"]
 KernelAbstractions = "0.9.29 - 0.10"
 
 ["0.15.53 - 0"]
-GPUArrays = ["11.5.0 - 11", "12.1.0 - 12"]
 KernelAbstractions = "0.9.41 - 0.10"
 Optimisers = "0.4.7 - 0.4"
 Reactant = "0.2.266 - 0.2"
@@ -115,6 +114,12 @@ ReverseDiff = "1.17.0 - 1"
 SciMLBase = "3.21.0 - 3"
 SymbolicIndexingInterface = ["0.3.48 - 0.3", "1"]
 Zygote = "0.6.77 - 0.7"
+
+["0.15.53 - 0.15.57"]
+GPUArrays = ["11.5.0 - 11", "12.1.0 - 12"]
+
+["0.15.58 - 0"]
+GPUArrays = ["11.5.0 - 11", "12.1.0 - 13"]
 
 ["0.15.6 - 0.15.17"]
 RecursiveArrayTools = "2-3"
