@@ -1,8 +1,10 @@
 [0]
 Cubature = "1"
-NLsolve = "4"
 QuadGK = "2"
 StaticArrays = "1"
+
+["0 - 0.11.1"]
+NLsolve = "4"
 
 ["0 - 0.2"]
 ApproxFun = "0.12"
@@ -21,12 +23,14 @@ LsqFit = "0.13 - 0.15"
 ["0.10 - 0"]
 ApproxFun = "0.12 - 0.13"
 Interpolations = "0.14.2 - 0.16"
-LinearAlgebra = "1.6.0 - 1"
 SpecialFunctions = "1 - 2"
 julia = "1.6.0 - 1"
 
 ["0.10 - 0.11.0"]
 DifferentialEquations = "6 - 7"
+
+["0.10 - 0.11.1"]
+LinearAlgebra = "1.6.0 - 1"
 
 ["0.11 - 0"]
 LsqFit = "0.13 - 0.16"
@@ -35,6 +39,10 @@ LsqFit = "0.13 - 0.16"
 DelayDiffEq = "5 - 6"
 DifferentialEquations = "6 - 8"
 OrdinaryDiffEqHighOrderRK = "1 - 2"
+
+["0.11.2 - 0"]
+LinearAlgebra = ["0.0.0", "1.6.0 - 1"]
+NLsolve = "4 - 5"
 
 ["0.3 - 0"]
 ExponentialUtilities = "1"
