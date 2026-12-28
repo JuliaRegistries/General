@@ -45,13 +45,21 @@ ForwardDiff = ["0.10", "1"]
 MadNLP = "0.9 - 0.10"
 MadNLPGPU = ["0.8", "0.10"]
 
-["0.5.3 - 0"]
+["0.5.3 - 0.7.1"]
 ExaModels = "0.12"
 
 ["0.6.2 - 0"]
 CUDA = "6"
-CUDSS = "0.7 - 0.8"
 DiffEqBase = "7"
 ForwardDiff = "1"
+
+["0.6.2 - 0.7.1"]
+CUDSS = "0.7 - 0.8"
 MadNLP = "0.10"
 MadNLPGPU = "0.10"
+
+["0.7.2 - 0"]
+CUDSS = ["0.7 - 0.8", "1"]
+ExaModels = ["0.12", "0.15"]
+MadNLP = "0.10 - 0.11"
+MadNLPGPU = "0.10 - 0.11"
