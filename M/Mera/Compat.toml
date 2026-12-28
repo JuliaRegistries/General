@@ -92,7 +92,6 @@ ColorSchemes = "3"
 Colors = "0.12 - 0.13"
 DataStructures = "0.18 - 0.19"
 Downloads = "1"
-ElasticArrays = "1.2.0 - 1"
 FileIO = "1"
 FortranFiles = "0.6"
 HDF5 = "0.17.3 - 0.17"
@@ -101,7 +100,6 @@ IndexedTables = "1"
 JLD2 = "0.6"
 JLD2Lz4 = "0.1"
 JSON3 = "1.14.0 - 1"
-MacroTools = "0.5"
 Mmap = "1"
 PrecompileTools = "1"
 ProgressMeter = "1.10.0 - 1"
@@ -122,6 +120,10 @@ TimerOutputs = ["0.5", "1"]
 
 ["1.8 - 1.12.0"]
 NearestNeighbors = "0.4.27 - 0.4"
+
+["1.8 - 1.13.0"]
+ElasticArrays = "1.2.0 - 1"
+MacroTools = "0.5"
 
 ["1.8 - 1.8.2"]
 Images = "0.24 - 0.26"
