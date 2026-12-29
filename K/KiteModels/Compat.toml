@@ -27,11 +27,13 @@ SciMLBase = "2.114"
 SymbolicUtils = "3.25"
 
 ["0.10 - 0"]
-KitePodModels = "0.4"
 Suppressor = "0.2.8 - 0.2"
 
 ["0.10 - 0.11.2"]
 KiteUtils = "0.11.1 - 0.11"
+
+["0.10 - 0.14"]
+KitePodModels = "0.4"
 
 ["0.11 - 0"]
 NonlinearSolve = "4.11.0 - 4"
@@ -75,7 +77,7 @@ Pkg = "1.11.0 - 1"
 ["0.11.14 - 0.11.18"]
 julia = "1.11.0 - 1"
 
-["0.11.16 - 0"]
+["0.11.16 - 0.14"]
 AtmosphericModels = "0.3.8 - 0.3"
 
 ["0.11.17 - 0"]
@@ -93,12 +95,12 @@ KiteUtils = "0.12"
 ["0.11.3 - 0.11.10"]
 KiteUtils = "0.11.3 - 0.11"
 
-["0.12 - 0"]
-KiteUtils = "0.13"
-
 ["0.12 - 0.13"]
 LinearAlgebra = "1.12.0 - 1"
 Pkg = "1.12.0 - 1"
+
+["0.12 - 0.14"]
+KiteUtils = "0.13"
 
 ["0.13 - 0"]
 DiffEqBase = ["6.161.0 - 6", "7.21.0 - 7"]
@@ -112,14 +114,23 @@ Sundials = ["4.24.0 - 4", "5.1.0 - 5", "6.7.0 - 6"]
 ["0.13.1 - 0"]
 DocStringExtensions = "0.9.4 - 0.10"
 
-["0.13.2 - 0"]
+["0.13.2 - 0.14"]
 WinchModels = "0.3.13 - 0.3"
 
-["0.14 - 0"]
+["0.14"]
 KiteGeometry = "0.3.2 - 0.3"
+
+["0.14 - 0"]
 LinearAlgebra = "1.13.0 - 1"
 Pkg = "1.13.0 - 1"
 julia = "1.13.0 - 1"
+
+["0.15 - 0"]
+AtmosphericModels = "0.3.15 - 0.3"
+KiteGeometry = "0.8.4 - 0.8"
+KitePodModels = "0.4.4 - 0.4"
+KiteUtils = "0.15"
+WinchModels = "0.3.15 - 0.3"
 
 ["0.2"]
 BenchmarkTools = "1.2.0-1"
