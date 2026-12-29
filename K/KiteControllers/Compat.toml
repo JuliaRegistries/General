@@ -107,7 +107,6 @@ JLD2 = "0.5.11 - 0.5"
 DiscretePIDs = ["0.1.5 - 0.1", "1"]
 NLSolversBase = "7.10.0 - 8"
 StaticArrays = "1.9.7 - 1"
-WinchModels = "0.3.9 - 0.3"
 
 ["0.2.19 - 0.2"]
 WinchControllers = "0.5.4 - 0.5"
@@ -117,6 +116,9 @@ KiteUtils = "0.11.4 - 0.11"
 
 ["0.2.19 - 0.2.30"]
 julia = "1.11.0 - 1"
+
+["0.2.19 - 0.5"]
+WinchModels = "0.3.9 - 0.3"
 
 ["0.2.2"]
 KiteUtils = "0.6.5-0.6"
@@ -157,11 +159,13 @@ WinchModels = "0.3"
 ["0.3"]
 WinchControllers = "0.5.4 - 0.6"
 
-["0.3 - 0"]
+["0.3 - 0.5"]
 KiteUtils = "0.11.7 - 0.13"
 
 ["0.4 - 0"]
 NLsolve = "4.5.0 - 5"
+
+["0.4 - 0.5"]
 WinchControllers = "0.6.5 - 0.6"
 
 ["0.4.1 - 0"]
@@ -171,3 +175,8 @@ Parameters = "0.12 - 0.13"
 ["0.5 - 0"]
 Pkg = "1.13.0 - 1"
 julia = "1.13.0 - 1"
+
+["0.6 - 0"]
+KiteUtils = "0.15"
+WinchControllers = "0.6.7 - 0.6"
+WinchModels = "0.3.15 - 0.3"
