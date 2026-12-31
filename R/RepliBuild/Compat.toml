@@ -83,9 +83,11 @@ LLVM = "9 - 10"
 ["4.5"]
 julia = "1.12.0 - 1"
 
+["4.6 - 4"]
+Binutils_jll = "2.41.0 - 2"
+
 ["4.6 - 5"]
 Artifacts = "1"
-Binutils_jll = "2.41.0 - 2"
 CMake_jll = "3.28.0 - 4"
 Elfutils_jll = ["0.189", "0.196"]
 Git_jll = "2.44.0 - 2"
@@ -99,3 +101,9 @@ julia = "1.13.0 - 1"
 
 [5]
 PrecompileTools = "1"
+
+["5.0"]
+Binutils_jll = "2.41.0 - 2"
+
+["5.1 - 5"]
+Binutils_jll = "2.41 - 2.47.0"
