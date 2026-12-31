@@ -6,7 +6,6 @@ CpuId = "0.3"
 DataFrames = "1"
 Distances = "0.10"
 Distributions = "0.25"
-FileIO = "1"
 GeoFormatTypes = "0.4"
 GeoInterface = "1"
 ProgressMeter = "1"
@@ -33,6 +32,9 @@ DataStructures = ["0.2", "0.18"]
 
 ["0 - 0.13"]
 MAT = "0.10"
+
+["0 - 0.22"]
+FileIO = "1"
 
 ["0 - 0.4"]
 Compose = ["0.9", "1"]
@@ -228,15 +230,15 @@ ImageMagick = "1"
 ["0.7 - 0.16"]
 JuliennedArrays = "0.4"
 
-["0.8 - 0"]
-ImageIO = "0.6"
-
 ["0.8 - 0.10"]
 SparseArrayKit = "0.2-0.3"
 
 ["0.8 - 0.16"]
 FLoops = "0.2"
 StableRNGs = "1"
+
+["0.8 - 0.22"]
+ImageIO = "0.6"
 
 ["0.8 - 0.9"]
 MLJ = "0.19.2-0.19"
