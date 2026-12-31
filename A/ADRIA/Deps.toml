@@ -10,7 +10,6 @@ Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
 Distances = "b4f34e82-e78d-54a5-968a-f98e89d6e8f7"
 Distributed = "8ba89e20-285c-5b6f-9357-94700520ee1b"
 Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
-FileIO = "5789e2e9-d7fb-5bc7-8068-2c6fae9b9549"
 GeoDataFrames = "62cb38b5-d8d2-4862-a48e-6a340996859f"
 GeoFormatTypes = "68eda718-8dee-11e9-39e7-89f7f65f511f"
 GeoInterface = "cf35fbd7-0cd7-5166-be24-54bfbe79505f"
@@ -48,6 +47,9 @@ MAT = "23992714-dd62-5051-b70f-ba57cb901cac"
 
 ["0 - 0.16"]
 HypothesisTests = "09f84164-cd44-5f33-b23f-e6b0d136a0d5"
+
+["0 - 0.22"]
+FileIO = "5789e2e9-d7fb-5bc7-8068-2c6fae9b9549"
 
 ["0 - 0.4"]
 Compose = "a81c6b42-2e10-5240-aca2-a61377ecd94b"
@@ -125,14 +127,14 @@ ImageMagick = "6218d12a-5da1-5696-b52f-db25d2ecc6d1"
 ["0.7 - 0.16"]
 JuliennedArrays = "5cadff95-7770-533d-a838-a1bf817ee6e0"
 
-["0.8 - 0"]
-ImageIO = "82e4d734-157c-48bb-816b-45c225c6df19"
-
 ["0.8 - 0.16"]
 FLoops = "cc61a311-1640-44b5-9fba-1b764f453329"
 MLJ = "add582a8-e3ab-11e8-2d5e-e98b27df1bc7"
 SIRUS = "cdeec39e-fb35-4959-aadb-a1dd5dede958"
 StableRNGs = "860ef19b-820b-49d6-a774-d7a799459cd3"
+
+["0.8 - 0.22"]
+ImageIO = "82e4d734-157c-48bb-816b-45c225c6df19"
 
 ["0.9 - 0.11"]
 OrdinaryDiffEq = "1dea7af3-3e70-54e6-95c3-0bf5283fa5ed"
