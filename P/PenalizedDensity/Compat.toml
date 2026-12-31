@@ -1,7 +1,9 @@
+[1]
+SpecialFunctions = "2"
+
 ["1 - 2"]
 LinearAlgebra = "1"
 QuadGK = "2"
-SpecialFunctions = "2"
 julia = "1.10.10 - 1"
 
 ["1.1 - 2"]
@@ -13,3 +15,9 @@ ForwardDiff = "1"
 LogExpFunctions = "1"
 Random = "1"
 StatsAPI = "1.6.0 - 1"
+
+["2.0"]
+SpecialFunctions = "2"
+
+["2.1 - 2"]
+ErrorFunctions = "1"
