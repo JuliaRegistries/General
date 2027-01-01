@@ -147,14 +147,22 @@ Tracking = "11.1.0 - 11"
 RINEXParser = "4.1.0 - 4"
 Tracking = "11.2.0 - 11"
 
+[7]
+RINEXParser = "5"
+
 ["7 - 8"]
 Acquisition = "4.1.0 - 4"
 GNSSDecoder = "6"
 GNSSSignals = "5"
 PositionVelocityTime = "8"
-RINEXParser = "5"
 Tracking = "12.1.0 - 12"
 TrackingLoops = "7"
 
 [8]
 SignalChannels = "8"
+
+["8.0"]
+RINEXParser = "5"
+
+["8.1 - 8"]
+RINEXParser = "6"
