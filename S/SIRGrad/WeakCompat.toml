@@ -9,8 +9,16 @@ KernelInterface = "0.4.7-0.5"
 OhMyThreads = "0.8.9-0.8"
 
 ["0.1.1 - 0"]
-AcceleratedKernels = "0.5.16 - 0.5"
 Atomix = "1.6.0 - 1"
-KernelAbstractions = ["0.9", "0.10.9 - 0.10"]
 KernelInterface = "0.4.7 - 0.5"
 OhMyThreads = "0.8.9 - 0.8"
+
+["0.1.1 - 0.1.2"]
+AcceleratedKernels = "0.5.16 - 0.5"
+KernelAbstractions = ["0.9", "0.10.9 - 0.10"]
+
+["0.1.3 - 0"]
+AcceleratedKernels = "0.5.15 - 0.5"
+GPUArrays = "12.3.0 - 13"
+GPUCompiler = "2.22.0 - 2"
+KernelAbstractions = "0.10.9 - 0.10"
