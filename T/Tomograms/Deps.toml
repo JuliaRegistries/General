@@ -1,9 +1,18 @@
 [0]
 Adapt = "79e6a3ab-5dfb-504d-930d-738a2a938a0e"
 Interpolations = "a98d9a8b-a2ab-59e6-89dd-64a1c18fca59"
-KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
 
+["0 - 0.2.2"]
+KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
+
 ["0.2.1 - 0"]
 Compat = "34da2185-b29b-5c13-b0c7-acf172513d20"
+
+["0.2.3 - 0"]
+CRC32c = "8bf52ea8-c179-5cab-976a-9e18b702a9bc"
+Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
+StructUtils = "ec057cc2-7a8d-4b58-b3b3-92acb9f63b42"
+TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
+UUIDs = "cf7118a7-6976-5b1a-9a39-7adc72f591a4"

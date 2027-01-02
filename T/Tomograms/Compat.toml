@@ -1,6 +1,5 @@
 [0]
 Adapt = "4"
-KernelAbstractions = "0.10"
 LinearAlgebra = "1"
 StaticArrays = "1"
 
@@ -10,9 +9,19 @@ julia = "1.12.0 - 1"
 ["0 - 0.2.1"]
 Interpolations = "0.16"
 
+["0 - 0.2.2"]
+KernelAbstractions = "0.10"
+
 ["0.2.1 - 0"]
 Compat = "4.10.0 - 4"
 julia = "1.10.0 - 1"
 
 ["0.2.2 - 0"]
 Interpolations = "0.15 - 0.16"
+
+["0.2.3 - 0"]
+CRC32c = "1"
+Dates = "1"
+StructUtils = "2.6.0 - 2"
+TOML = "1"
+UUIDs = "1"
